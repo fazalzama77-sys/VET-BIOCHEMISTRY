@@ -50,7 +50,7 @@ var rapidRevisionApp = (function () {
       if (state.tag === "bookmarked" && !isBookmarked(c.id)) return false;
       if (state.tag === "table") {
         if (c.tags.indexOf("table") === -1 && c.tags.indexOf("values") === -1) return false;
-      } else if (["hook", "trap", "mnem", "diagram", "qa"].indexOf(state.tag) !== -1) {
+      } else if (["fix", "new", "hook", "trap", "mnem", "diagram", "qa"].indexOf(state.tag) !== -1) {
         if (c.tags.indexOf(state.tag) === -1) return false;
       }
 
@@ -71,7 +71,7 @@ var rapidRevisionApp = (function () {
     var byUnit = d.units.map(function (u) {
       var uCards = d.cards.filter(function (c) { return c.unitId === u.unitId; });
       var uDone = uCards.filter(function (c) { return isDone(c.id); }).length;
-      return { unitId: u.unitId, unitNo: u.unitNo, done: uDone, total: uCards.length };
+      return { unitId: u.unitId, unitNo: u.unitNo, label: (u.unitId === "practical" ? "Practical" : "Unit " + u.unitNo), done: uDone, total: uCards.length };
     });
 
     return { total: total, done: done, pct: pct, byUnit: byUnit };
@@ -79,6 +79,8 @@ var rapidRevisionApp = (function () {
 
   function renderContentPills(card) {
     var map = {
+      fix: { cls: "rr-cpill--fix", label: "✓ Error Fixed" },
+      new: { cls: "rr-cpill--new", label: "★ Newly Added" },
       hook: { cls: "rr-cpill--hook", label: "🔥 Exam Hook" },
       trap: { cls: "rr-cpill--trap", label: "⚠️ Trap" },
       mnem: { cls: "rr-cpill--mnem", label: "🧠 Mnemonic" },
@@ -196,7 +198,7 @@ var rapidRevisionApp = (function () {
         return '<article class="rr-card' + (done ? ' is-revised' : '') + '" data-id="' + esc(c.id) + '" data-unit="' + c.unitNo + '" data-tone="' + esc(c.tone || 'b') + '">' +
           '<div class="rr-card-head">' +
             '<div class="rr-card-badges">' +
-              '<span class="rr-card-num">UNIT ' + c.unitNo + ' · #' + esc(c.modNo) + '</span>' +
+              '<span class="rr-card-num">' + esc(c.unitBadge || ('UNIT ' + c.unitNo)) + ' · #' + esc(c.modNo) + '</span>' +
               '<span class="rr-card-part">Sheet ' + c.sheetNo + '/' + c.totalSheets + '</span>' +
             '</div>' +
             '<div class="rr-card-actions">' +
@@ -225,7 +227,7 @@ var rapidRevisionApp = (function () {
       if (groupKey !== lastGroup) {
         lastGroup = groupKey;
         out += '<div class="rr-sheet-group-head">' +
-          '<h2>Unit ' + c.unitNo + ' · Sheet ' + c.sheetNo + '/' + c.totalSheets + ': ' + esc(c.sheetTitle) + '</h2>' +
+          '<h2>' + esc(c.unitBadge || ('Unit ' + c.unitNo)) + ' · Sheet ' + c.sheetNo + '/' + c.totalSheets + ': ' + esc(c.sheetTitle) + '</h2>' +
           '<span class="mono small faint">' + esc(c.sheetSub) + '</span>' +
         '</div>';
       }
@@ -234,7 +236,7 @@ var rapidRevisionApp = (function () {
       out += '<section class="rr-expanded-card" data-id="' + esc(c.id) + '" data-tone="' + esc(c.tone || 'b') + '">' +
         '<div class="rr-expanded-head">' +
           '<div class="rr-expanded-title-wrap">' +
-            '<span class="rr-card-num">UNIT ' + c.unitNo + ' · #' + esc(c.modNo) + '</span>' +
+            '<span class="rr-card-num">' + esc(c.unitBadge || ('UNIT ' + c.unitNo)) + ' · #' + esc(c.modNo) + '</span>' +
             '<h3>' + esc(c.title) + '</h3>' +
           '</div>' +
           '<div class="rr-card-actions">' +
@@ -304,7 +306,7 @@ var rapidRevisionApp = (function () {
     header.innerHTML =
       '<div class="rr-modal-top-row">' +
         '<div class="rr-modal-meta">' +
-          '<span class="rr-card-num">UNIT ' + card.unitNo + ' · #' + esc(card.modNo) + '</span>' +
+          '<span class="rr-card-num">' + esc(card.unitBadge || ('UNIT ' + card.unitNo)) + ' · #' + esc(card.modNo) + '</span>' +
           '<span class="chip chip--muted">Sheet ' + card.sheetNo + '/' + card.totalSheets + ' · Card ' + (idx + 1) + ' of ' + pool.length + '</span>' +
           (state.sprintMode ? '<span class="chip" style="background:var(--rr-coral-w);color:var(--ivri-coral);border-color:rgba(216,67,21,.25);">⚡ 60-Min Sprint</span>' : '') +
         '</div>' +
@@ -328,9 +330,11 @@ var rapidRevisionApp = (function () {
     body.scrollTop = 0;
     enhanceRichBody(body);
 
-    var topicHref = card.relatedTopic && card.relatedTopic.indexOf("-t") !== -1
+    var topicHref = (card.relatedTopic && (card.relatedTopic.indexOf("-t") !== -1))
       ? "#/topic/" + card.relatedTopic
       : "#/unit/" + card.unitId;
+    var quizHref = card.unitId === "practical" ? "#/practical" : "#/quiz/unit/" + esc(card.unitId);
+    var quizLabel = card.unitId === "practical" ? "Practical Labs" : "Unit Quiz";
 
     footer.innerHTML =
       '<div class="rr-modal-nav">' +
@@ -339,7 +343,7 @@ var rapidRevisionApp = (function () {
       '</div>' +
       '<div class="rr-modal-acts">' +
         '<a class="btn btn--sm btn--soft" href="' + topicHref + '" id="rr-modal-topic-link">' + ico("book") + ' Full Lesson</a>' +
-        '<a class="btn btn--sm btn--soft" href="#/quiz/unit/' + esc(card.unitId) + '" id="rr-modal-quiz-link">' + ico("quiz") + ' Unit Quiz</a>' +
+        '<a class="btn btn--sm btn--soft" href="' + quizHref + '" id="rr-modal-quiz-link">' + ico("quiz") + ' ' + quizLabel + '</a>' +
         '<button type="button" class="btn btn--sm btn--ghost" id="rr-modal-print">' + ico("download") + ' Print</button>' +
         '<button type="button" class="btn btn--sm btn--primary" id="rr-modal-close-btn">Done</button>' +
       '</div>';
@@ -406,7 +410,7 @@ var rapidRevisionApp = (function () {
     var allUnitDone = cards.length && cards.every(function (c) { return isDone(c.id); });
     var stats = buildProgressStats();
     if (stats.done === stats.total && stats.total > 0) {
-      app.toast("All 62 Rapid Revision Cards Mastered! 🏆");
+      app.toast("All " + stats.total + " Rapid Revision Cards Mastered! 🏆");
       if (app.burstConfetti) app.burstConfetti();
     } else if (allUnitDone) {
       app.toast("Unit Rapid Revision Complete! 🎉");
@@ -519,8 +523,8 @@ var rapidRevisionApp = (function () {
       '<div class="rr-prog-track"><div class="rr-prog-fill" style="width:' + st.pct + '%"></div></div>' +
       '<div class="rr-unit-mini-pills">' +
         st.byUnit.map(function (u) {
-          return '<button type="button" class="rr-mini-pill" data-jump-unit="' + esc(u.unitId) + '" title="Filter Unit ' + u.unitNo + '">' +
-            '<b>' + u.done + '/' + u.total + '</b>Unit ' + u.unitNo +
+          return '<button type="button" class="rr-mini-pill" data-jump-unit="' + esc(u.unitId) + '" title="Filter ' + esc(u.label) + '">' +
+            '<b>' + u.done + '/' + u.total + '</b>' + esc(u.label) +
           '</button>';
         }).join("") +
       '</div>';
@@ -553,7 +557,7 @@ var rapidRevisionApp = (function () {
     var stats = buildProgressStats();
 
     if (params && params.a) {
-      if (params.a.indexOf("unit-") === 0) {
+      if (params.a.indexOf("unit-") === 0 || params.a === "practical") {
         state.unit = params.a;
         state.sheet = "all";
       }
@@ -585,9 +589,9 @@ var rapidRevisionApp = (function () {
         '<section class="rr-hero">' +
           '<div class="rr-hero-top">' +
             '<div class="rr-hero-copy">' +
-              '<span class="rr-hero-eyebrow">' + ico("sparkle") + ' 60-Minute High-Yield Sheets · Units 1–3</span>' +
+              '<span class="rr-hero-eyebrow">' + ico("sparkle") + ' 60-Minute High-Yield Sheets · Theory + Practical</span>' +
               '<h1 class="rr-hero-title">Rapid Revision Cards</h1>' +
-              '<p class="rr-hero-desc">Every high-yield pathway, stoichiometry table, examiner favourite, mark-losing trap, mnemonic, and rapid-fire recall bank from all 16 revision sheets — transformed into interactive study cards.</p>' +
+              '<p class="rr-hero-desc">Every high-yield pathway, stoichiometry table, examiner favourite, trap, mnemonic, and practical lab method across all 19 sheets — with <b>✓ Error Fixed</b> and <b>★ Newly Added</b> callouts highlighted clearly.</p>' +
             '</div>' +
             '<div class="rr-progress-box" id="rr-progress-box">' +
               renderProgressBoxInner(stats) +
@@ -603,7 +607,8 @@ var rapidRevisionApp = (function () {
             '<div class="rr-pdf-group">' +
               '<span class="rr-pdf-label">PDF Sheets:</span>' +
               d.units.map(function (u) {
-                return '<a class="rr-pdf-link" href="' + esc(u.pdfUrl) + '" target="_blank" rel="noopener">' + ico("download") + ' Unit ' + u.unitNo + ' PDF</a>';
+                var lbl = u.unitId === "practical" ? "Practical PDF" : ("Unit " + u.unitNo + " PDF");
+                return '<a class="rr-pdf-link" href="' + esc(u.pdfUrl) + '" target="_blank" rel="noopener">' + ico("download") + ' ' + lbl + '</a>';
               }).join("") +
             '</div>' +
           '</div>' +
@@ -616,6 +621,7 @@ var rapidRevisionApp = (function () {
               '<button type="button" class="rr-unit-tab' + (state.unit === "unit-1" ? " is-active" : "") + '" data-unit="unit-1">Unit 1 · General <span class="rr-tab-cnt">' + (uCounts["unit-1"] || 0) + '</span></button>' +
               '<button type="button" class="rr-unit-tab' + (state.unit === "unit-2" ? " is-active" : "") + '" data-unit="unit-2">Unit 2 · Metabolism <span class="rr-tab-cnt">' + (uCounts["unit-2"] || 0) + '</span></button>' +
               '<button type="button" class="rr-unit-tab' + (state.unit === "unit-3" ? " is-active" : "") + '" data-unit="unit-3">Unit 3 · Analytical <span class="rr-tab-cnt">' + (uCounts["unit-3"] || 0) + '</span></button>' +
+              '<button type="button" class="rr-unit-tab' + (state.unit === "practical" ? " is-active" : "") + '" data-unit="practical">Practical Labs <span class="rr-tab-cnt">' + (uCounts["practical"] || 0) + '</span></button>' +
             '</div>' +
             '<div class="rr-search-group">' +
               '<div class="rr-search-wrap">' +
@@ -632,6 +638,8 @@ var rapidRevisionApp = (function () {
           sheetPillsHtml +
           '<div class="rr-tag-filters">' +
             tagChipHtml("all", "All Cards") +
+            tagChipHtml("fix", "✓ Fixed Errors") +
+            tagChipHtml("new", "★ Newly Added") +
             tagChipHtml("hook", "🔥 Exam Hooks") +
             tagChipHtml("trap", "⚠️ Examiner Traps") +
             tagChipHtml("mnem", "🧠 Mnemonics") +

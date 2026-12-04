@@ -159,7 +159,7 @@ const searchEngine = {
                     type: 'revision',
                     id: card.id,
                     title: card.title,
-                    subtitle: `Rapid Revision · Unit ${card.unitNo} · Sheet ${card.sheetNo}/${card.totalSheets}`,
+                    subtitle: `Rapid Revision · ${card.unitBadge || ('Unit ' + card.unitNo)} · Sheet ${card.sheetNo}/${card.totalSheets}`,
                     description: card.preview || '',
                     badge: 'Rapid Sheet',
                     icon: 'fa-bolt',

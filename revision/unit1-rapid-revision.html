@@ -259,6 +259,13 @@ td .m{font-size:12.5px}
 @media screen and (max-width:560px){
   .tree-row,.tree-row.three,.lb{grid-template-columns:1fr}
 }
+.fix-box{border:1.5px solid var(--coral);border-left:4px solid var(--coral);background:var(--coral-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:4px;break-inside:avoid;page-break-inside:avoid}
+.fix-box b{color:var(--ink)}
+.tag-fix{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--coral);padding:3px 7px;border-radius:3px}
+.fix-was{font-size:12.5px;color:var(--muted);text-decoration:line-through;opacity:.9}
+.new-box{border:1.5px solid var(--teal);border-left:4px solid var(--teal);background:var(--teal-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:5px;break-inside:avoid;page-break-inside:avoid}
+.new-box b{color:var(--ink)}
+.tag-new{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--teal);padding:3px 7px;border-radius:3px}
 
 @media print{
   body{background:#fff;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -445,7 +452,7 @@ td .m{font-size:12.5px}
       <h3><span class="n">07</span> Monosaccharides — biological significance</h3>
       <table>
         <tr><th>Sugar</th><th>Why it exists in the animal</th></tr>
-        <tr><td class="k">Ribose<br>(deoxyribose)</td><td>Backbone of <b>RNA / DNA</b>, ATP, GTP, NAD⁺, FAD, CoA, SAM. Sole source = <b>HMP shunt</b>. Ribose-5-P is the entry point of nucleotide synthesis.</td></tr>
+        <tr><td class="k">Ribose<br>(deoxyribose)</td><td>Backbone of <b>RNA / DNA</b>, ATP, GTP, NAD⁺, FAD, CoA, SAM. Ribose-5-P sole source = <b>HMP shunt</b> (<span class="tag-fix">✓ Clarified</span> deoxyribose is made from ribonucleotide diphosphates via <b>ribonucleotide reductase</b>).</td></tr>
         <tr><td class="k">Glucose</td><td>"Blood sugar", universal fuel; the <em>only</em> fuel for brain, RBC, renal medulla under normal conditions. Stored as glycogen, converted to fat.</td></tr>
         <tr><td class="k">Fructose</td><td>Ketohexose, <b>sweetest sugar</b>; enters glycolysis independent of insulin. <b>Chief energy source of spermatozoa</b> in bull/ram semen (fructolysis — a <em>semen-quality test</em>); high in fetal blood of ruminants.</td></tr>
         <tr><td class="k">Galactose</td><td>Made in the udder from glucose → <b>lactose synthesis</b>; component of cerebrosides, gangliosides, glycoproteins, blood-group antigens. Galactosaemia if metabolism blocked.</td></tr>
@@ -592,7 +599,7 @@ td .m{font-size:12.5px}
         <tr><td class="k">Cardiolipin</td><td>Diphosphatidylglycerol — <b>found only in the inner mitochondrial membrane</b>; antigenic (VDRL antigen)</td></tr>
         <tr><td class="k">Plasmalogens</td><td>Ether linkage at C-1; abundant in <b>heart &amp; muscle</b>, myelin</td></tr>
         <tr><td class="k">Sphingomyelin</td><td><b>Only phospholipid with sphingosine, not glycerol</b>; myelin sheath; Niemann–Pick disease</td></tr>
-        <tr><td class="k">Cerebrosides</td><td>Ceramide + <b>one</b> sugar (galactose); white matter; Gaucher/Krabbe</td></tr>
+        <tr><td class="k">Cerebrosides</td><td>Ceramide + <b>one</b> sugar (galactose in brain/myelin; glucose in non-neural); <span class="tag-fix">✓ Clarified</span> <b>Krabbe</b> (galactocerebroside) vs <b>Gaucher</b> (glucocerebroside)</td></tr>
         <tr><td class="k">Gangliosides</td><td>Ceramide + oligosaccharide + <b>sialic acid</b>; GM1 is the <b>cholera-toxin receptor</b>; Tay–Sachs</td></tr>
         <tr><td class="k">Cholesterol</td><td>27-C, <b>cyclopentanoperhydrophenanthrene</b> ring, exclusively animal; precursor of <b>bile acids, vitamin D₃, all steroid hormones</b>; membrane fluidity buffer</td></tr>
       </table>
@@ -612,8 +619,8 @@ td .m{font-size:12.5px}
         <text x="205" y="41.5" text-anchor="middle" font-family="Inter" font-size="7" font-weight="700" fill="var(--purple)">LDL</text>
         <circle cx="272" cy="42" r="8.5" fill="var(--sage-w)" stroke="var(--sage)" stroke-width="1.2"/>
         <text x="272" y="44.5" text-anchor="middle" font-family="Inter" font-size="6.4" font-weight="700" fill="var(--sage)">HDL</text>
-        <text x="46" y="12" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo B-48</text>
-        <text x="128" y="12" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo B-100</text>
+        <text x="46" y="8" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo B-48</text>
+        <text x="128" y="8" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo B-100</text>
         <text x="205" y="17" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo B-100</text>
         <text x="272" y="24" text-anchor="middle" font-family="JetBrains Mono" font-size="6.6" fill="var(--muted)">apo A-I</text>
       </svg>
@@ -659,6 +666,10 @@ td .m{font-size:12.5px}
             <tr><td class="k">LTB₄</td><td>Leucocytes</td><td>Chemotaxis of neutrophils</td></tr>
             <tr><td class="k">LTC₄/D₄/E₄</td><td>Mast cells</td><td><b>SRS-A</b>: bronchoconstriction, ↑vascular permeability — anaphylaxis, equine asthma</td></tr>
           </table>
+          <div class="new-box">
+            <span class="tag-new">★ NEWLY ADDED · SYLLABUS ADDITION</span>
+            <div><b>COX-1 vs COX-2 &amp; Downstream Synthases:</b> <b>COX-1</b> is constitutive (gastric mucosal cytoprotection, renal perfusion, platelet TXA₂); <b>COX-2</b> is inducible at sites of inflammation (pain, fever). Downstream: <b>PGI₂ synthase</b> in vascular endothelium makes prostacyclin; <b>TXA₂ synthase</b> in platelets makes thromboxane A₂. Selective COX-2 inhibitors (meloxicam, carprofen, firocoxib) spare gastric COX-1 better than non-selective NSAIDs.</div>
+          </div>
           <div class="hook"><b>The PGI₂ ↔ TXA₂ balance</b> (endothelium vs platelet) governing haemostasis, and <b>PGF<sub>2α</sub> luteolysis</b>, are the two prostaglandin facts most likely to be asked in both objective and long-answer form.</div>
           <div class="trap"><b>Trap:</b> NSAID toxicity in dogs (gastric ulceration, renal papillary necrosis) is not a side reaction — it is the <em>predictable loss of PGE₂ cytoprotection and PGI₂-dependent renal perfusion</em>.</div>
         </div>
@@ -713,6 +724,10 @@ td .m{font-size:12.5px}
         <li><b>Precipitation:</b> by heavy-metal ions (Hg²⁺, Pb²⁺ — protein/egg white is a first-aid antidote), by alkaloidal reagents (tungstic, trichloroacetic, picric, sulphosalicylic acid — used for deproteinising blood before glucose estimation), by organic solvents, and by <b>salting out</b> — globulin at half saturation and albumin at full saturation with ammonium sulphate.</li>
         <li><b>Colloidal nature:</b> large size, Tyndall effect, non-dialysable, exert osmotic (oncotic) pressure ≈ 25 mmHg.</li>
       </ul>
+      <div class="new-box">
+        <span class="tag-new">★ NEWLY ADDED · SYLLABUS ADDITION</span>
+        <div><b>Key Clinical Precipitation Tests:</b> <b>Heller's nitric acid ring test</b> — layering urine over conc. HNO₃ yields a sharp white ring at the junction (detects albuminuria). <b>Heat &amp; acetic acid test</b> — boiling coagulates albumin/globulin at their pI; adding 1–2% acetic acid dissolves false-positive phosphates/carbonates while protein coagulum persists.</div>
+      </div>
     </div>
 
     <div class="mod t">
@@ -720,7 +735,7 @@ td .m{font-size:12.5px}
       <p class="l">General formula: a carbon bearing −NH₂, −COOH, −H and a distinguishing <b>R group</b>. All 20 protein amino acids are <b>α-amino acids of the L-configuration</b>; <b>glycine alone is optically inactive</b> (R = H, no chiral carbon).</p>
       <table>
         <tr><th>Basis</th><th>Groups</th></tr>
-        <tr><td class="k">Side chain</td><td>Aliphatic (Gly, Ala, Val, Leu, Ile) · Hydroxyl (Ser, Thr, Tyr) · Sulphur (Cys, Met) · <b>Aromatic (Phe, Tyr, Trp — absorb at 280 nm; basis of protein estimation)</b> · Acidic (Asp, Glu) + amides (Asn, Gln) · <b>Basic (Lys, Arg, His)</b> · Imino (Pro — actually an imino acid, gives <em>yellow</em> with ninhydrin)</td></tr>
+        <tr><td class="k">Side chain</td><td>Aliphatic (Gly, Ala, Val, Leu, Ile) · Hydroxyl (Ser, Thr, Tyr) · Sulphur (Cys, Met) · <b>Aromatic (Phe, Tyr, Trp — <span class="tag-fix">✓ Clarified</span> Trp &amp; Tyr absorb strongly at 280 nm; Phe absorbs weakly at ~257 nm)</b> · Acidic (Asp, Glu) + amides (Asn, Gln) · <b>Basic (Lys, Arg, His)</b> · Imino (Pro — actually an imino acid, gives <em>yellow</em> with ninhydrin)</td></tr>
         <tr><td class="k">Polarity</td><td>Non-polar/hydrophobic (buried in core) vs polar uncharged vs charged</td></tr>
         <tr><td class="k">Nutrition</td><td><b>Essential (10)</b> · Semi-essential: <b>arginine &amp; histidine</b> (needed in growth) · Non-essential</td></tr>
         <tr><td class="k">Metabolic fate</td><td><b>Purely ketogenic: Leucine &amp; Lysine only.</b> Both keto- &amp; glucogenic: Phe, Tyr, Trp, Ile, Thr. All the rest glucogenic.</td></tr>
@@ -806,7 +821,7 @@ td .m{font-size:12.5px}
         <text x="4" y="55" font-family="Inter" font-size="6.8" fill="var(--faint)">N-9 of purine or N-1 of pyrimidine joins C-1′ of the sugar · β-configuration</text>
       </svg>
       <div class="dl">
-        <dt>Purines</dt><dd>Fused 6+5 ring. <b>Adenine, Guanine</b>; also hypoxanthine, xanthine, <b>uric acid</b> (end product in birds &amp; reptiles = uricotelic; in Dalmatian dogs), and methylxanthines <b>caffeine &amp; theobromine</b> — theobromine of chocolate is the classic <em>canine toxicosis</em>.</dd>
+        <dt>Purines</dt><dd>Fused 6+5 ring. <b>Adenine, Guanine</b>; also hypoxanthine, xanthine, <b>uric acid</b> (end product in birds &amp; reptiles = uricotelic), and methylxanthines <b>caffeine &amp; theobromine</b> — theobromine of chocolate is the classic <em>canine toxicosis</em>.<div class="fix-box" style="margin-top:5px"><span class="tag-fix">✓ CLARIFIED · PREVIOUSLY ON PRINTED SHEET</span><span class="fix-was">Previously: uric acid (end product in birds &amp; reptiles = uricotelic; in Dalmatian dogs)</span><span><b>Now Corrected:</b> Dalmatian dogs <em>possess hepatic uricase</em>, but carry an autosomal recessive defect in the <b>SLC2A9 urate transporter</b> (impairing hepatic uptake and renal reabsorption), causing urinary excretion of uric acid instead of allantoin.</span></div></dd>
         <dt>Pyrimidines</dt><dd>Single 6-ring. <b>Cytosine (both), Thymine (DNA only), Uracil (RNA only)</b>; orotic acid is the pathway intermediate. Mnemonic: <b>CUT the PY</b> — Cytosine, Uracil, Thymine are PYrimidines.</dd>
         <dt>Naming</dt><dd>Adenine→adenosine→AMP/ADP/ATP; Guanine→guanosine→GMP; Cytosine→cytidine; Uracil→uridine; Thymine→thymidine. Add "deoxy" for the DNA series.</dd>
       </div>

@@ -1053,18 +1053,19 @@ var app = (function () {
             '<div>' +
               '<span class="home-rr-eyebrow">' + icon("bolt") + ' 60-Minute Rapid Revision Deck · ' + totalDone + '/' + totalCards + ' Mastered</span>' +
               '<h2 class="home-rr-title">Rapid Revision Sheets</h2>' +
-              '<p class="home-rr-sub">62 interactive high-yield cards with tables, diagrams, exam hooks, traps &amp; active-recall blur.</p>' +
+              '<p class="home-rr-sub">' + totalCards + ' interactive high-yield cards (Theory + Practical) with ✓ Fixed Errors &amp; ★ Newly Added highlights.</p>' +
             '</div>' +
-            '<a class="btn btn--primary btn--sm" href="#/revision">' + icon("bolt") + ' Open All 62 Cards →</a>' +
+            '<a class="btn btn--primary btn--sm" href="#/revision">' + icon("bolt") + ' Open All ' + totalCards + ' Cards →</a>' +
           '</div>' +
           '<div class="home-rr-units">' +
             rr.units.map(function (u) {
               var uCards = rr.cards.filter(function (c) { return c.unitId === u.unitId; });
               var uDone = uCards.filter(function (c) { return doneList.indexOf(c.id) !== -1; }).length;
               var uPct = uCards.length ? Math.round((uDone / uCards.length) * 100) : 0;
+              var badgeLbl = u.badge || ("UNIT " + u.unitNo);
               return '<a class="home-rr-unit-card" data-u="' + u.unitNo + '" href="#/revision/' + esc(u.unitId) + '">' +
                 '<div class="home-rr-unit-top">' +
-                  '<span class="home-rr-unit-badge">UNIT ' + u.unitNo + '</span>' +
+                  '<span class="home-rr-unit-badge">' + esc(badgeLbl) + '</span>' +
                   '<span class="home-rr-unit-cnt">' + uDone + ' / ' + uCards.length + ' cards</span>' +
                 '</div>' +
                 '<div class="home-rr-unit-name">' + esc(u.short || u.title) + '</div>' +
@@ -4920,7 +4921,7 @@ var app = (function () {
 
     if (window.rapidRevisionData && Array.isArray(rapidRevisionData.cards)) {
       rapidRevisionData.cards.forEach(function (c) {
-        searchIndex.push({ title: c.title, sub: "Rapid Revision · Unit " + c.unitNo + " · Sheet " + c.sheetNo, kind: "Rapid Sheet", href: "#/revision/" + c.id });
+        searchIndex.push({ title: c.title, sub: "Rapid Revision · " + (c.unitBadge || ("Unit " + c.unitNo)) + " · Sheet " + c.sheetNo, kind: "Rapid Sheet", href: "#/revision/" + c.id });
       });
     }
 

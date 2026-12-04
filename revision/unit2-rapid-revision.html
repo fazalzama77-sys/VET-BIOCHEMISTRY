@@ -259,6 +259,13 @@ td .m{font-size:12.5px}
 @media screen and (max-width:560px){
   .tree-row,.tree-row.three,.lb{grid-template-columns:1fr}
 }
+.fix-box{border:1.5px solid var(--coral);border-left:4px solid var(--coral);background:var(--coral-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:4px;break-inside:avoid;page-break-inside:avoid}
+.fix-box b{color:var(--ink)}
+.tag-fix{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--coral);padding:3px 7px;border-radius:3px}
+.fix-was{font-size:12.5px;color:var(--muted);text-decoration:line-through;opacity:.9}
+.new-box{border:1.5px solid var(--teal);border-left:4px solid var(--teal);background:var(--teal-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:5px;break-inside:avoid;page-break-inside:avoid}
+.new-box b{color:var(--ink)}
+.tag-new{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--teal);padding:3px 7px;border-radius:3px}
 
 @media print{
   body{background:#fff;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -352,7 +359,7 @@ td .m{font-size:12.5px}
       </table>
       </div>
       <div class="chips">
-        <span class="chip"><b>Zn</b> carbonic anhydrase, carboxypeptidase, LDH</span>
+        <span class="chip"><b>Zn</b> carbonic anhydrase, carboxypeptidase, <b>alcohol dehydrogenase (ADH), ALP</b></span>
         <span class="chip"><b>Mg</b> all kinases &amp; ATP reactions</span>
         <span class="chip"><b>Mn</b> arginase</span>
         <span class="chip"><b>Cu</b> cytochrome oxidase, tyrosinase, SOD, ceruloplasmin</span>
@@ -361,6 +368,7 @@ td .m{font-size:12.5px}
         <span class="chip"><b>Mo</b> xanthine oxidase</span>
         <span class="chip"><b>Ni</b> urease</span>
       </div>
+      <div class="fix-box"><span class="tag-fix">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class="fix-was">Previously: Zn — carbonic anhydrase, carboxypeptidase, LDH</span><span><b>Now Corrected:</b> Mammalian <b>LDH is NOT a zinc metalloenzyme</b> (uses NAD⁺/NADH without Zn²⁺). The classic Zn²⁺ dehydrogenase is <b>alcohol dehydrogenase (ADH)</b>, alongside carbonic anhydrase, carboxypeptidase, ALP, and Cu/Zn-SOD.</span></div>
     </div>
 
     <div class="mod p">
@@ -550,7 +558,7 @@ td .m{font-size:12.5px}
       <h3><span class="n">09</span> The respiratory chain — four complexes</h3>
       <svg viewBox="0 0 340 140" role="img" aria-label="Electron transport chain complexes I to IV with proton pumping and inhibitor sites">
         <rect x="4" y="26" width="332" height="46" fill="var(--blue-w)" stroke="var(--rule)" stroke-width="1"/>
-        <text x="8" y="22" font-family="Inter" font-size="7" fill="var(--muted)">INTERMEMBRANE SPACE — H⁺ accumulates (low pH, positive)</text>
+        <text x="4" y="8" font-family="Inter" font-size="6.8" fill="var(--muted)">INTERMEMBRANE SPACE — H⁺ accumulates (low pH, positive)</text>
         <text x="8" y="84" font-family="Inter" font-size="7" fill="var(--muted)">MATRIX</text>
         <g font-family="Inter" font-size="7.6" font-weight="700">
           <rect x="14" y="30" width="52" height="38" rx="2" fill="var(--surface)" stroke="var(--coral)" stroke-width="1.2"/>
@@ -570,7 +578,7 @@ td .m{font-size:12.5px}
           <rect x="240" y="30" width="52" height="38" rx="2" fill="var(--surface)" stroke="var(--coral)" stroke-width="1.2"/>
           <text x="266" y="44" text-anchor="middle" fill="var(--coral)">IV</text>
           <text x="266" y="54" text-anchor="middle" font-size="6.2" font-weight="400" fill="var(--ink-2)">a, a₃, Cu</text>
-          <rect x="302" y="26" width="30" height="60" rx="2" fill="var(--surface)" stroke="var(--blue)" stroke-width="1.2"/>
+          <rect x="298" y="26" width="38" height="60" rx="2" fill="var(--surface)" stroke="var(--blue)" stroke-width="1.2"/>
           <text x="317" y="44" text-anchor="middle" fill="var(--blue)">V</text>
           <text x="317" y="55" text-anchor="middle" font-size="6" font-weight="400" fill="var(--ink-2)">ATP</text>
           <text x="317" y="63" text-anchor="middle" font-size="6" font-weight="400" fill="var(--ink-2)">synthase</text>
@@ -583,7 +591,7 @@ td .m{font-size:12.5px}
         </g>
         <path d="M317,26 L317,14" stroke="var(--blue)" stroke-width="1.1" fill="none"/>
         <text x="321" y="13" font-family="JetBrains Mono" font-size="6.4" fill="var(--blue)" font-weight="700">H⁺ in</text>
-        <text x="317" y="80" text-anchor="middle" font-family="Inter" font-size="6.2" fill="var(--ink-2)">ADP+Pi→ATP</text>
+        <text x="317" y="80" text-anchor="middle" font-family="Inter" font-size="5.4" fill="var(--ink-2)">ADP+Pi→ATP</text>
         <g font-family="Inter" font-size="6.6" fill="var(--ink-2)">
           <text x="8" y="96">NADH → FMN → CoQ → cyt b → c₁ → c → a → a₃ → ½O₂ + 2H⁺ → H₂O</text>
           <text x="8" y="106" fill="var(--coral)" font-weight="700">Rotenone/amytal ⟂ I · Malonate/carboxin ⟂ II · Antimycin A/BAL ⟂ III</text>
@@ -788,7 +796,8 @@ td .m{font-size:12.5px}
         <li style="color:var(--ink-2)"><b>Oxidation</b> — β-hydroxyacyl-CoA dehydrogenase → <b>NADH</b></li>
         <li style="color:var(--ink-2)"><b>Thiolysis</b> — thiolase → <b>acetyl-CoA</b> + acyl-CoA (n−2)</li>
       </ol>
-      <div class="mnem"><u>Palmitate (C16) bioenergetics — memorise the arithmetic:</u> <b>7 cycles → 8 acetyl-CoA + 7 FADH₂ + 7 NADH</b>.<br><span class="m">(8 × 10) + (7 × 1.5) + (7 × 2.5) = 80 + 10.5 + 17.5 = 108 − 2 (activation) = <b>106 ATP</b></span> &nbsp;(classical figures: 129 − 2 = <b>129</b>).<br>Cycles = <span class="m">(n/2) − 1</span>; acetyl-CoA = <span class="m">n/2</span>.</div>
+      <div class="mnem"><u>Palmitate (C16) bioenergetics — memorise the arithmetic:</u> <b>7 cycles → 8 acetyl-CoA + 7 FADH₂ + 7 NADH</b>.<br><span class="m">(8 × 10) + (7 × 1.5) + (7 × 2.5) = 80 + 10.5 + 17.5 = 108 − 2 (activation) = <b>106 ATP</b></span> &nbsp;(classical figures: <b>131 − 2 = 129</b>).<br>Cycles = <span class="m">(n/2) − 1</span>; acetyl-CoA = <span class="m">n/2</span>.</div>
+      <div class="fix-box"><span class="tag-fix">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class="fix-was">Previously: (classical figures: 129 − 2 = 129)</span><span><b>Now Corrected:</b> Classical gross yield = (8×12) + (7×2) + (7×3) = <b>131 ATP</b>, minus <b>2</b> for activation = <b>129 net ATP</b> (modern P/O = <b>106 net ATP</b>).</span></div>
       <ul class="l">
         <li><b>Carnitine</b> is synthesised from <b>lysine + methionine</b> and is the obligatory ferry for long-chain fatty acids; short and medium chains enter freely. <b>Malonyl-CoA inhibits CPT-I</b> — the elegant switch that stops the cell burning and building fat at once.</li>
         <li><b>Odd-chain fatty acids</b> end in <b>propionyl-CoA → methylmalonyl-CoA →(B₁₂)→ succinyl-CoA</b> — the only part of a fatty acid that is <b>glucogenic</b>. Unsaturated fatty acids need an extra <b>isomerase and reductase</b>. <b>Very-long-chain fatty acids are shortened in peroxisomes</b>; α-oxidation handles branched phytanic acid; ω-oxidation is a minor microsomal route.</li>
@@ -810,7 +819,7 @@ td .m{font-size:12.5px}
         <li><b>Causes:</b> starvation, high-fat/low-carbohydrate diet, <b>diabetes mellitus</b>, <b>bovine ketosis</b> of early lactation, <b>pregnancy toxaemia</b> of the ewe and doe.</li>
       </ul>
       <div class="hook"><b>Ruminant twist:</b> β-hydroxybutyrate is a <em>normal</em> ruminant metabolite — the rumen epithelium converts absorbed <b>butyrate</b> to BHB during every meal. Ketosis is therefore a matter of degree, and BHB is the field test: <b>&lt;1.0 mmol/L normal · 1.2–1.4 subclinical · &gt;2.6–3.0 clinical ketosis</b>.</div>
-      <p class="l"><b>Fatty acid biosynthesis (de novo lipogenesis) — cytosol.</b> Acetyl-CoA is exported from the mitochondrion as <b>citrate</b> (ATP-citrate lyase). <b>Acetyl-CoA carboxylase is the rate-limiting enzyme</b>: it needs <b>biotin, CO₂ and ATP</b>, is <b>activated by citrate and insulin</b> and <b>inhibited by palmitoyl-CoA, glucagon and adrenaline</b>, and it makes <b>malonyl-CoA</b>. <b>Fatty acid synthase</b>, a multienzyme dimer carrying <b>ACP (phosphopantetheine, from pantothenic acid)</b>, then repeats condensation → reduction → dehydration → reduction and <b>stops at palmitate (C16)</b>. Per palmitate: <b>8 acetyl-CoA, 7 ATP, 14 NADPH</b> (from the HMP shunt and malic enzyme). Elongation and desaturation (Δ9, Δ6, Δ5 only) follow in the ER.</p>
+      <p class="l"><b>Fatty acid biosynthesis (de novo lipogenesis) — cytosol.</b> Acetyl-CoA is exported from the mitochondrion as <b>citrate</b> (ATP-citrate lyase). <b>Acetyl-CoA carboxylase is the rate-limiting enzyme</b>: it needs <b>biotin, CO₂ and ATP</b>, is <b>activated by citrate and insulin</b> and <b>inhibited by palmitoyl-CoA, glucagon and adrenaline</b>, and it makes <b>malonyl-CoA</b>. <b>Fatty acid synthase</b>, a multienzyme dimer carrying <b>ACP (phosphopantetheine, from pantothenic acid)</b>, then repeats condensation → reduction → dehydration → reduction and <b>stops at palmitate (C16)</b>. Per palmitate: <b>8 acetyl-CoA, 7 ATP, 14 NADPH</b> (from the HMP shunt and malic enzyme). Elongation and desaturation (Δ9, Δ6, Δ5 only; <span class="tag-fix">✓ Clarified</span> <b>Δ6 negligible in cats</b>) follow in the ER.</p>
       <div class="trap"><b>Species trap:</b> in <b>ruminants the principal site of lipogenesis is adipose tissue and the mammary gland, not the liver</b>, and the starting material is <b>acetate absorbed from the rumen</b>, not citrate-derived acetyl-CoA. This is why a low-fibre ration (less acetate) causes <b>milk-fat depression</b>.</div>
     </div>
 
@@ -879,7 +888,7 @@ td .m{font-size:12.5px}
       <div class="dl">
         <dt>Purine —<br>de novo</dt><dd>Built <b>on the ribose</b>: R-5-P →(PRPP synthetase)→ <b>PRPP</b> →(<b>glutamine-PRPP amidotransferase — committed, rate-limiting step, feedback-inhibited by AMP, GMP and IMP</b>)→ 11 steps → <b>IMP</b> → AMP (needs <b>GTP</b> + aspartate) or GMP (needs <b>ATP</b> + glutamine). The reciprocal ATP/GTP requirement keeps the two pools balanced. Atoms come from glycine, glutamine, aspartate, CO₂ and formyl-THF.</dd>
         <dt>Purine —<br>salvage</dt><dd><b>HGPRT</b> (hypoxanthine, guanine) and <b>APRT</b> (adenine) reattach free bases to PRPP — energetically far cheaper, and vital in brain and bone marrow, which cannot synthesise de novo.</dd>
-        <dt>Purine —<br>catabolism</dt><dd>AMP/GMP → inosine/guanosine → <b>hypoxanthine → xanthine → uric acid</b> by <b>xanthine oxidase (a molybdenum flavoprotein of liver and intestinal mucosa)</b>. Most mammals then convert uric acid to soluble <b>allantoin</b> by <b>uricase</b>.</dd>
+        <dt>Purine —<br>catabolism</dt><dd>AMP → IMP/inosine → <b>hypoxanthine → xanthine → uric acid</b>; GMP → guanosine → <b>guanine → xanthine → uric acid</b> (<span class="tag-fix">✓ Clarified</span> GMP goes via guanine directly to xanthine, bypassing hypoxanthine), catalysed by <b>xanthine oxidase (a molybdenum flavoprotein of liver and intestinal mucosa)</b>. Most mammals then convert uric acid to soluble <b>allantoin</b> by <b>uricase</b>.</dd>
         <dt>Pyrimidine</dt><dd>The <b>ring is made first and attached to PRPP afterwards</b>. <b>CPS-II</b> (cytosolic, uses glutamine, <em>needs no N-acetylglutamate</em>) is rate-limiting → carbamoyl aspartate → dihydroorotate → orotate → OMP → <b>UMP → UTP → CTP</b>. <b>dTMP</b> comes from dUMP by <b>thymidylate synthase</b> using N⁵,N¹⁰-methylene-THF.</dd>
         <dt>Deoxy-<br>ribonucleotides</dt><dd><b>Ribonucleotide reductase</b> reduces NDP → dNDP using <b>thioredoxin</b>; allosterically regulated; inhibited by hydroxyurea.</dd>
       </div>
@@ -900,6 +909,11 @@ td .m{font-size:12.5px}
         <li><b>Regulation — Jacob &amp; Monod operon model.</b> <b>lac operon (inducible)</b>: allolactose inactivates the repressor, transcription begins; superimposed <b>catabolite repression</b> by glucose via cAMP–CAP. <b>trp operon (repressible)</b>: tryptophan acts as co-repressor and switches the operon off. In eukaryotes: promoters and <b>enhancers, transcription factors, steroid-hormone response elements, DNA methylation, histone acetylation and miRNA</b>.</li>
         <li><b>Translation:</b> the genetic code is a <b>triplet, degenerate, non-overlapping, comma-less and near-universal</b>; <b>AUG</b> starts, <b>UAA/UAG/UGA</b> stop; wobble at the third base. Antibiotics: <b>streptomycin &amp; aminoglycosides (30 S, misreading), tetracycline (30 S A-site), chloramphenicol (50 S peptidyl transferase), macrolides (50 S translocation)</b>.</li>
       </ul>
+      <div class="new-box">
+        <span class="tag-new">★ NEWLY ADDED · SYLLABUS ADDITION (PROTEIN BIOSYNTHESIS)</span>
+        <div><b>Steps &amp; Energetics of Translation:</b> ① <b>Activation</b> — <b>aminoacyl-tRNA synthetase</b> charges 3′-CCA of tRNA using <b>ATP → AMP + PPi (2 ~P spent)</b>, ensuring fidelity. ② <b>Initiation</b> — <b>Shine–Dalgarno</b> sequence (prokaryotes, <b>fMet-tRNA</b>) vs 5′-cap/Kozak scanning (eukaryotes, <b>Met-tRNA</b>) binds at the <b>P-site</b> with IFs + GTP. ③ <b>Elongation</b> — incoming aa-tRNA enters <b>A-site</b> via <b>EF-Tu (eEF-1α) + GTP</b>; <b>peptidyl transferase (23S/28S rRNA ribozyme)</b> forms the peptide bond; <b>EF-G (eEF-2) + GTP</b> translocates peptidyl-tRNA to P-site and empty tRNA to E-site (<b>4 ~P total per peptide bond</b>). ④ <b>Termination</b> — stop codon recognized by <b>release factors (RF)</b>.</div>
+        <div><b>Post-Translational Modifications (PTMs):</b> signal-peptide cleavage, disulphide bonding, prolyl/lysyl hydroxylation (<b>Vitamin C</b>, collagen), <b>γ-carboxylation of glutamate</b> (<b>Vitamin K</b>, clotting factors II, VII, IX, X), phosphorylation &amp; glycosylation.</div>
+      </div>
     </div>
 
     <div class="mod s span2">

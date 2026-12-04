@@ -259,6 +259,13 @@ td .m{font-size:12.5px}
 @media screen and (max-width:560px){
   .tree-row,.tree-row.three,.lb{grid-template-columns:1fr}
 }
+.fix-box{border:1.5px solid var(--coral);border-left:4px solid var(--coral);background:var(--coral-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:4px;break-inside:avoid;page-break-inside:avoid}
+.fix-box b{color:var(--ink)}
+.tag-fix{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--coral);padding:3px 7px;border-radius:3px}
+.fix-was{font-size:12.5px;color:var(--muted);text-decoration:line-through;opacity:.9}
+.new-box{border:1.5px solid var(--teal);border-left:4px solid var(--teal);background:var(--teal-w);border-radius:4px;padding:8px 11px;font-size:13.5px;line-height:1.5;color:var(--ink-2);display:flex;flex-direction:column;gap:5px;break-inside:avoid;page-break-inside:avoid}
+.new-box b{color:var(--ink)}
+.tag-new{display:inline-block;align-self:flex-start;font:800 10px/1.2 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--teal);padding:3px 7px;border-radius:3px}
 
 @media print{
   body{background:#fff;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -354,7 +361,7 @@ td .m{font-size:12.5px}
         <tr><td class="k">Glucose tolerance test (GTT)</td><td>Oral or intravenous glucose load, then serial sampling</td><td>Diabetic curve: high fasting value, exaggerated peak, <b>delayed return to baseline</b>. Rarely needed and unreliable in the cat</td></tr>
         <tr><td class="k">Insulin tolerance /<br>insulin : glucose ratio</td><td>Response to exogenous insulin; paired insulin and glucose</td><td>Insulin resistance; confirmation of <b>insulinoma</b></td></tr>
         <tr><td class="k">Fructosamine</td><td>Glycated serum proteins — reflects <b>the previous 1–3 weeks</b></td><td>Separates true diabetes from <b>stress hyperglycaemia</b>; monitors control</td></tr>
-        <tr><td class="k">Glycated Hb (HbA1c)</td><td>Glycation of haemoglobin — reflects 2–3 months</td><td>Long-term glycaemic control</td></tr>
+        <tr><td class="k">Glycated Hb (HbA1c)</td><td>Non-enzymatic glycation (Amadori adduct) of haemoglobin — reflects <b>2–3 months in dogs</b> (<span class="tag-fix">✓ Clarified</span> ~1–2 months in cats due to shorter ~70-day RBC lifespan)</td><td>Long-term glycaemic control</td></tr>
         <tr><td class="k">Ancillary</td><td>Urine specific gravity, serum electrolytes, blood gas &amp; anion gap, serum lipids, ALT/ALP, urine culture</td><td>Assess ketoacidosis, dehydration and complications</td></tr>
       </table>
       <div class="hook"><b>Guaranteed short note:</b> "<em>Benedict's test</em>" — alkaline cupric citrate is reduced by a free carbonyl group; the sequence of colours <b>blue → green → yellow → orange → brick-red</b> grades roughly 0.5 %, 1 %, 1.5 % and 2 % of reducing sugar. It is positive for <em>any</em> reducing sugar (lactose in the lactating animal, fructose, galactose, and reducing drug metabolites), which is exactly why a <b>glucose-oxidase strip</b> is needed to prove that the sugar is glucose.</div>
@@ -409,8 +416,8 @@ td .m{font-size:12.5px}
         <tr><td class="k">γ</td><td><b>Immunoglobulins IgG, IgA, IgM, IgE</b></td><td>Humoral immunity; made by plasma cells, <em>not</em> by the liver</td></tr>
       </table>
       <div class="vals">
-        <div class="val"><span class="v">6–8</span><span class="c">total protein, g/dL</span></div>
-        <div class="val"><span class="v">2.5–4.5</span><span class="c">albumin, g/dL</span></div>
+        <div class="val"><span class="v">6–8</span><span class="c">total protein (mammals), g/dL</span></div>
+        <div class="val"><span class="v">2.5–4.5</span><span class="c">albumin (mammals), g/dL</span></div>
         <div class="val"><span class="v">0.6–1.2</span><span class="c">A : G ratio, cattle</span></div>
         <div class="val"><span class="v">0.7–1.1</span><span class="c">A : G ratio, dog</span></div>
       </div>
@@ -470,7 +477,8 @@ td .m{font-size:12.5px}
 
     <div class="mod c">
       <h3><span class="n">08</span> Clinical enzymology</h3>
-      <p class="l"><b>Functional plasma enzymes</b> are secreted into plasma to act there and rise in liver disease (coagulation factors, lipoprotein lipase, ceruloplasmin, pseudocholinesterase — these <em>fall</em> in hepatic failure). <b>Non-functional plasma enzymes</b> have no role in plasma; they leak from damaged cells and their <b>rise indicates cell injury or induced synthesis</b> — these are the diagnostic enzymes.</p>
+      <p class="l"><b>Functional plasma enzymes</b> are secreted into plasma by the liver to act in circulation (coagulation factors, lipoprotein lipase, pseudocholinesterase, LCAT) — these <b>fall in hepatic synthetic failure</b> (note: ceruloplasmin behaves as a positive acute-phase reactant in inflammation). <b>Non-functional plasma enzymes</b> have no physiological role in plasma; they leak from damaged cells or rise by biliary induction — these are the diagnostic markers that <b>rise</b> in organ injury.</p>
+      <div class="fix-box"><span class="tag-fix">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class="fix-was">Previously: Functional plasma enzymes are secreted into plasma to act there and rise in liver disease (... — these fall in hepatic failure).</span><span><b>Now Corrected:</b> Functional plasma enzymes (clotting factors, pseudocholinesterase, LCAT, LPL) <b>FALL in liver failure</b>; only <b>non-functional leakage/cholestatic enzymes</b> (ALT, AST, ALP, GGT) rise in liver disease.</span></div>
       <div class="scroll">
       <table>
         <tr><th>Enzyme</th><th>Chief tissue</th><th>Rises in</th><th>Species note</th></tr>
@@ -677,6 +685,10 @@ td .m{font-size:12.5px}
             <dt>Phase II —<br>conjugation</dt><dd>Attachment of a bulky polar endogenous molecule, always making the product <b>less toxic and readily excreted</b>: <b>glucuronidation (UDP-glucuronyl transferase — the commonest), sulphation (PAPS), glutathione conjugation, acetylation, methylation (SAM), glycine conjugation (hippuric acid), and mercapturic-acid formation</b>.</dd>
           </div>
           <p class="l"><b>Cytochrome P450</b> — a superfamily of <b>haem-thiolate monooxygenases</b> named for the 450 nm absorbance of their CO complex. Reaction: <span class="m">RH + O₂ + NADPH + H⁺ → ROH + H₂O + NADP⁺</span> — <b>one atom of oxygen enters the substrate, the other becomes water</b>; the partner enzyme is <b>NADPH–cytochrome P450 reductase</b>. Besides xenobiotics, P450s make <b>steroid hormones, bile acids, vitamin D and eicosanoids</b>. They are strongly <b>inducible</b> (phenobarbitone, rifampicin, PCBs, some pesticides) and <b>inhibitable</b> (chloramphenicol, cimetidine, ketoconazole) — the mechanism of countless drug interactions and of altered withdrawal periods in food animals.</p>
+          <div class="new-box">
+            <span class="tag-new">★ NEWLY ADDED · SYLLABUS ADDITION</span>
+            <div><b>Key CYP Families &amp; Phase-I Reaction Subtypes:</b> Major drug-metabolising families are <b>CYP1A</b> (polycyclic hydrocarbons), <b>CYP2E1</b> (paracetamol → NAPQI), and <b>CYP3A</b> (highest hepatic abundance — macrolides, azoles, steroids). Phase-I subtypes include <b>aromatic/aliphatic hydroxylation</b> (pentobarbitone, phenytoin), <b>N-/O-dealkylation</b> (diazepam, codeine), <b>sulfoxidation</b> (albendazole, chlorpromazine), <b>epoxidation</b> (aflatoxin B₁), <b>azo/nitro reduction</b> (chloramphenicol), and <b>ester/amide hydrolysis</b> (esterases/amidases — procaine, organophosphates).</div>
+          </div>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px">
           <div class="hook"><b>Species deficiencies — the most rewarding facts in this section:</b> ① <b>The cat has a deficient glucuronyl transferase</b>, so it cannot glucuronidate efficiently — hence its notorious sensitivity to <b>paracetamol (methaemoglobinaemia, Heinz bodies, facial oedema), aspirin, phenols and benzoic acid</b>. ② <b>The dog is a poor acetylator</b> (deficient N-acetyltransferase) — sulphonamide handling differs. ③ <b>The pig sulphates poorly.</b> ④ Neonates of all species have immature phase-II systems. Antidote logic follows directly: <b>N-acetylcysteine replenishes glutathione</b> in paracetamol poisoning.</div>

@@ -1,9 +1,10 @@
-/* Auto-generated from revision/unit*-rapid-revision.html — 60-Minute Rapid Revision Sheets */
+/* Auto-generated from revision/*.html — 60-Minute Rapid Revision Sheets (Theory + Practical) */
 window.rapidRevisionData = {
   "units": [
     {
       "unitId": "unit-1",
       "unitNo": 1,
+      "badge": "UNIT 1",
       "title": "General Veterinary Biochemistry",
       "short": "General Biochemistry",
       "pdfUrl": "revision pdf/Unit-1-Rapid-Revision.pdf",
@@ -38,6 +39,7 @@ window.rapidRevisionData = {
     {
       "unitId": "unit-2",
       "unitNo": 2,
+      "badge": "UNIT 2",
       "title": "Intermediary Metabolism",
       "short": "Intermediary Metabolism",
       "pdfUrl": "revision pdf/Unit-2-Rapid-Revision.pdf",
@@ -77,6 +79,7 @@ window.rapidRevisionData = {
     {
       "unitId": "unit-3",
       "unitNo": 3,
+      "badge": "UNIT 3",
       "title": "Veterinary Analytical Biochemistry",
       "short": "Analytical Biochemistry",
       "pdfUrl": "revision pdf/Unit-3-Rapid-Revision.pdf",
@@ -107,6 +110,31 @@ window.rapidRevisionData = {
           "subtitle": "Syllabus lines 10–12, plus the final recall bank"
         }
       ]
+    },
+    {
+      "unitId": "practical",
+      "unitNo": 4,
+      "badge": "PRACTICAL",
+      "title": "Practical Labs (Units 1–3)",
+      "short": "Practical Labs (22 Topics)",
+      "pdfUrl": "revision pdf/Practical-Rapid-Revision.pdf",
+      "sheets": [
+        {
+          "sheetNo": 1,
+          "title": "Practical Unit 1 — Solutions · Standardization · Buffers · Qualitative Tests",
+          "subtitle": "Practical syllabus Unit 1 (Topics 1–7) · ★ Newly Added"
+        },
+        {
+          "sheetNo": 2,
+          "title": "Practical Unit 2 — Kinetics · Blood Estimations · Milk Lactose · Flame Photometry",
+          "subtitle": "Practical syllabus Unit 2 (Topics 1–8) · ★ Newly Added"
+        },
+        {
+          "sheetNo": 3,
+          "title": "Practical Unit 3 — Urine · Enzymes · Lipids · Renal/LFT · 7-Species Reference",
+          "subtitle": "Practical syllabus Unit 3 (Topics 1–7) · ★ Newly Added"
+        }
+      ]
     }
   ],
   "cards": [
@@ -114,6 +142,7 @@ window.rapidRevisionData = {
       "id": "u1-r01",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Membranes · Transport · Donnan · pH & Buffers",
@@ -133,6 +162,7 @@ window.rapidRevisionData = {
       "id": "u1-r02",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Membranes · Transport · Donnan · pH & Buffers",
@@ -152,6 +182,7 @@ window.rapidRevisionData = {
       "id": "u1-r03",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Membranes · Transport · Donnan · pH & Buffers",
@@ -170,6 +201,7 @@ window.rapidRevisionData = {
       "id": "u1-r04",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Membranes · Transport · Donnan · pH & Buffers",
@@ -188,6 +220,7 @@ window.rapidRevisionData = {
       "id": "u1-r05",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Membranes · Transport · Donnan · pH & Buffers",
@@ -210,6 +243,7 @@ window.rapidRevisionData = {
       "id": "u1-r06",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Carbohydrates",
@@ -226,6 +260,7 @@ window.rapidRevisionData = {
       "id": "u1-r07",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Carbohydrates",
@@ -234,17 +269,19 @@ window.rapidRevisionData = {
       "title": "Monosaccharides — biological significance",
       "tone": "t",
       "tags": [
+        "fix",
         "table",
         "hook"
       ],
-      "preview": "Sugar Why it exists in the animal Ribose (deoxyribose) Backbone of RNA / DNA , ATP, GTP, NAD⁺, FAD, CoA, SAM. Sole source = HMP shunt . Ribose-5-P is the entry point of nucleotide synthesis. Glucose \"Blood suga…",
+      "preview": "Sugar Why it exists in the animal Ribose (deoxyribose) Backbone of RNA / DNA , ATP, GTP, NAD⁺, FAD, CoA, SAM. Ribose-5-P sole source = HMP shunt ( ✓ Clarified deoxyribose is made from ribonucleotide diphosphate…",
       "relatedTopic": "u1-t06",
-      "html": "<table>\n        <tr><th>Sugar</th><th>Why it exists in the animal</th></tr>\n        <tr><td class=\"k\">Ribose<br>(deoxyribose)</td><td>Backbone of <b>RNA / DNA</b>, ATP, GTP, NAD⁺, FAD, CoA, SAM. Sole source = <b>HMP shunt</b>. Ribose-5-P is the entry point of nucleotide synthesis.</td></tr>\n        <tr><td class=\"k\">Glucose</td><td>\"Blood sugar\", universal fuel; the <em>only</em> fuel for brain, RBC, renal medulla under normal conditions. Stored as glycogen, converted to fat.</td></tr>\n        <tr><td class=\"k\">Fructose</td><td>Ketohexose, <b>sweetest sugar</b>; enters glycolysis independent of insulin. <b>Chief energy source of spermatozoa</b> in bull/ram semen (fructolysis — a <em>semen-quality test</em>); high in fetal blood of ruminants.</td></tr>\n        <tr><td class=\"k\">Galactose</td><td>Made in the udder from glucose → <b>lactose synthesis</b>; component of cerebrosides, gangliosides, glycoproteins, blood-group antigens. Galactosaemia if metabolism blocked.</td></tr>\n        <tr><td class=\"k\">Mannose</td><td>Core sugar of N-linked <b>glycoproteins</b>; <b>mannose-6-phosphate is the address tag</b> that routes enzymes to lysosomes (I-cell disease when lost).</td></tr>\n        <tr><td class=\"k\">Amino<br>sugars</td><td>Glucosamine &amp; galactosamine → GAGs, cartilage, chitin; <b>sialic acid</b> caps glycoproteins &amp; determines RBC lifespan and virus attachment (influenza).</td></tr>\n      </table>\n      <div class=\"hook\"><b>Species hook:</b> ruminant blood glucose is only <em>45–60 mg/dL</em> (dog/cat 70–110) because dietary carbohydrate is fermented to VFA in the rumen — the ruminant is a <b>gluconeogenic animal living on propionate</b>. This single fact explains ketosis, pregnancy toxaemia and the whole of Unit 3.</div>"
+      "html": "<table>\n        <tr><th>Sugar</th><th>Why it exists in the animal</th></tr>\n        <tr><td class=\"k\">Ribose<br>(deoxyribose)</td><td>Backbone of <b>RNA / DNA</b>, ATP, GTP, NAD⁺, FAD, CoA, SAM. Ribose-5-P sole source = <b>HMP shunt</b> (<span class=\"tag-fix\">✓ Clarified</span> deoxyribose is made from ribonucleotide diphosphates via <b>ribonucleotide reductase</b>).</td></tr>\n        <tr><td class=\"k\">Glucose</td><td>\"Blood sugar\", universal fuel; the <em>only</em> fuel for brain, RBC, renal medulla under normal conditions. Stored as glycogen, converted to fat.</td></tr>\n        <tr><td class=\"k\">Fructose</td><td>Ketohexose, <b>sweetest sugar</b>; enters glycolysis independent of insulin. <b>Chief energy source of spermatozoa</b> in bull/ram semen (fructolysis — a <em>semen-quality test</em>); high in fetal blood of ruminants.</td></tr>\n        <tr><td class=\"k\">Galactose</td><td>Made in the udder from glucose → <b>lactose synthesis</b>; component of cerebrosides, gangliosides, glycoproteins, blood-group antigens. Galactosaemia if metabolism blocked.</td></tr>\n        <tr><td class=\"k\">Mannose</td><td>Core sugar of N-linked <b>glycoproteins</b>; <b>mannose-6-phosphate is the address tag</b> that routes enzymes to lysosomes (I-cell disease when lost).</td></tr>\n        <tr><td class=\"k\">Amino<br>sugars</td><td>Glucosamine &amp; galactosamine → GAGs, cartilage, chitin; <b>sialic acid</b> caps glycoproteins &amp; determines RBC lifespan and virus attachment (influenza).</td></tr>\n      </table>\n      <div class=\"hook\"><b>Species hook:</b> ruminant blood glucose is only <em>45–60 mg/dL</em> (dog/cat 70–110) because dietary carbohydrate is fermented to VFA in the rumen — the ruminant is a <b>gluconeogenic animal living on propionate</b>. This single fact explains ketosis, pregnancy toxaemia and the whole of Unit 3.</div>"
     },
     {
       "id": "u1-r08",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Carbohydrates",
@@ -265,6 +302,7 @@ window.rapidRevisionData = {
       "id": "u1-r09",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Carbohydrates",
@@ -284,6 +322,7 @@ window.rapidRevisionData = {
       "id": "u1-r10",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Carbohydrates",
@@ -304,6 +343,7 @@ window.rapidRevisionData = {
       "id": "u1-r11",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -322,6 +362,7 @@ window.rapidRevisionData = {
       "id": "u1-r12",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -340,6 +381,7 @@ window.rapidRevisionData = {
       "id": "u1-r13",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -359,6 +401,7 @@ window.rapidRevisionData = {
       "id": "u1-r14",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -367,16 +410,18 @@ window.rapidRevisionData = {
       "title": "Compound lipids — the ones examiners name",
       "tone": "p",
       "tags": [
+        "fix",
         "table"
       ],
       "preview": "Lipid Identity & role Lecithin (PC) Choline; most abundant phospholipid; emulsifier ; dipalmitoyl-lecithin = lung surfactant ; egg yolk Cephalin (PE) Ethanolamine; brain; role in blood coagulation (thromboplast…",
       "relatedTopic": "u1-t10",
-      "html": "<table>\n        <tr><th>Lipid</th><th>Identity &amp; role</th></tr>\n        <tr><td class=\"k\">Lecithin (PC)</td><td>Choline; most abundant phospholipid; <b>emulsifier</b>; dipalmitoyl-lecithin = <b>lung surfactant</b>; egg yolk</td></tr>\n        <tr><td class=\"k\">Cephalin (PE)</td><td>Ethanolamine; brain; role in <b>blood coagulation</b> (thromboplastin)</td></tr>\n        <tr><td class=\"k\">Phosphatidyl-<br>serine</td><td>Inner leaflet; externalised in <b>apoptosis</b>; procoagulant surface</td></tr>\n        <tr><td class=\"k\">Phosphatidyl-<br>inositol</td><td><b>PIP₂ → IP₃ + DAG</b>: the Ca²⁺ second-messenger system; GPI membrane anchors</td></tr>\n        <tr><td class=\"k\">Cardiolipin</td><td>Diphosphatidylglycerol — <b>found only in the inner mitochondrial membrane</b>; antigenic (VDRL antigen)</td></tr>\n        <tr><td class=\"k\">Plasmalogens</td><td>Ether linkage at C-1; abundant in <b>heart &amp; muscle</b>, myelin</td></tr>\n        <tr><td class=\"k\">Sphingomyelin</td><td><b>Only phospholipid with sphingosine, not glycerol</b>; myelin sheath; Niemann–Pick disease</td></tr>\n        <tr><td class=\"k\">Cerebrosides</td><td>Ceramide + <b>one</b> sugar (galactose); white matter; Gaucher/Krabbe</td></tr>\n        <tr><td class=\"k\">Gangliosides</td><td>Ceramide + oligosaccharide + <b>sialic acid</b>; GM1 is the <b>cholera-toxin receptor</b>; Tay–Sachs</td></tr>\n        <tr><td class=\"k\">Cholesterol</td><td>27-C, <b>cyclopentanoperhydrophenanthrene</b> ring, exclusively animal; precursor of <b>bile acids, vitamin D₃, all steroid hormones</b>; membrane fluidity buffer</td></tr>\n      </table>"
+      "html": "<table>\n        <tr><th>Lipid</th><th>Identity &amp; role</th></tr>\n        <tr><td class=\"k\">Lecithin (PC)</td><td>Choline; most abundant phospholipid; <b>emulsifier</b>; dipalmitoyl-lecithin = <b>lung surfactant</b>; egg yolk</td></tr>\n        <tr><td class=\"k\">Cephalin (PE)</td><td>Ethanolamine; brain; role in <b>blood coagulation</b> (thromboplastin)</td></tr>\n        <tr><td class=\"k\">Phosphatidyl-<br>serine</td><td>Inner leaflet; externalised in <b>apoptosis</b>; procoagulant surface</td></tr>\n        <tr><td class=\"k\">Phosphatidyl-<br>inositol</td><td><b>PIP₂ → IP₃ + DAG</b>: the Ca²⁺ second-messenger system; GPI membrane anchors</td></tr>\n        <tr><td class=\"k\">Cardiolipin</td><td>Diphosphatidylglycerol — <b>found only in the inner mitochondrial membrane</b>; antigenic (VDRL antigen)</td></tr>\n        <tr><td class=\"k\">Plasmalogens</td><td>Ether linkage at C-1; abundant in <b>heart &amp; muscle</b>, myelin</td></tr>\n        <tr><td class=\"k\">Sphingomyelin</td><td><b>Only phospholipid with sphingosine, not glycerol</b>; myelin sheath; Niemann–Pick disease</td></tr>\n        <tr><td class=\"k\">Cerebrosides</td><td>Ceramide + <b>one</b> sugar (galactose in brain/myelin; glucose in non-neural); <span class=\"tag-fix\">✓ Clarified</span> <b>Krabbe</b> (galactocerebroside) vs <b>Gaucher</b> (glucocerebroside)</td></tr>\n        <tr><td class=\"k\">Gangliosides</td><td>Ceramide + oligosaccharide + <b>sialic acid</b>; GM1 is the <b>cholera-toxin receptor</b>; Tay–Sachs</td></tr>\n        <tr><td class=\"k\">Cholesterol</td><td>27-C, <b>cyclopentanoperhydrophenanthrene</b> ring, exclusively animal; precursor of <b>bile acids, vitamin D₃, all steroid hormones</b>; membrane fluidity buffer</td></tr>\n      </table>"
     },
     {
       "id": "u1-r15",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -396,6 +441,7 @@ window.rapidRevisionData = {
       "id": "u1-r16",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Biochemistry of Lipids & Prostaglandins",
@@ -404,6 +450,7 @@ window.rapidRevisionData = {
       "title": "Prostaglandins & the eicosanoid tree",
       "tone": "c",
       "tags": [
+        "new",
         "table",
         "diagram",
         "hook",
@@ -411,12 +458,13 @@ window.rapidRevisionData = {
       ],
       "preview": "Eicosanoids = 20-carbon ( eicosa ) derivatives of arachidonic acid , released from membrane phospholipid by phospholipase A₂ . They are local hormones (autacoids) — made on demand, act on the cell of origin or…",
       "relatedTopic": "u1-t12",
-      "html": "<div class=\"grid\" style=\"gap:4mm\">\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Eicosanoids</b> = 20-carbon (<i>eicosa</i>) derivatives of <b>arachidonic acid</b>, released from membrane phospholipid by <b>phospholipase A₂</b>. They are <em>local hormones (autacoids)</em> — made on demand, act on the cell of origin or its neighbour, and are destroyed within seconds; they are <b>not stored</b>. Basic skeleton = prostanoic acid (cyclopentane ring + two side chains).</p>\n          <div class=\"flow\">\n            <span class=\"s\">Membrane phospholipid</span><span class=\"ar\">→</span><span class=\"cond\">phospholipase A₂ ⟂ corticosteroids</span><span class=\"ar\">→</span><span class=\"s\">Arachidonic acid</span>\n          </div>\n          <div class=\"flow\" style=\"margin-top:6px\">\n            <span class=\"ar\">├</span><span class=\"cond\">cyclo-oxygenase ⟂ NSAIDs / aspirin</span><span class=\"ar\">→</span><span class=\"s\">PGG₂ → PGH₂</span><span class=\"ar\">→</span><span class=\"s\">PGD/E/F, PGI₂, TXA₂</span>\n          </div>\n          <div class=\"flow\" style=\"margin-top:6px\">\n            <span class=\"ar\">└</span><span class=\"cond\">lipoxygenase</span><span class=\"ar\">→</span><span class=\"s\">HPETE</span><span class=\"ar\">→</span><span class=\"s\">Leukotrienes (LTB₄, LTC₄/D₄/E₄ = SRS-A)</span>\n          </div>\n          <ul class=\"l\">\n            <li><b>Nomenclature:</b> PG + letter (A–I, by ring substituent) + <em>subscript number = number of double bonds in the side chains</em>. Series 1 from dihomo-γ-linolenic, <b>series 2 from arachidonic (the important ones)</b>, series 3 from EPA — which is why fish-oil ω-3 gives <em>less inflammatory</em> eicosanoids.</li>\n            <li><b>Aspirin</b> irreversibly acetylates COX (platelets cannot resynthesise it → long antiplatelet effect); other <b>NSAIDs are reversible</b>; <b>corticosteroids block phospholipase A₂</b> and therefore switch off <em>both</em> arms — the reason steroids are broader anti-inflammatories than NSAIDs.</li>\n          </ul>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <table>\n            <tr><th>Eicosanoid</th><th>Chief source</th><th>Principal action</th></tr>\n            <tr><td class=\"k\">PGF<sub>2α</sub></td><td>Uterine endometrium</td><td><b>Luteolysis</b> + myometrial contraction — the basis of <b>oestrus synchronisation, induction of parturition, treatment of pyometra &amp; retained placenta</b> (dinoprost, cloprostenol)</td></tr>\n            <tr><td class=\"k\">PGE₂</td><td>Most tissues</td><td>Vasodilation, <b>fever &amp; pain sensitisation</b>, gastric mucus/bicarbonate <b>cytoprotection</b>, bronchodilation, cervical relaxation</td></tr>\n            <tr><td class=\"k\">PGI₂ (prostacyclin)</td><td>Vascular endothelium</td><td>Vasodilation, <b>inhibits platelet aggregation</b></td></tr>\n            <tr><td class=\"k\">TXA₂</td><td>Platelets</td><td>Vasoconstriction, <b>promotes platelet aggregation</b> — exact opposite of PGI₂</td></tr>\n            <tr><td class=\"k\">LTB₄</td><td>Leucocytes</td><td>Chemotaxis of neutrophils</td></tr>\n            <tr><td class=\"k\">LTC₄/D₄/E₄</td><td>Mast cells</td><td><b>SRS-A</b>: bronchoconstriction, ↑vascular permeability — anaphylaxis, equine asthma</td></tr>\n          </table>\n          <div class=\"hook\"><b>The PGI₂ ↔ TXA₂ balance</b> (endothelium vs platelet) governing haemostasis, and <b>PGF<sub>2α</sub> luteolysis</b>, are the two prostaglandin facts most likely to be asked in both objective and long-answer form.</div>\n          <div class=\"trap\"><b>Trap:</b> NSAID toxicity in dogs (gastric ulceration, renal papillary necrosis) is not a side reaction — it is the <em>predictable loss of PGE₂ cytoprotection and PGI₂-dependent renal perfusion</em>.</div>\n        </div>\n      </div>"
+      "html": "<div class=\"grid\" style=\"gap:4mm\">\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Eicosanoids</b> = 20-carbon (<i>eicosa</i>) derivatives of <b>arachidonic acid</b>, released from membrane phospholipid by <b>phospholipase A₂</b>. They are <em>local hormones (autacoids)</em> — made on demand, act on the cell of origin or its neighbour, and are destroyed within seconds; they are <b>not stored</b>. Basic skeleton = prostanoic acid (cyclopentane ring + two side chains).</p>\n          <div class=\"flow\">\n            <span class=\"s\">Membrane phospholipid</span><span class=\"ar\">→</span><span class=\"cond\">phospholipase A₂ ⟂ corticosteroids</span><span class=\"ar\">→</span><span class=\"s\">Arachidonic acid</span>\n          </div>\n          <div class=\"flow\" style=\"margin-top:6px\">\n            <span class=\"ar\">├</span><span class=\"cond\">cyclo-oxygenase ⟂ NSAIDs / aspirin</span><span class=\"ar\">→</span><span class=\"s\">PGG₂ → PGH₂</span><span class=\"ar\">→</span><span class=\"s\">PGD/E/F, PGI₂, TXA₂</span>\n          </div>\n          <div class=\"flow\" style=\"margin-top:6px\">\n            <span class=\"ar\">└</span><span class=\"cond\">lipoxygenase</span><span class=\"ar\">→</span><span class=\"s\">HPETE</span><span class=\"ar\">→</span><span class=\"s\">Leukotrienes (LTB₄, LTC₄/D₄/E₄ = SRS-A)</span>\n          </div>\n          <ul class=\"l\">\n            <li><b>Nomenclature:</b> PG + letter (A–I, by ring substituent) + <em>subscript number = number of double bonds in the side chains</em>. Series 1 from dihomo-γ-linolenic, <b>series 2 from arachidonic (the important ones)</b>, series 3 from EPA — which is why fish-oil ω-3 gives <em>less inflammatory</em> eicosanoids.</li>\n            <li><b>Aspirin</b> irreversibly acetylates COX (platelets cannot resynthesise it → long antiplatelet effect); other <b>NSAIDs are reversible</b>; <b>corticosteroids block phospholipase A₂</b> and therefore switch off <em>both</em> arms — the reason steroids are broader anti-inflammatories than NSAIDs.</li>\n          </ul>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <table>\n            <tr><th>Eicosanoid</th><th>Chief source</th><th>Principal action</th></tr>\n            <tr><td class=\"k\">PGF<sub>2α</sub></td><td>Uterine endometrium</td><td><b>Luteolysis</b> + myometrial contraction — the basis of <b>oestrus synchronisation, induction of parturition, treatment of pyometra &amp; retained placenta</b> (dinoprost, cloprostenol)</td></tr>\n            <tr><td class=\"k\">PGE₂</td><td>Most tissues</td><td>Vasodilation, <b>fever &amp; pain sensitisation</b>, gastric mucus/bicarbonate <b>cytoprotection</b>, bronchodilation, cervical relaxation</td></tr>\n            <tr><td class=\"k\">PGI₂ (prostacyclin)</td><td>Vascular endothelium</td><td>Vasodilation, <b>inhibits platelet aggregation</b></td></tr>\n            <tr><td class=\"k\">TXA₂</td><td>Platelets</td><td>Vasoconstriction, <b>promotes platelet aggregation</b> — exact opposite of PGI₂</td></tr>\n            <tr><td class=\"k\">LTB₄</td><td>Leucocytes</td><td>Chemotaxis of neutrophils</td></tr>\n            <tr><td class=\"k\">LTC₄/D₄/E₄</td><td>Mast cells</td><td><b>SRS-A</b>: bronchoconstriction, ↑vascular permeability — anaphylaxis, equine asthma</td></tr>\n          </table>\n          <div class=\"new-box\">\n            <span class=\"tag-new\">★ NEWLY ADDED · SYLLABUS ADDITION</span>\n            <div><b>COX-1 vs COX-2 &amp; Downstream Synthases:</b> <b>COX-1</b> is constitutive (gastric mucosal cytoprotection, renal perfusion, platelet TXA₂); <b>COX-2</b> is inducible at sites of inflammation (pain, fever). Downstream: <b>PGI₂ synthase</b> in vascular endothelium makes prostacyclin; <b>TXA₂ synthase</b> in platelets makes thromboxane A₂. Selective COX-2 inhibitors (meloxicam, carprofen, firocoxib) spare gastric COX-1 better than non-selective NSAIDs.</div>\n          </div>\n          <div class=\"hook\"><b>The PGI₂ ↔ TXA₂ balance</b> (endothelium vs platelet) governing haemostasis, and <b>PGF<sub>2α</sub> luteolysis</b>, are the two prostaglandin facts most likely to be asked in both objective and long-answer form.</div>\n          <div class=\"trap\"><b>Trap:</b> NSAID toxicity in dogs (gastric ulceration, renal papillary necrosis) is not a side reaction — it is the <em>predictable loss of PGE₂ cytoprotection and PGI₂-dependent renal perfusion</em>.</div>\n        </div>\n      </div>"
     },
     {
       "id": "u1-r17",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Proteins & Amino Acids",
@@ -436,6 +484,7 @@ window.rapidRevisionData = {
       "id": "u1-r18",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Proteins & Amino Acids",
@@ -454,6 +503,7 @@ window.rapidRevisionData = {
       "id": "u1-r19",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Proteins & Amino Acids",
@@ -461,15 +511,18 @@ window.rapidRevisionData = {
       "modNo": "19",
       "title": "Properties of proteins",
       "tone": "s",
-      "tags": [],
+      "tags": [
+        "new"
+      ],
       "preview": "Amphoteric & isoelectric point (pI): net charge zero at pI → minimum solubility, maximum precipitation, no movement in an electric field. Casein pI = 4.6 — the reason milk curdles when it sours or when acid/ren…",
       "relatedTopic": "u1-t13",
-      "html": "<ul class=\"l\">\n        <li><b>Amphoteric &amp; isoelectric point (pI):</b> net charge zero at pI → minimum solubility, maximum precipitation, no movement in an electric field. <b>Casein pI = 4.6</b> — the reason milk curdles when it sours or when acid/rennet is added, and the basis of paneer/dahi. Serum albumin pI ≈ 4.9.</li>\n        <li><b>Electrophoresis:</b> at pH 8.6 all plasma proteins are anionic and separate as <em>albumin → α₁ → α₂ → β → γ</em>. This is the direct link to <b>dysproteinaemias</b> in Unit 3.</li>\n        <li><b>Denaturation:</b> heat, extremes of pH, urea, guanidine, heavy metals, organic solvents, UV, vigorous shaking. <b>Secondary, tertiary and quaternary structure are destroyed; the peptide bonds of the primary structure remain intact.</b> Result: loss of biological activity, ↓solubility, ↑viscosity, ↑digestibility, exposure of −SH groups. Usually irreversible (boiled egg) but sometimes reversible (ribonuclease).</li>\n        <li><b>Precipitation:</b> by heavy-metal ions (Hg²⁺, Pb²⁺ — protein/egg white is a first-aid antidote), by alkaloidal reagents (tungstic, trichloroacetic, picric, sulphosalicylic acid — used for deproteinising blood before glucose estimation), by organic solvents, and by <b>salting out</b> — globulin at half saturation and albumin at full saturation with ammonium sulphate.</li>\n        <li><b>Colloidal nature:</b> large size, Tyndall effect, non-dialysable, exert osmotic (oncotic) pressure ≈ 25 mmHg.</li>\n      </ul>"
+      "html": "<ul class=\"l\">\n        <li><b>Amphoteric &amp; isoelectric point (pI):</b> net charge zero at pI → minimum solubility, maximum precipitation, no movement in an electric field. <b>Casein pI = 4.6</b> — the reason milk curdles when it sours or when acid/rennet is added, and the basis of paneer/dahi. Serum albumin pI ≈ 4.9.</li>\n        <li><b>Electrophoresis:</b> at pH 8.6 all plasma proteins are anionic and separate as <em>albumin → α₁ → α₂ → β → γ</em>. This is the direct link to <b>dysproteinaemias</b> in Unit 3.</li>\n        <li><b>Denaturation:</b> heat, extremes of pH, urea, guanidine, heavy metals, organic solvents, UV, vigorous shaking. <b>Secondary, tertiary and quaternary structure are destroyed; the peptide bonds of the primary structure remain intact.</b> Result: loss of biological activity, ↓solubility, ↑viscosity, ↑digestibility, exposure of −SH groups. Usually irreversible (boiled egg) but sometimes reversible (ribonuclease).</li>\n        <li><b>Precipitation:</b> by heavy-metal ions (Hg²⁺, Pb²⁺ — protein/egg white is a first-aid antidote), by alkaloidal reagents (tungstic, trichloroacetic, picric, sulphosalicylic acid — used for deproteinising blood before glucose estimation), by organic solvents, and by <b>salting out</b> — globulin at half saturation and albumin at full saturation with ammonium sulphate.</li>\n        <li><b>Colloidal nature:</b> large size, Tyndall effect, non-dialysable, exert osmotic (oncotic) pressure ≈ 25 mmHg.</li>\n      </ul>\n      <div class=\"new-box\">\n        <span class=\"tag-new\">★ NEWLY ADDED · SYLLABUS ADDITION</span>\n        <div><b>Key Clinical Precipitation Tests:</b> <b>Heller's nitric acid ring test</b> — layering urine over conc. HNO₃ yields a sharp white ring at the junction (detects albuminuria). <b>Heat &amp; acetic acid test</b> — boiling coagulates albumin/globulin at their pI; adding 1–2% acetic acid dissolves false-positive phosphates/carbonates while protein coagulum persists.</div>\n      </div>"
     },
     {
       "id": "u1-r20",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Proteins & Amino Acids",
@@ -478,18 +531,20 @@ window.rapidRevisionData = {
       "title": "Amino acids — structure & classification",
       "tone": "t",
       "tags": [
+        "fix",
         "table",
         "hook",
         "mnem"
       ],
       "preview": "General formula: a carbon bearing −NH₂, −COOH, −H and a distinguishing R group . All 20 protein amino acids are α-amino acids of the L-configuration ; glycine alone is optically inactive (R = H, no chiral carbo…",
       "relatedTopic": "u1-t14",
-      "html": "<p class=\"l\">General formula: a carbon bearing −NH₂, −COOH, −H and a distinguishing <b>R group</b>. All 20 protein amino acids are <b>α-amino acids of the L-configuration</b>; <b>glycine alone is optically inactive</b> (R = H, no chiral carbon).</p>\n      <table>\n        <tr><th>Basis</th><th>Groups</th></tr>\n        <tr><td class=\"k\">Side chain</td><td>Aliphatic (Gly, Ala, Val, Leu, Ile) · Hydroxyl (Ser, Thr, Tyr) · Sulphur (Cys, Met) · <b>Aromatic (Phe, Tyr, Trp — absorb at 280 nm; basis of protein estimation)</b> · Acidic (Asp, Glu) + amides (Asn, Gln) · <b>Basic (Lys, Arg, His)</b> · Imino (Pro — actually an imino acid, gives <em>yellow</em> with ninhydrin)</td></tr>\n        <tr><td class=\"k\">Polarity</td><td>Non-polar/hydrophobic (buried in core) vs polar uncharged vs charged</td></tr>\n        <tr><td class=\"k\">Nutrition</td><td><b>Essential (10)</b> · Semi-essential: <b>arginine &amp; histidine</b> (needed in growth) · Non-essential</td></tr>\n        <tr><td class=\"k\">Metabolic fate</td><td><b>Purely ketogenic: Leucine &amp; Lysine only.</b> Both keto- &amp; glucogenic: Phe, Tyr, Trp, Ile, Thr. All the rest glucogenic.</td></tr>\n      </table>\n      <div class=\"mnem\"><u>Essential amino acids — PVT TIM HALL:</u> <b>P</b>henylalanine, <b>V</b>aline, <b>T</b>hreonine, <b>T</b>ryptophan, <b>I</b>soleucine, <b>M</b>ethionine, <b>H</b>istidine, <b>A</b>rginine, <b>L</b>eucine, <b>L</b>ysine.<br><u>Ketogenic — \"Leu &amp; Lys are Kings\":</u> only these two.</div>\n      <div class=\"hook\"><b>Species &amp; feed hooks:</b> <b>lysine</b> is first-limiting in cereal-based pig diets; <b>methionine</b> first-limiting in poultry; <b>tryptophan</b> deficient in maize (pellagra, since Trp → niacin). <b>Glycine/serine is essential for poultry</b> (uric acid synthesis). <b>Taurine is essential for the cat</b> — deficiency causes <em>dilated cardiomyopathy and feline central retinal degeneration</em>; <b>arginine deficiency in the cat causes hyperammonaemia within hours</b>. Rumen microbes synthesise all EAA, so quality of dietary protein matters far less in adult ruminants (but <b>bypass/rumen-protected methionine &amp; lysine</b> raise milk protein).</div>"
+      "html": "<p class=\"l\">General formula: a carbon bearing −NH₂, −COOH, −H and a distinguishing <b>R group</b>. All 20 protein amino acids are <b>α-amino acids of the L-configuration</b>; <b>glycine alone is optically inactive</b> (R = H, no chiral carbon).</p>\n      <table>\n        <tr><th>Basis</th><th>Groups</th></tr>\n        <tr><td class=\"k\">Side chain</td><td>Aliphatic (Gly, Ala, Val, Leu, Ile) · Hydroxyl (Ser, Thr, Tyr) · Sulphur (Cys, Met) · <b>Aromatic (Phe, Tyr, Trp — <span class=\"tag-fix\">✓ Clarified</span> Trp &amp; Tyr absorb strongly at 280 nm; Phe absorbs weakly at ~257 nm)</b> · Acidic (Asp, Glu) + amides (Asn, Gln) · <b>Basic (Lys, Arg, His)</b> · Imino (Pro — actually an imino acid, gives <em>yellow</em> with ninhydrin)</td></tr>\n        <tr><td class=\"k\">Polarity</td><td>Non-polar/hydrophobic (buried in core) vs polar uncharged vs charged</td></tr>\n        <tr><td class=\"k\">Nutrition</td><td><b>Essential (10)</b> · Semi-essential: <b>arginine &amp; histidine</b> (needed in growth) · Non-essential</td></tr>\n        <tr><td class=\"k\">Metabolic fate</td><td><b>Purely ketogenic: Leucine &amp; Lysine only.</b> Both keto- &amp; glucogenic: Phe, Tyr, Trp, Ile, Thr. All the rest glucogenic.</td></tr>\n      </table>\n      <div class=\"mnem\"><u>Essential amino acids — PVT TIM HALL:</u> <b>P</b>henylalanine, <b>V</b>aline, <b>T</b>hreonine, <b>T</b>ryptophan, <b>I</b>soleucine, <b>M</b>ethionine, <b>H</b>istidine, <b>A</b>rginine, <b>L</b>eucine, <b>L</b>ysine.<br><u>Ketogenic — \"Leu &amp; Lys are Kings\":</u> only these two.</div>\n      <div class=\"hook\"><b>Species &amp; feed hooks:</b> <b>lysine</b> is first-limiting in cereal-based pig diets; <b>methionine</b> first-limiting in poultry; <b>tryptophan</b> deficient in maize (pellagra, since Trp → niacin). <b>Glycine/serine is essential for poultry</b> (uric acid synthesis). <b>Taurine is essential for the cat</b> — deficiency causes <em>dilated cardiomyopathy and feline central retinal degeneration</em>; <b>arginine deficiency in the cat causes hyperammonaemia within hours</b>. Rumen microbes synthesise all EAA, so quality of dietary protein matters far less in adult ruminants (but <b>bypass/rumen-protected methionine &amp; lysine</b> raise milk protein).</div>"
     },
     {
       "id": "u1-r21",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Proteins & Amino Acids",
@@ -511,6 +566,7 @@ window.rapidRevisionData = {
       "id": "u1-r22",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Nucleic Acids · Final Recall Bank",
@@ -519,17 +575,19 @@ window.rapidRevisionData = {
       "title": "Bases → nucleoside → nucleotide",
       "tone": "p",
       "tags": [
+        "fix",
         "diagram",
         "hook"
       ],
       "preview": "BASE purine / pyrimidine + PENTOSE ribose / deoxyribose = NUCLEOSIDE N-glycosidic bond +P NUCLEOTIDE ester at 5′-OH N-9 of purine or N-1 of pyrimidine joins C-1′ of the sugar · β-configuration Purines Fused 6+5…",
       "relatedTopic": "u1-t16",
-      "html": "<svg viewBox=\"0 0 340 60\" role=\"img\" aria-label=\"Assembly of a nucleotide from base, sugar and phosphate\">\n        <rect x=\"4\" y=\"16\" width=\"72\" height=\"26\" rx=\"3\" fill=\"var(--purple-w)\" stroke=\"var(--purple)\" stroke-width=\"1\"/>\n        <text x=\"40\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--purple)\">BASE</text>\n        <text x=\"40\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--ink-2)\">purine / pyrimidine</text>\n        <text x=\"88\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"11\" fill=\"var(--faint)\">+</text>\n        <rect x=\"100\" y=\"16\" width=\"72\" height=\"26\" rx=\"3\" fill=\"var(--teal-w)\" stroke=\"var(--teal)\" stroke-width=\"1\"/>\n        <text x=\"136\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--teal)\">PENTOSE</text>\n        <text x=\"136\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--ink-2)\">ribose / deoxyribose</text>\n        <text x=\"182\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"10\" fill=\"var(--faint)\">=</text>\n        <rect x=\"192\" y=\"16\" width=\"66\" height=\"26\" rx=\"3\" fill=\"var(--surface)\" stroke=\"var(--rule)\" stroke-width=\"1\"/>\n        <text x=\"225\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--ink)\">NUCLEOSIDE</text>\n        <text x=\"225\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.6\" fill=\"var(--ink-2)\">N-glycosidic bond</text>\n        <text x=\"266\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"11\" fill=\"var(--faint)\">+P</text>\n        <rect x=\"278\" y=\"16\" width=\"58\" height=\"26\" rx=\"3\" fill=\"var(--blue-w)\" stroke=\"var(--blue)\" stroke-width=\"1\"/>\n        <text x=\"307\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--blue)\">NUCLEOTIDE</text>\n        <text x=\"307\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.6\" fill=\"var(--ink-2)\">ester at 5′-OH</text>\n        <text x=\"4\" y=\"55\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--faint)\">N-9 of purine or N-1 of pyrimidine joins C-1′ of the sugar · β-configuration</text>\n      </svg>\n      <div class=\"dl\">\n        <dt>Purines</dt><dd>Fused 6+5 ring. <b>Adenine, Guanine</b>; also hypoxanthine, xanthine, <b>uric acid</b> (end product in birds &amp; reptiles = uricotelic; in Dalmatian dogs), and methylxanthines <b>caffeine &amp; theobromine</b> — theobromine of chocolate is the classic <em>canine toxicosis</em>.</dd>\n        <dt>Pyrimidines</dt><dd>Single 6-ring. <b>Cytosine (both), Thymine (DNA only), Uracil (RNA only)</b>; orotic acid is the pathway intermediate. Mnemonic: <b>CUT the PY</b> — Cytosine, Uracil, Thymine are PYrimidines.</dd>\n        <dt>Naming</dt><dd>Adenine→adenosine→AMP/ADP/ATP; Guanine→guanosine→GMP; Cytosine→cytidine; Uracil→uridine; Thymine→thymidine. Add \"deoxy\" for the DNA series.</dd>\n      </div>\n      <div class=\"hook\"><b>Biological significance of nucleotides (a guaranteed short note):</b> ① <b>energy currency</b> — ATP, GTP, and the high-energy phosphoanhydride bond; ② <b>second messengers</b> — cAMP, cGMP; ③ <b>coenzymes</b> — NAD⁺, NADP⁺, FAD, CoA, all built on an <em>adenine nucleotide</em>; ④ <b>activated carriers</b> — UDP-glucose (glycogen), CDP-choline (phospholipid), <b>SAM</b> (methyl), PAPS (sulphate, for GAGs &amp; detoxification); ⑤ <b>monomers</b> of DNA &amp; RNA; ⑥ allosteric regulators (ATP/AMP ratio); ⑦ drug targets — allopurinol, 5-fluorouracil, azathioprine.</div>"
+      "html": "<svg viewBox=\"0 0 340 60\" role=\"img\" aria-label=\"Assembly of a nucleotide from base, sugar and phosphate\">\n        <rect x=\"4\" y=\"16\" width=\"72\" height=\"26\" rx=\"3\" fill=\"var(--purple-w)\" stroke=\"var(--purple)\" stroke-width=\"1\"/>\n        <text x=\"40\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--purple)\">BASE</text>\n        <text x=\"40\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--ink-2)\">purine / pyrimidine</text>\n        <text x=\"88\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"11\" fill=\"var(--faint)\">+</text>\n        <rect x=\"100\" y=\"16\" width=\"72\" height=\"26\" rx=\"3\" fill=\"var(--teal-w)\" stroke=\"var(--teal)\" stroke-width=\"1\"/>\n        <text x=\"136\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--teal)\">PENTOSE</text>\n        <text x=\"136\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--ink-2)\">ribose / deoxyribose</text>\n        <text x=\"182\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"10\" fill=\"var(--faint)\">=</text>\n        <rect x=\"192\" y=\"16\" width=\"66\" height=\"26\" rx=\"3\" fill=\"var(--surface)\" stroke=\"var(--rule)\" stroke-width=\"1\"/>\n        <text x=\"225\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--ink)\">NUCLEOSIDE</text>\n        <text x=\"225\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.6\" fill=\"var(--ink-2)\">N-glycosidic bond</text>\n        <text x=\"266\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"11\" fill=\"var(--faint)\">+P</text>\n        <rect x=\"278\" y=\"16\" width=\"58\" height=\"26\" rx=\"3\" fill=\"var(--blue-w)\" stroke=\"var(--blue)\" stroke-width=\"1\"/>\n        <text x=\"307\" y=\"28\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"8\" font-weight=\"700\" fill=\"var(--blue)\">NUCLEOTIDE</text>\n        <text x=\"307\" y=\"37\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"6.6\" fill=\"var(--ink-2)\">ester at 5′-OH</text>\n        <text x=\"4\" y=\"55\" font-family=\"Inter\" font-size=\"6.8\" fill=\"var(--faint)\">N-9 of purine or N-1 of pyrimidine joins C-1′ of the sugar · β-configuration</text>\n      </svg>\n      <div class=\"dl\">\n        <dt>Purines</dt><dd>Fused 6+5 ring. <b>Adenine, Guanine</b>; also hypoxanthine, xanthine, <b>uric acid</b> (end product in birds &amp; reptiles = uricotelic), and methylxanthines <b>caffeine &amp; theobromine</b> — theobromine of chocolate is the classic <em>canine toxicosis</em>.<div class=\"fix-box\" style=\"margin-top:5px\"><span class=\"tag-fix\">✓ CLARIFIED · PREVIOUSLY ON PRINTED SHEET</span><span class=\"fix-was\">Previously: uric acid (end product in birds &amp; reptiles = uricotelic; in Dalmatian dogs)</span><span><b>Now Corrected:</b> Dalmatian dogs <em>possess hepatic uricase</em>, but carry an autosomal recessive defect in the <b>SLC2A9 urate transporter</b> (impairing hepatic uptake and renal reabsorption), causing urinary excretion of uric acid instead of allantoin.</span></div></dd>\n        <dt>Pyrimidines</dt><dd>Single 6-ring. <b>Cytosine (both), Thymine (DNA only), Uracil (RNA only)</b>; orotic acid is the pathway intermediate. Mnemonic: <b>CUT the PY</b> — Cytosine, Uracil, Thymine are PYrimidines.</dd>\n        <dt>Naming</dt><dd>Adenine→adenosine→AMP/ADP/ATP; Guanine→guanosine→GMP; Cytosine→cytidine; Uracil→uridine; Thymine→thymidine. Add \"deoxy\" for the DNA series.</dd>\n      </div>\n      <div class=\"hook\"><b>Biological significance of nucleotides (a guaranteed short note):</b> ① <b>energy currency</b> — ATP, GTP, and the high-energy phosphoanhydride bond; ② <b>second messengers</b> — cAMP, cGMP; ③ <b>coenzymes</b> — NAD⁺, NADP⁺, FAD, CoA, all built on an <em>adenine nucleotide</em>; ④ <b>activated carriers</b> — UDP-glucose (glycogen), CDP-choline (phospholipid), <b>SAM</b> (methyl), PAPS (sulphate, for GAGs &amp; detoxification); ⑤ <b>monomers</b> of DNA &amp; RNA; ⑥ allosteric regulators (ATP/AMP ratio); ⑦ drug targets — allopurinol, 5-fluorouracil, azathioprine.</div>"
     },
     {
       "id": "u1-r23",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Nucleic Acids · Final Recall Bank",
@@ -548,6 +606,7 @@ window.rapidRevisionData = {
       "id": "u1-r24",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Nucleic Acids · Final Recall Bank",
@@ -567,6 +626,7 @@ window.rapidRevisionData = {
       "id": "u1-r25",
       "unitId": "unit-1",
       "unitNo": 1,
+      "unitBadge": "UNIT 1",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Nucleic Acids · Final Recall Bank",
@@ -586,6 +646,7 @@ window.rapidRevisionData = {
       "id": "u2-r01",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 1,
       "totalSheets": 6,
       "sheetTitle": "Enzymes I — Nature, Classification, Cofactors, Active Site",
@@ -606,6 +667,7 @@ window.rapidRevisionData = {
       "id": "u2-r02",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 1,
       "totalSheets": 6,
       "sheetTitle": "Enzymes I — Nature, Classification, Cofactors, Active Site",
@@ -614,17 +676,19 @@ window.rapidRevisionData = {
       "title": "Cofactor · coenzyme · prosthetic group",
       "tone": "t",
       "tags": [
+        "fix",
         "table",
         "diagram"
       ],
       "preview": "Apoenzyme protein, inactive + Cofactor metal or coenzyme = Holoenzyme active Coenzyme Loosely, non-covalently bound , dissociates freely, behaves as a second substrate / co-substrate and must be regenerated — N…",
       "relatedTopic": "u2-t02",
-      "html": "<div class=\"flow\">\n        <span class=\"s\">Apoenzyme<br><span style=\"font-weight:400;\">protein, inactive</span></span><span class=\"ar\">+</span><span class=\"s\">Cofactor<br><span style=\"font-weight:400;\">metal or coenzyme</span></span><span class=\"ar\">=</span><span class=\"s\"><b>Holoenzyme</b><br><span style=\"font-weight:400;\">active</span></span>\n      </div>\n      <div class=\"dl\">\n        <dt>Coenzyme</dt><dd><b>Loosely, non-covalently bound</b>, dissociates freely, behaves as a <em>second substrate / co-substrate</em> and must be regenerated — NAD⁺, NADP⁺, CoA, THF.</dd>\n        <dt>Prosthetic group</dt><dd><b>Tightly or covalently bound</b>, stays with the enzyme through the cycle — FAD, biotin, haem, pyridoxal phosphate, lipoic acid.</dd>\n        <dt>Activator</dt><dd>Metal ion required for activity or for substrate binding (metal-activated enzymes); if firmly held the enzyme is a <b>metalloenzyme</b>.</dd>\n      </div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Vitamin</th><th>Coenzyme</th><th>Reaction type</th><th>Deficiency in animals</th></tr>\n        <tr><td class=\"k\">B₁ Thiamine</td><td>TPP</td><td><b>Oxidative decarboxylation</b>, transketolase</td><td><b>Polioencephalomalacia</b> (thiaminase, ruminants); <b>Chastek paralysis</b> — raw fish, fox/mink/cat</td></tr>\n        <tr><td class=\"k\">B₂ Riboflavin</td><td>FMN, FAD</td><td>Hydrogen transfer</td><td>Curled-toe paralysis in chicks</td></tr>\n        <tr><td class=\"k\">B₃ Niacin</td><td>NAD⁺, NADP⁺</td><td>Hydride transfer</td><td><b>Black tongue</b> in dogs; from tryptophan 60 : 1</td></tr>\n        <tr><td class=\"k\">B₅ Pantothenate</td><td>CoA, ACP</td><td>Acyl transfer</td><td>Goose-stepping in pigs, dermatitis</td></tr>\n        <tr><td class=\"k\">B₆ Pyridoxine</td><td><b>PLP</b></td><td><b>Transamination, decarboxylation</b>, deamination, ALA synthase</td><td>Convulsions, microcytic anaemia</td></tr>\n        <tr><td class=\"k\">B₇ Biotin</td><td>Biocytin</td><td><b>Carboxylation (CO₂ fixation)</b></td><td>Bound by <b>avidin</b> of raw egg white; foot-pad lesions in poultry</td></tr>\n        <tr><td class=\"k\">B₉ Folate</td><td>THF</td><td><b>One-carbon transfer</b></td><td>Megaloblastic anaemia; sulphonamide target in bacteria</td></tr>\n        <tr><td class=\"k\">B₁₂ Cobalamin</td><td>Methyl- &amp; deoxyadenosyl-cobalamin</td><td><b>Methylmalonyl-CoA mutase</b>, homocysteine methylation</td><td><b>Cobalt deficiency in ruminants</b> — blocks propionate → glucose; \"pine/wasting disease\"</td></tr>\n        <tr><td class=\"k\">Lipoic acid</td><td>Lipoamide</td><td>Acyl transfer in PDH / α-KGDH</td><td>—</td></tr>\n      </table>\n      </div>\n      <div class=\"chips\">\n        <span class=\"chip\"><b>Zn</b> carbonic anhydrase, carboxypeptidase, LDH</span>\n        <span class=\"chip\"><b>Mg</b> all kinases &amp; ATP reactions</span>\n        <span class=\"chip\"><b>Mn</b> arginase</span>\n        <span class=\"chip\"><b>Cu</b> cytochrome oxidase, tyrosinase, SOD, ceruloplasmin</span>\n        <span class=\"chip\"><b>Fe</b> catalase, peroxidase, cytochromes</span>\n        <span class=\"chip\"><b>Se</b> glutathione peroxidase — <em>white muscle disease</em></span>\n        <span class=\"chip\"><b>Mo</b> xanthine oxidase</span>\n        <span class=\"chip\"><b>Ni</b> urease</span>\n      </div>"
+      "html": "<div class=\"flow\">\n        <span class=\"s\">Apoenzyme<br><span style=\"font-weight:400;\">protein, inactive</span></span><span class=\"ar\">+</span><span class=\"s\">Cofactor<br><span style=\"font-weight:400;\">metal or coenzyme</span></span><span class=\"ar\">=</span><span class=\"s\"><b>Holoenzyme</b><br><span style=\"font-weight:400;\">active</span></span>\n      </div>\n      <div class=\"dl\">\n        <dt>Coenzyme</dt><dd><b>Loosely, non-covalently bound</b>, dissociates freely, behaves as a <em>second substrate / co-substrate</em> and must be regenerated — NAD⁺, NADP⁺, CoA, THF.</dd>\n        <dt>Prosthetic group</dt><dd><b>Tightly or covalently bound</b>, stays with the enzyme through the cycle — FAD, biotin, haem, pyridoxal phosphate, lipoic acid.</dd>\n        <dt>Activator</dt><dd>Metal ion required for activity or for substrate binding (metal-activated enzymes); if firmly held the enzyme is a <b>metalloenzyme</b>.</dd>\n      </div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Vitamin</th><th>Coenzyme</th><th>Reaction type</th><th>Deficiency in animals</th></tr>\n        <tr><td class=\"k\">B₁ Thiamine</td><td>TPP</td><td><b>Oxidative decarboxylation</b>, transketolase</td><td><b>Polioencephalomalacia</b> (thiaminase, ruminants); <b>Chastek paralysis</b> — raw fish, fox/mink/cat</td></tr>\n        <tr><td class=\"k\">B₂ Riboflavin</td><td>FMN, FAD</td><td>Hydrogen transfer</td><td>Curled-toe paralysis in chicks</td></tr>\n        <tr><td class=\"k\">B₃ Niacin</td><td>NAD⁺, NADP⁺</td><td>Hydride transfer</td><td><b>Black tongue</b> in dogs; from tryptophan 60 : 1</td></tr>\n        <tr><td class=\"k\">B₅ Pantothenate</td><td>CoA, ACP</td><td>Acyl transfer</td><td>Goose-stepping in pigs, dermatitis</td></tr>\n        <tr><td class=\"k\">B₆ Pyridoxine</td><td><b>PLP</b></td><td><b>Transamination, decarboxylation</b>, deamination, ALA synthase</td><td>Convulsions, microcytic anaemia</td></tr>\n        <tr><td class=\"k\">B₇ Biotin</td><td>Biocytin</td><td><b>Carboxylation (CO₂ fixation)</b></td><td>Bound by <b>avidin</b> of raw egg white; foot-pad lesions in poultry</td></tr>\n        <tr><td class=\"k\">B₉ Folate</td><td>THF</td><td><b>One-carbon transfer</b></td><td>Megaloblastic anaemia; sulphonamide target in bacteria</td></tr>\n        <tr><td class=\"k\">B₁₂ Cobalamin</td><td>Methyl- &amp; deoxyadenosyl-cobalamin</td><td><b>Methylmalonyl-CoA mutase</b>, homocysteine methylation</td><td><b>Cobalt deficiency in ruminants</b> — blocks propionate → glucose; \"pine/wasting disease\"</td></tr>\n        <tr><td class=\"k\">Lipoic acid</td><td>Lipoamide</td><td>Acyl transfer in PDH / α-KGDH</td><td>—</td></tr>\n      </table>\n      </div>\n      <div class=\"chips\">\n        <span class=\"chip\"><b>Zn</b> carbonic anhydrase, carboxypeptidase, <b>alcohol dehydrogenase (ADH), ALP</b></span>\n        <span class=\"chip\"><b>Mg</b> all kinases &amp; ATP reactions</span>\n        <span class=\"chip\"><b>Mn</b> arginase</span>\n        <span class=\"chip\"><b>Cu</b> cytochrome oxidase, tyrosinase, SOD, ceruloplasmin</span>\n        <span class=\"chip\"><b>Fe</b> catalase, peroxidase, cytochromes</span>\n        <span class=\"chip\"><b>Se</b> glutathione peroxidase — <em>white muscle disease</em></span>\n        <span class=\"chip\"><b>Mo</b> xanthine oxidase</span>\n        <span class=\"chip\"><b>Ni</b> urease</span>\n      </div>\n      <div class=\"fix-box\"><span class=\"tag-fix\">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class=\"fix-was\">Previously: Zn — carbonic anhydrase, carboxypeptidase, LDH</span><span><b>Now Corrected:</b> Mammalian <b>LDH is NOT a zinc metalloenzyme</b> (uses NAD⁺/NADH without Zn²⁺). The classic Zn²⁺ dehydrogenase is <b>alcohol dehydrogenase (ADH)</b>, alongside carbonic anhydrase, carboxypeptidase, ALP, and Cu/Zn-SOD.</span></div>"
     },
     {
       "id": "u2-r03",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 1,
       "totalSheets": 6,
       "sheetTitle": "Enzymes I — Nature, Classification, Cofactors, Active Site",
@@ -644,6 +708,7 @@ window.rapidRevisionData = {
       "id": "u2-r04",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 1,
       "totalSheets": 6,
       "sheetTitle": "Enzymes I — Nature, Classification, Cofactors, Active Site",
@@ -665,6 +730,7 @@ window.rapidRevisionData = {
       "id": "u2-r05",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 2,
       "totalSheets": 6,
       "sheetTitle": "Enzymes II — Kinetics, Units, Inhibition, Allostery",
@@ -684,6 +750,7 @@ window.rapidRevisionData = {
       "id": "u2-r06",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 2,
       "totalSheets": 6,
       "sheetTitle": "Enzymes II — Kinetics, Units, Inhibition, Allostery",
@@ -704,6 +771,7 @@ window.rapidRevisionData = {
       "id": "u2-r07",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 2,
       "totalSheets": 6,
       "sheetTitle": "Enzymes II — Kinetics, Units, Inhibition, Allostery",
@@ -724,6 +792,7 @@ window.rapidRevisionData = {
       "id": "u2-r08",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 3,
       "totalSheets": 6,
       "sheetTitle": "Biological Oxidation · ETC · Oxidative Phosphorylation",
@@ -743,6 +812,7 @@ window.rapidRevisionData = {
       "id": "u2-r09",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 3,
       "totalSheets": 6,
       "sheetTitle": "Biological Oxidation · ETC · Oxidative Phosphorylation",
@@ -761,6 +831,7 @@ window.rapidRevisionData = {
       "id": "u2-r10",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 3,
       "totalSheets": 6,
       "sheetTitle": "Biological Oxidation · ETC · Oxidative Phosphorylation",
@@ -782,6 +853,7 @@ window.rapidRevisionData = {
       "id": "u2-r11",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 4,
       "totalSheets": 6,
       "sheetTitle": "Carbohydrate Metabolism",
@@ -802,6 +874,7 @@ window.rapidRevisionData = {
       "id": "u2-r12",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 4,
       "totalSheets": 6,
       "sheetTitle": "Carbohydrate Metabolism",
@@ -821,6 +894,7 @@ window.rapidRevisionData = {
       "id": "u2-r13",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 4,
       "totalSheets": 6,
       "sheetTitle": "Carbohydrate Metabolism",
@@ -840,6 +914,7 @@ window.rapidRevisionData = {
       "id": "u2-r14",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 4,
       "totalSheets": 6,
       "sheetTitle": "Carbohydrate Metabolism",
@@ -862,6 +937,7 @@ window.rapidRevisionData = {
       "id": "u2-r15",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 5,
       "totalSheets": 6,
       "sheetTitle": "Lipid Metabolism & Protein Metabolism",
@@ -870,17 +946,19 @@ window.rapidRevisionData = {
       "title": "β-oxidation of fatty acids (Knoop)",
       "tone": "c",
       "tags": [
+        "fix",
         "diagram",
         "mnem"
       ],
       "preview": "Fatty acid cytosol acyl-CoA synthetase (thiokinase) · ATP→AMP+PPi = 2 ~P spent → Acyl-CoA carnitine shuttle : CPT-I (rate-limiting, inhibited by malonyl-CoA) → translocase → CPT-II → Matrix Four repeating steps…",
       "relatedTopic": "u2-t15",
-      "html": "<div class=\"flow\">\n        <span class=\"s\">Fatty acid<br><span style=\"font-weight:400;\">cytosol</span></span><span class=\"cond\">acyl-CoA synthetase (thiokinase) · ATP→AMP+PPi = <b>2 ~P spent</b></span><span class=\"ar\">→</span><span class=\"s\">Acyl-CoA</span><span class=\"cond\"><b>carnitine shuttle</b>: CPT-I (rate-limiting, inhibited by malonyl-CoA) → translocase → CPT-II</span><span class=\"ar\">→</span><span class=\"s\">Matrix</span>\n      </div>\n      <p class=\"l\"><b>Four repeating steps, each cycle shortening the chain by two carbons</b> — mnemonic <b>\"Ox–Hy–Ox–Th\"</b>:</p>\n      <ol style=\"margin:0;padding-left:13px;display:flex;flex-direction:column;gap:1.6px\">\n        <li style=\"color:var(--ink-2)\"><b>Oxidation</b> — acyl-CoA dehydrogenase → <b>FADH₂</b></li>\n        <li style=\"color:var(--ink-2)\"><b>Hydration</b> — enoyl-CoA hydratase</li>\n        <li style=\"color:var(--ink-2)\"><b>Oxidation</b> — β-hydroxyacyl-CoA dehydrogenase → <b>NADH</b></li>\n        <li style=\"color:var(--ink-2)\"><b>Thiolysis</b> — thiolase → <b>acetyl-CoA</b> + acyl-CoA (n−2)</li>\n      </ol>\n      <div class=\"mnem\"><u>Palmitate (C16) bioenergetics — memorise the arithmetic:</u> <b>7 cycles → 8 acetyl-CoA + 7 FADH₂ + 7 NADH</b>.<br><span class=\"m\">(8 × 10) + (7 × 1.5) + (7 × 2.5) = 80 + 10.5 + 17.5 = 108 − 2 (activation) = <b>106 ATP</b></span> &nbsp;(classical figures: 129 − 2 = <b>129</b>).<br>Cycles = <span class=\"m\">(n/2) − 1</span>; acetyl-CoA = <span class=\"m\">n/2</span>.</div>\n      <ul class=\"l\">\n        <li><b>Carnitine</b> is synthesised from <b>lysine + methionine</b> and is the obligatory ferry for long-chain fatty acids; short and medium chains enter freely. <b>Malonyl-CoA inhibits CPT-I</b> — the elegant switch that stops the cell burning and building fat at once.</li>\n        <li><b>Odd-chain fatty acids</b> end in <b>propionyl-CoA → methylmalonyl-CoA →(B₁₂)→ succinyl-CoA</b> — the only part of a fatty acid that is <b>glucogenic</b>. Unsaturated fatty acids need an extra <b>isomerase and reductase</b>. <b>Very-long-chain fatty acids are shortened in peroxisomes</b>; α-oxidation handles branched phytanic acid; ω-oxidation is a minor microsomal route.</li>\n      </ul>"
+      "html": "<div class=\"flow\">\n        <span class=\"s\">Fatty acid<br><span style=\"font-weight:400;\">cytosol</span></span><span class=\"cond\">acyl-CoA synthetase (thiokinase) · ATP→AMP+PPi = <b>2 ~P spent</b></span><span class=\"ar\">→</span><span class=\"s\">Acyl-CoA</span><span class=\"cond\"><b>carnitine shuttle</b>: CPT-I (rate-limiting, inhibited by malonyl-CoA) → translocase → CPT-II</span><span class=\"ar\">→</span><span class=\"s\">Matrix</span>\n      </div>\n      <p class=\"l\"><b>Four repeating steps, each cycle shortening the chain by two carbons</b> — mnemonic <b>\"Ox–Hy–Ox–Th\"</b>:</p>\n      <ol style=\"margin:0;padding-left:13px;display:flex;flex-direction:column;gap:1.6px\">\n        <li style=\"color:var(--ink-2)\"><b>Oxidation</b> — acyl-CoA dehydrogenase → <b>FADH₂</b></li>\n        <li style=\"color:var(--ink-2)\"><b>Hydration</b> — enoyl-CoA hydratase</li>\n        <li style=\"color:var(--ink-2)\"><b>Oxidation</b> — β-hydroxyacyl-CoA dehydrogenase → <b>NADH</b></li>\n        <li style=\"color:var(--ink-2)\"><b>Thiolysis</b> — thiolase → <b>acetyl-CoA</b> + acyl-CoA (n−2)</li>\n      </ol>\n      <div class=\"mnem\"><u>Palmitate (C16) bioenergetics — memorise the arithmetic:</u> <b>7 cycles → 8 acetyl-CoA + 7 FADH₂ + 7 NADH</b>.<br><span class=\"m\">(8 × 10) + (7 × 1.5) + (7 × 2.5) = 80 + 10.5 + 17.5 = 108 − 2 (activation) = <b>106 ATP</b></span> &nbsp;(classical figures: <b>131 − 2 = 129</b>).<br>Cycles = <span class=\"m\">(n/2) − 1</span>; acetyl-CoA = <span class=\"m\">n/2</span>.</div>\n      <div class=\"fix-box\"><span class=\"tag-fix\">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class=\"fix-was\">Previously: (classical figures: 129 − 2 = 129)</span><span><b>Now Corrected:</b> Classical gross yield = (8×12) + (7×2) + (7×3) = <b>131 ATP</b>, minus <b>2</b> for activation = <b>129 net ATP</b> (modern P/O = <b>106 net ATP</b>).</span></div>\n      <ul class=\"l\">\n        <li><b>Carnitine</b> is synthesised from <b>lysine + methionine</b> and is the obligatory ferry for long-chain fatty acids; short and medium chains enter freely. <b>Malonyl-CoA inhibits CPT-I</b> — the elegant switch that stops the cell burning and building fat at once.</li>\n        <li><b>Odd-chain fatty acids</b> end in <b>propionyl-CoA → methylmalonyl-CoA →(B₁₂)→ succinyl-CoA</b> — the only part of a fatty acid that is <b>glucogenic</b>. Unsaturated fatty acids need an extra <b>isomerase and reductase</b>. <b>Very-long-chain fatty acids are shortened in peroxisomes</b>; α-oxidation handles branched phytanic acid; ω-oxidation is a minor microsomal route.</li>\n      </ul>"
     },
     {
       "id": "u2-r16",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 5,
       "totalSheets": 6,
       "sheetTitle": "Lipid Metabolism & Protein Metabolism",
@@ -889,18 +967,20 @@ window.rapidRevisionData = {
       "title": "Ketone-body formation & fatty acid biosynthesis",
       "tone": "a",
       "tags": [
+        "fix",
         "diagram",
         "hook",
         "trap"
       ],
       "preview": "Ketogenesis — liver mitochondria only, by the HMG-CoA pathway. 2 Acetyl-CoA → Acetoacetyl-CoA HMG-CoA synthase — rate-limiting → HMG-CoA HMG-CoA lyase → Acetoacetate Acetoacetate BHB dehydrogenase, NADH → β-hyd…",
       "relatedTopic": "u2-t16",
-      "html": "<p class=\"l\"><b>Ketogenesis — liver mitochondria only, by the HMG-CoA pathway.</b></p>\n      <div class=\"flow\">\n        <span class=\"s\">2 Acetyl-CoA</span><span class=\"ar\">→</span><span class=\"s\">Acetoacetyl-CoA</span><span class=\"cond\"><b>HMG-CoA synthase</b> — rate-limiting</span><span class=\"ar\">→</span><span class=\"s\">HMG-CoA</span><span class=\"cond\">HMG-CoA lyase</span><span class=\"ar\">→</span><span class=\"s\"><b>Acetoacetate</b></span>\n      </div>\n      <div class=\"flow\" style=\"margin-top:6px;\">\n        <span class=\"s\">Acetoacetate</span><span class=\"cond\">BHB dehydrogenase, NADH</span><span class=\"ar\">→</span><span class=\"s\"><b>β-hydroxybutyrate</b> — the major one</span><span class=\"ar\">·</span><span class=\"cond\">spontaneous decarboxylation</span><span class=\"ar\">→</span><span class=\"s\"><b>Acetone</b> — exhaled, \"sweet breath\"</span>\n      </div>\n      <ul class=\"l\">\n        <li><b>The liver makes ketones but cannot use them</b> — it lacks <b>thiophorase (succinyl-CoA : acetoacetate CoA transferase)</b>. Heart, skeletal muscle, renal cortex and, in prolonged starvation, the <b>brain</b> oxidise them; ketone bodies are water-soluble, need no carrier and <b>spare glucose</b>.</li>\n        <li><b>Trigger in every species:</b> low insulin / high glucagon → unrestrained lipolysis → acetyl-CoA floods the liver, while <b>oxaloacetate is drained away into gluconeogenesis</b>, so acetyl-CoA cannot enter the TCA cycle. Hence the classical statement — <b>\"fat burns in the flame of carbohydrate.\"</b></li>\n        <li><b>Causes:</b> starvation, high-fat/low-carbohydrate diet, <b>diabetes mellitus</b>, <b>bovine ketosis</b> of early lactation, <b>pregnancy toxaemia</b> of the ewe and doe.</li>\n      </ul>\n      <div class=\"hook\"><b>Ruminant twist:</b> β-hydroxybutyrate is a <em>normal</em> ruminant metabolite — the rumen epithelium converts absorbed <b>butyrate</b> to BHB during every meal. Ketosis is therefore a matter of degree, and BHB is the field test: <b>&lt;1.0 mmol/L normal · 1.2–1.4 subclinical · &gt;2.6–3.0 clinical ketosis</b>.</div>\n      <p class=\"l\"><b>Fatty acid biosynthesis (de novo lipogenesis) — cytosol.</b> Acetyl-CoA is exported from the mitochondrion as <b>citrate</b> (ATP-citrate lyase). <b>Acetyl-CoA carboxylase is the rate-limiting enzyme</b>: it needs <b>biotin, CO₂ and ATP</b>, is <b>activated by citrate and insulin</b> and <b>inhibited by palmitoyl-CoA, glucagon and adrenaline</b>, and it makes <b>malonyl-CoA</b>. <b>Fatty acid synthase</b>, a multienzyme dimer carrying <b>ACP (phosphopantetheine, from pantothenic acid)</b>, then repeats condensation → reduction → dehydration → reduction and <b>stops at palmitate (C16)</b>. Per palmitate: <b>8 acetyl-CoA, 7 ATP, 14 NADPH</b> (from the HMP shunt and malic enzyme). Elongation and desaturation (Δ9, Δ6, Δ5 only) follow in the ER.</p>\n      <div class=\"trap\"><b>Species trap:</b> in <b>ruminants the principal site of lipogenesis is adipose tissue and the mammary gland, not the liver</b>, and the starting material is <b>acetate absorbed from the rumen</b>, not citrate-derived acetyl-CoA. This is why a low-fibre ration (less acetate) causes <b>milk-fat depression</b>.</div>"
+      "html": "<p class=\"l\"><b>Ketogenesis — liver mitochondria only, by the HMG-CoA pathway.</b></p>\n      <div class=\"flow\">\n        <span class=\"s\">2 Acetyl-CoA</span><span class=\"ar\">→</span><span class=\"s\">Acetoacetyl-CoA</span><span class=\"cond\"><b>HMG-CoA synthase</b> — rate-limiting</span><span class=\"ar\">→</span><span class=\"s\">HMG-CoA</span><span class=\"cond\">HMG-CoA lyase</span><span class=\"ar\">→</span><span class=\"s\"><b>Acetoacetate</b></span>\n      </div>\n      <div class=\"flow\" style=\"margin-top:6px;\">\n        <span class=\"s\">Acetoacetate</span><span class=\"cond\">BHB dehydrogenase, NADH</span><span class=\"ar\">→</span><span class=\"s\"><b>β-hydroxybutyrate</b> — the major one</span><span class=\"ar\">·</span><span class=\"cond\">spontaneous decarboxylation</span><span class=\"ar\">→</span><span class=\"s\"><b>Acetone</b> — exhaled, \"sweet breath\"</span>\n      </div>\n      <ul class=\"l\">\n        <li><b>The liver makes ketones but cannot use them</b> — it lacks <b>thiophorase (succinyl-CoA : acetoacetate CoA transferase)</b>. Heart, skeletal muscle, renal cortex and, in prolonged starvation, the <b>brain</b> oxidise them; ketone bodies are water-soluble, need no carrier and <b>spare glucose</b>.</li>\n        <li><b>Trigger in every species:</b> low insulin / high glucagon → unrestrained lipolysis → acetyl-CoA floods the liver, while <b>oxaloacetate is drained away into gluconeogenesis</b>, so acetyl-CoA cannot enter the TCA cycle. Hence the classical statement — <b>\"fat burns in the flame of carbohydrate.\"</b></li>\n        <li><b>Causes:</b> starvation, high-fat/low-carbohydrate diet, <b>diabetes mellitus</b>, <b>bovine ketosis</b> of early lactation, <b>pregnancy toxaemia</b> of the ewe and doe.</li>\n      </ul>\n      <div class=\"hook\"><b>Ruminant twist:</b> β-hydroxybutyrate is a <em>normal</em> ruminant metabolite — the rumen epithelium converts absorbed <b>butyrate</b> to BHB during every meal. Ketosis is therefore a matter of degree, and BHB is the field test: <b>&lt;1.0 mmol/L normal · 1.2–1.4 subclinical · &gt;2.6–3.0 clinical ketosis</b>.</div>\n      <p class=\"l\"><b>Fatty acid biosynthesis (de novo lipogenesis) — cytosol.</b> Acetyl-CoA is exported from the mitochondrion as <b>citrate</b> (ATP-citrate lyase). <b>Acetyl-CoA carboxylase is the rate-limiting enzyme</b>: it needs <b>biotin, CO₂ and ATP</b>, is <b>activated by citrate and insulin</b> and <b>inhibited by palmitoyl-CoA, glucagon and adrenaline</b>, and it makes <b>malonyl-CoA</b>. <b>Fatty acid synthase</b>, a multienzyme dimer carrying <b>ACP (phosphopantetheine, from pantothenic acid)</b>, then repeats condensation → reduction → dehydration → reduction and <b>stops at palmitate (C16)</b>. Per palmitate: <b>8 acetyl-CoA, 7 ATP, 14 NADPH</b> (from the HMP shunt and malic enzyme). Elongation and desaturation (Δ9, Δ6, Δ5 only; <span class=\"tag-fix\">✓ Clarified</span> <b>Δ6 negligible in cats</b>) follow in the ER.</p>\n      <div class=\"trap\"><b>Species trap:</b> in <b>ruminants the principal site of lipogenesis is adipose tissue and the mammary gland, not the liver</b>, and the starting material is <b>acetate absorbed from the rumen</b>, not citrate-derived acetyl-CoA. This is why a low-fibre ration (less acetate) causes <b>milk-fat depression</b>.</div>"
     },
     {
       "id": "u2-r17",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 5,
       "totalSheets": 6,
       "sheetTitle": "Lipid Metabolism & Protein Metabolism",
@@ -921,6 +1001,7 @@ window.rapidRevisionData = {
       "id": "u2-r18",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 6,
       "totalSheets": 6,
       "sheetTitle": "Nucleotide Metabolism · DNA & RNA Synthesis · Integration",
@@ -929,16 +1010,18 @@ window.rapidRevisionData = {
       "title": "Purine & pyrimidine metabolism",
       "tone": "p",
       "tags": [
+        "fix",
         "hook"
       ],
       "preview": "Purine — de novo Built on the ribose : R-5-P →(PRPP synthetase)→ PRPP →( glutamine-PRPP amidotransferase — committed, rate-limiting step, feedback-inhibited by AMP, GMP and IMP )→ 11 steps → IMP → AMP (needs GT…",
       "relatedTopic": "u2-t20",
-      "html": "<div class=\"dl\">\n        <dt>Purine —<br>de novo</dt><dd>Built <b>on the ribose</b>: R-5-P →(PRPP synthetase)→ <b>PRPP</b> →(<b>glutamine-PRPP amidotransferase — committed, rate-limiting step, feedback-inhibited by AMP, GMP and IMP</b>)→ 11 steps → <b>IMP</b> → AMP (needs <b>GTP</b> + aspartate) or GMP (needs <b>ATP</b> + glutamine). The reciprocal ATP/GTP requirement keeps the two pools balanced. Atoms come from glycine, glutamine, aspartate, CO₂ and formyl-THF.</dd>\n        <dt>Purine —<br>salvage</dt><dd><b>HGPRT</b> (hypoxanthine, guanine) and <b>APRT</b> (adenine) reattach free bases to PRPP — energetically far cheaper, and vital in brain and bone marrow, which cannot synthesise de novo.</dd>\n        <dt>Purine —<br>catabolism</dt><dd>AMP/GMP → inosine/guanosine → <b>hypoxanthine → xanthine → uric acid</b> by <b>xanthine oxidase (a molybdenum flavoprotein of liver and intestinal mucosa)</b>. Most mammals then convert uric acid to soluble <b>allantoin</b> by <b>uricase</b>.</dd>\n        <dt>Pyrimidine</dt><dd>The <b>ring is made first and attached to PRPP afterwards</b>. <b>CPS-II</b> (cytosolic, uses glutamine, <em>needs no N-acetylglutamate</em>) is rate-limiting → carbamoyl aspartate → dihydroorotate → orotate → OMP → <b>UMP → UTP → CTP</b>. <b>dTMP</b> comes from dUMP by <b>thymidylate synthase</b> using N⁵,N¹⁰-methylene-THF.</dd>\n        <dt>Deoxy-<br>ribonucleotides</dt><dd><b>Ribonucleotide reductase</b> reduces NDP → dNDP using <b>thioredoxin</b>; allosterically regulated; inhibited by hydroxyurea.</dd>\n      </div>\n      <div class=\"hook\"><b>The three points that always appear:</b> ① <b>Birds and reptiles are uricotelic</b> — they lack uricase and excrete uric acid as a paste; overload gives <b>avian visceral and articular gout</b> (high-protein ration, renal damage, water deprivation). ② The <b>Dalmatian dog</b> handles urate abnormally and forms <b>urate uroliths</b>. ③ <b>Allopurinol</b> is a <em>suicide inhibitor of xanthine oxidase</em>; <b>5-fluorouracil</b> blocks thymidylate synthase and <b>methotrexate</b> blocks dihydrofolate reductase — the classical antimetabolites. Pyrimidine catabolism, by contrast, gives soluble β-alanine and β-aminoisobutyrate, so <b>pyrimidines never form stones</b>.</div>"
+      "html": "<div class=\"dl\">\n        <dt>Purine —<br>de novo</dt><dd>Built <b>on the ribose</b>: R-5-P →(PRPP synthetase)→ <b>PRPP</b> →(<b>glutamine-PRPP amidotransferase — committed, rate-limiting step, feedback-inhibited by AMP, GMP and IMP</b>)→ 11 steps → <b>IMP</b> → AMP (needs <b>GTP</b> + aspartate) or GMP (needs <b>ATP</b> + glutamine). The reciprocal ATP/GTP requirement keeps the two pools balanced. Atoms come from glycine, glutamine, aspartate, CO₂ and formyl-THF.</dd>\n        <dt>Purine —<br>salvage</dt><dd><b>HGPRT</b> (hypoxanthine, guanine) and <b>APRT</b> (adenine) reattach free bases to PRPP — energetically far cheaper, and vital in brain and bone marrow, which cannot synthesise de novo.</dd>\n        <dt>Purine —<br>catabolism</dt><dd>AMP → IMP/inosine → <b>hypoxanthine → xanthine → uric acid</b>; GMP → guanosine → <b>guanine → xanthine → uric acid</b> (<span class=\"tag-fix\">✓ Clarified</span> GMP goes via guanine directly to xanthine, bypassing hypoxanthine), catalysed by <b>xanthine oxidase (a molybdenum flavoprotein of liver and intestinal mucosa)</b>. Most mammals then convert uric acid to soluble <b>allantoin</b> by <b>uricase</b>.</dd>\n        <dt>Pyrimidine</dt><dd>The <b>ring is made first and attached to PRPP afterwards</b>. <b>CPS-II</b> (cytosolic, uses glutamine, <em>needs no N-acetylglutamate</em>) is rate-limiting → carbamoyl aspartate → dihydroorotate → orotate → OMP → <b>UMP → UTP → CTP</b>. <b>dTMP</b> comes from dUMP by <b>thymidylate synthase</b> using N⁵,N¹⁰-methylene-THF.</dd>\n        <dt>Deoxy-<br>ribonucleotides</dt><dd><b>Ribonucleotide reductase</b> reduces NDP → dNDP using <b>thioredoxin</b>; allosterically regulated; inhibited by hydroxyurea.</dd>\n      </div>\n      <div class=\"hook\"><b>The three points that always appear:</b> ① <b>Birds and reptiles are uricotelic</b> — they lack uricase and excrete uric acid as a paste; overload gives <b>avian visceral and articular gout</b> (high-protein ration, renal damage, water deprivation). ② The <b>Dalmatian dog</b> handles urate abnormally and forms <b>urate uroliths</b>. ③ <b>Allopurinol</b> is a <em>suicide inhibitor of xanthine oxidase</em>; <b>5-fluorouracil</b> blocks thymidylate synthase and <b>methotrexate</b> blocks dihydrofolate reductase — the classical antimetabolites. Pyrimidine catabolism, by contrast, gives soluble β-alanine and β-aminoisobutyrate, so <b>pyrimidines never form stones</b>.</div>"
     },
     {
       "id": "u2-r19",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 6,
       "totalSheets": 6,
       "sheetTitle": "Nucleotide Metabolism · DNA & RNA Synthesis · Integration",
@@ -947,16 +1030,18 @@ window.rapidRevisionData = {
       "title": "DNA & RNA biosynthesis and its regulation",
       "tone": "t",
       "tags": [
+        "new",
         "diagram"
       ],
       "preview": "Replication is semi-conservative (Meselson–Stahl), bidirectional from an origin, and every polymerase works only 5′→3′ . Helicase unwinds → SSB + topoisomerase/gyrase → Primase lays RNA primer → DNA pol III ext…",
       "relatedTopic": "u2-t21",
-      "html": "<p class=\"l\"><b>Replication</b> is <b>semi-conservative</b> (Meselson–Stahl), bidirectional from an origin, and every polymerase works <b>only 5′→3′</b>.</p>\n      <div class=\"flow\">\n        <span class=\"s\">Helicase unwinds</span><span class=\"ar\">→</span><span class=\"s\">SSB + topoisomerase/gyrase</span><span class=\"ar\">→</span><span class=\"s\">Primase lays RNA primer</span><span class=\"ar\">→</span><span class=\"s\">DNA pol III extends</span><span class=\"ar\">→</span><span class=\"s\">Pol I removes primer</span><span class=\"ar\">→</span><span class=\"s\">Ligase seals</span>\n      </div>\n      <ul class=\"l\">\n        <li><b>Leading strand continuous; lagging strand discontinuous as Okazaki fragments.</b> Fidelity comes from the <b>3′→5′ exonuclease proofreading</b> of the polymerase. Eukaryotic polymerases: α (primase), δ and ε (elongation), γ (mitochondrial); telomerase extends chromosome ends.</li>\n        <li><b>Transcription:</b> DNA-dependent RNA polymerase, <b>needs no primer</b>, reads the <b>template (antisense) strand 3′→5′</b> and builds RNA 5′→3′. Prokaryotic core α₂ββ′ω + <b>sigma factor</b> for promoter recognition (<b>Pribnow box TATAAT at −10</b>), <b>rho factor</b> for termination. Eukaryotes: <b>RNA pol I → rRNA, pol II → mRNA, pol III → tRNA &amp; 5S</b>; TATA (Hogness) box.</li>\n        <li><b>Post-transcriptional processing</b> of eukaryotic mRNA: <b>5′ capping with 7-methylguanosine, 3′ polyadenylation, and splicing out of introns by the spliceosome</b>.</li>\n        <li><b>Inhibitors worth naming:</b> <b>rifampicin</b> → bacterial RNA polymerase; <b>actinomycin D</b> → intercalates DNA; <b>α-amanitin</b> → RNA pol II (<em>Amanita</em> mushroom poisoning); <b>fluoroquinolones</b> → DNA gyrase; acyclovir/AZT → nucleoside analogues.</li>\n        <li><b>Regulation — Jacob &amp; Monod operon model.</b> <b>lac operon (inducible)</b>: allolactose inactivates the repressor, transcription begins; superimposed <b>catabolite repression</b> by glucose via cAMP–CAP. <b>trp operon (repressible)</b>: tryptophan acts as co-repressor and switches the operon off. In eukaryotes: promoters and <b>enhancers, transcription factors, steroid-hormone response elements, DNA methylation, histone acetylation and miRNA</b>.</li>\n        <li><b>Translation:</b> the genetic code is a <b>triplet, degenerate, non-overlapping, comma-less and near-universal</b>; <b>AUG</b> starts, <b>UAA/UAG/UGA</b> stop; wobble at the third base. Antibiotics: <b>streptomycin &amp; aminoglycosides (30 S, misreading), tetracycline (30 S A-site), chloramphenicol (50 S peptidyl transferase), macrolides (50 S translocation)</b>.</li>\n      </ul>"
+      "html": "<p class=\"l\"><b>Replication</b> is <b>semi-conservative</b> (Meselson–Stahl), bidirectional from an origin, and every polymerase works <b>only 5′→3′</b>.</p>\n      <div class=\"flow\">\n        <span class=\"s\">Helicase unwinds</span><span class=\"ar\">→</span><span class=\"s\">SSB + topoisomerase/gyrase</span><span class=\"ar\">→</span><span class=\"s\">Primase lays RNA primer</span><span class=\"ar\">→</span><span class=\"s\">DNA pol III extends</span><span class=\"ar\">→</span><span class=\"s\">Pol I removes primer</span><span class=\"ar\">→</span><span class=\"s\">Ligase seals</span>\n      </div>\n      <ul class=\"l\">\n        <li><b>Leading strand continuous; lagging strand discontinuous as Okazaki fragments.</b> Fidelity comes from the <b>3′→5′ exonuclease proofreading</b> of the polymerase. Eukaryotic polymerases: α (primase), δ and ε (elongation), γ (mitochondrial); telomerase extends chromosome ends.</li>\n        <li><b>Transcription:</b> DNA-dependent RNA polymerase, <b>needs no primer</b>, reads the <b>template (antisense) strand 3′→5′</b> and builds RNA 5′→3′. Prokaryotic core α₂ββ′ω + <b>sigma factor</b> for promoter recognition (<b>Pribnow box TATAAT at −10</b>), <b>rho factor</b> for termination. Eukaryotes: <b>RNA pol I → rRNA, pol II → mRNA, pol III → tRNA &amp; 5S</b>; TATA (Hogness) box.</li>\n        <li><b>Post-transcriptional processing</b> of eukaryotic mRNA: <b>5′ capping with 7-methylguanosine, 3′ polyadenylation, and splicing out of introns by the spliceosome</b>.</li>\n        <li><b>Inhibitors worth naming:</b> <b>rifampicin</b> → bacterial RNA polymerase; <b>actinomycin D</b> → intercalates DNA; <b>α-amanitin</b> → RNA pol II (<em>Amanita</em> mushroom poisoning); <b>fluoroquinolones</b> → DNA gyrase; acyclovir/AZT → nucleoside analogues.</li>\n        <li><b>Regulation — Jacob &amp; Monod operon model.</b> <b>lac operon (inducible)</b>: allolactose inactivates the repressor, transcription begins; superimposed <b>catabolite repression</b> by glucose via cAMP–CAP. <b>trp operon (repressible)</b>: tryptophan acts as co-repressor and switches the operon off. In eukaryotes: promoters and <b>enhancers, transcription factors, steroid-hormone response elements, DNA methylation, histone acetylation and miRNA</b>.</li>\n        <li><b>Translation:</b> the genetic code is a <b>triplet, degenerate, non-overlapping, comma-less and near-universal</b>; <b>AUG</b> starts, <b>UAA/UAG/UGA</b> stop; wobble at the third base. Antibiotics: <b>streptomycin &amp; aminoglycosides (30 S, misreading), tetracycline (30 S A-site), chloramphenicol (50 S peptidyl transferase), macrolides (50 S translocation)</b>.</li>\n      </ul>\n      <div class=\"new-box\">\n        <span class=\"tag-new\">★ NEWLY ADDED · SYLLABUS ADDITION (PROTEIN BIOSYNTHESIS)</span>\n        <div><b>Steps &amp; Energetics of Translation:</b> ① <b>Activation</b> — <b>aminoacyl-tRNA synthetase</b> charges 3′-CCA of tRNA using <b>ATP → AMP + PPi (2 ~P spent)</b>, ensuring fidelity. ② <b>Initiation</b> — <b>Shine–Dalgarno</b> sequence (prokaryotes, <b>fMet-tRNA</b>) vs 5′-cap/Kozak scanning (eukaryotes, <b>Met-tRNA</b>) binds at the <b>P-site</b> with IFs + GTP. ③ <b>Elongation</b> — incoming aa-tRNA enters <b>A-site</b> via <b>EF-Tu (eEF-1α) + GTP</b>; <b>peptidyl transferase (23S/28S rRNA ribozyme)</b> forms the peptide bond; <b>EF-G (eEF-2) + GTP</b> translocates peptidyl-tRNA to P-site and empty tRNA to E-site (<b>4 ~P total per peptide bond</b>). ④ <b>Termination</b> — stop codon recognized by <b>release factors (RF)</b>.</div>\n        <div><b>Post-Translational Modifications (PTMs):</b> signal-peptide cleavage, disulphide bonding, prolyl/lysyl hydroxylation (<b>Vitamin C</b>, collagen), <b>γ-carboxylation of glutamate</b> (<b>Vitamin K</b>, clotting factors II, VII, IX, X), phosphorylation &amp; glycosylation.</div>\n      </div>"
     },
     {
       "id": "u2-r20",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 6,
       "totalSheets": 6,
       "sheetTitle": "Nucleotide Metabolism · DNA & RNA Synthesis · Integration",
@@ -977,6 +1062,7 @@ window.rapidRevisionData = {
       "id": "u2-r21",
       "unitId": "unit-2",
       "unitNo": 2,
+      "unitBadge": "UNIT 2",
       "sheetNo": 6,
       "totalSheets": 6,
       "sheetTitle": "Nucleotide Metabolism · DNA & RNA Synthesis · Integration",
@@ -996,6 +1082,7 @@ window.rapidRevisionData = {
       "id": "u3-r01",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Blood Sugar Regulation · Diabetes · Tests for Carbohydrate Disturbance",
@@ -1016,6 +1103,7 @@ window.rapidRevisionData = {
       "id": "u3-r02",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Blood Sugar Regulation · Diabetes · Tests for Carbohydrate Disturbance",
@@ -1035,6 +1123,7 @@ window.rapidRevisionData = {
       "id": "u3-r03",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 1,
       "totalSheets": 5,
       "sheetTitle": "Blood Sugar Regulation · Diabetes · Tests for Carbohydrate Disturbance",
@@ -1043,17 +1132,19 @@ window.rapidRevisionData = {
       "title": "Biochemical tests for disturbance of carbohydrate metabolism",
       "tone": "a",
       "tags": [
+        "fix",
         "table",
         "hook"
       ],
       "preview": "Test Principle Interpretation Fasting blood glucose GOD-POD (glucose oxidase–peroxidase) enzymatic method; or o-toluidine, Folin–Wu, Nelson–Somogyi (older) The primary screen. Collect in NaF-oxalate (grey top)…",
       "relatedTopic": "u3-t04",
-      "html": "<table>\n        <tr><th>Test</th><th>Principle</th><th>Interpretation</th></tr>\n        <tr><td class=\"k\">Fasting blood glucose</td><td>GOD-POD (glucose oxidase–peroxidase) enzymatic method; or o-toluidine, Folin–Wu, Nelson–Somogyi (older)</td><td>The primary screen. Collect in <b>NaF-oxalate (grey top)</b> or separate serum within 30 min</td></tr>\n        <tr><td class=\"k\">Urine sugar</td><td><b>Benedict's</b> (reducing sugars, non-specific) vs <b>glucose-oxidase strip</b> (specific for glucose)</td><td>Glycosuria = blood glucose above the renal threshold, <em>or</em> a proximal tubular defect</td></tr>\n        <tr><td class=\"k\">Ketone bodies</td><td><b>Rothera's nitroprusside test</b> / dipstick — detects <b>acetoacetate and acetone but NOT β-hydroxybutyrate</b></td><td>Ketonuria/ketonaemia. In serious ketosis most of the ketone is BHB, so the test <em>underestimates</em> severity</td></tr>\n        <tr><td class=\"k\">Serum / milk BHB</td><td>BHB dehydrogenase, hand-held meter; milk BHB test strips cow-side</td><td><b>The reference analyte for bovine ketosis</b>: &lt;1.0 normal, 1.2–1.4 subclinical, &gt;2.6–3.0 clinical</td></tr>\n        <tr><td class=\"k\">Glucose tolerance test (GTT)</td><td>Oral or intravenous glucose load, then serial sampling</td><td>Diabetic curve: high fasting value, exaggerated peak, <b>delayed return to baseline</b>. Rarely needed and unreliable in the cat</td></tr>\n        <tr><td class=\"k\">Insulin tolerance /<br>insulin : glucose ratio</td><td>Response to exogenous insulin; paired insulin and glucose</td><td>Insulin resistance; confirmation of <b>insulinoma</b></td></tr>\n        <tr><td class=\"k\">Fructosamine</td><td>Glycated serum proteins — reflects <b>the previous 1–3 weeks</b></td><td>Separates true diabetes from <b>stress hyperglycaemia</b>; monitors control</td></tr>\n        <tr><td class=\"k\">Glycated Hb (HbA1c)</td><td>Glycation of haemoglobin — reflects 2–3 months</td><td>Long-term glycaemic control</td></tr>\n        <tr><td class=\"k\">Ancillary</td><td>Urine specific gravity, serum electrolytes, blood gas &amp; anion gap, serum lipids, ALT/ALP, urine culture</td><td>Assess ketoacidosis, dehydration and complications</td></tr>\n      </table>\n      <div class=\"hook\"><b>Guaranteed short note:</b> \"<em>Benedict's test</em>\" — alkaline cupric citrate is reduced by a free carbonyl group; the sequence of colours <b>blue → green → yellow → orange → brick-red</b> grades roughly 0.5 %, 1 %, 1.5 % and 2 % of reducing sugar. It is positive for <em>any</em> reducing sugar (lactose in the lactating animal, fructose, galactose, and reducing drug metabolites), which is exactly why a <b>glucose-oxidase strip</b> is needed to prove that the sugar is glucose.</div>"
+      "html": "<table>\n        <tr><th>Test</th><th>Principle</th><th>Interpretation</th></tr>\n        <tr><td class=\"k\">Fasting blood glucose</td><td>GOD-POD (glucose oxidase–peroxidase) enzymatic method; or o-toluidine, Folin–Wu, Nelson–Somogyi (older)</td><td>The primary screen. Collect in <b>NaF-oxalate (grey top)</b> or separate serum within 30 min</td></tr>\n        <tr><td class=\"k\">Urine sugar</td><td><b>Benedict's</b> (reducing sugars, non-specific) vs <b>glucose-oxidase strip</b> (specific for glucose)</td><td>Glycosuria = blood glucose above the renal threshold, <em>or</em> a proximal tubular defect</td></tr>\n        <tr><td class=\"k\">Ketone bodies</td><td><b>Rothera's nitroprusside test</b> / dipstick — detects <b>acetoacetate and acetone but NOT β-hydroxybutyrate</b></td><td>Ketonuria/ketonaemia. In serious ketosis most of the ketone is BHB, so the test <em>underestimates</em> severity</td></tr>\n        <tr><td class=\"k\">Serum / milk BHB</td><td>BHB dehydrogenase, hand-held meter; milk BHB test strips cow-side</td><td><b>The reference analyte for bovine ketosis</b>: &lt;1.0 normal, 1.2–1.4 subclinical, &gt;2.6–3.0 clinical</td></tr>\n        <tr><td class=\"k\">Glucose tolerance test (GTT)</td><td>Oral or intravenous glucose load, then serial sampling</td><td>Diabetic curve: high fasting value, exaggerated peak, <b>delayed return to baseline</b>. Rarely needed and unreliable in the cat</td></tr>\n        <tr><td class=\"k\">Insulin tolerance /<br>insulin : glucose ratio</td><td>Response to exogenous insulin; paired insulin and glucose</td><td>Insulin resistance; confirmation of <b>insulinoma</b></td></tr>\n        <tr><td class=\"k\">Fructosamine</td><td>Glycated serum proteins — reflects <b>the previous 1–3 weeks</b></td><td>Separates true diabetes from <b>stress hyperglycaemia</b>; monitors control</td></tr>\n        <tr><td class=\"k\">Glycated Hb (HbA1c)</td><td>Non-enzymatic glycation (Amadori adduct) of haemoglobin — reflects <b>2–3 months in dogs</b> (<span class=\"tag-fix\">✓ Clarified</span> ~1–2 months in cats due to shorter ~70-day RBC lifespan)</td><td>Long-term glycaemic control</td></tr>\n        <tr><td class=\"k\">Ancillary</td><td>Urine specific gravity, serum electrolytes, blood gas &amp; anion gap, serum lipids, ALT/ALP, urine culture</td><td>Assess ketoacidosis, dehydration and complications</td></tr>\n      </table>\n      <div class=\"hook\"><b>Guaranteed short note:</b> \"<em>Benedict's test</em>\" — alkaline cupric citrate is reduced by a free carbonyl group; the sequence of colours <b>blue → green → yellow → orange → brick-red</b> grades roughly 0.5 %, 1 %, 1.5 % and 2 % of reducing sugar. It is positive for <em>any</em> reducing sugar (lactose in the lactating animal, fructose, galactose, and reducing drug metabolites), which is exactly why a <b>glucose-oxidase strip</b> is needed to prove that the sugar is glucose.</div>"
     },
     {
       "id": "u3-r04",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Ruminant & Neonatal Energy Disorders · Plasma Proteins",
@@ -1075,6 +1166,7 @@ window.rapidRevisionData = {
       "id": "u3-r05",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Ruminant & Neonatal Energy Disorders · Plasma Proteins",
@@ -1088,12 +1180,13 @@ window.rapidRevisionData = {
       ],
       "preview": "All plasma proteins except the immunoglobulins are made in the liver. On cellulose-acetate electrophoresis at pH 8.6 they separate — fastest to slowest — as albumin → α₁ → α₂ → β → γ . Fraction Chief members Fu…",
       "relatedTopic": "u3-t05",
-      "html": "<p class=\"l\"><b>All plasma proteins except the immunoglobulins are made in the liver.</b> On <b>cellulose-acetate electrophoresis at pH 8.6</b> they separate — fastest to slowest — as <b>albumin → α₁ → α₂ → β → γ</b>.</p>\n      <table>\n        <tr><th>Fraction</th><th>Chief members</th><th>Function &amp; diagnostic meaning</th></tr>\n        <tr><td class=\"k\">Albumin</td><td>Albumin (the single largest fraction)</td><td><b>≈75–80 % of colloid osmotic pressure</b>; transports bilirubin, free fatty acids, calcium, hormones and drugs; a <b>negative acute-phase protein</b>; the body's protein reserve</td></tr>\n        <tr><td class=\"k\">α₁</td><td>α₁-antitrypsin, α₁-acid glycoprotein, HDL</td><td>Antiprotease, acute-phase</td></tr>\n        <tr><td class=\"k\">α₂</td><td><b>Haptoglobin</b>, ceruloplasmin, α₂-macroglobulin</td><td>Haptoglobin binds free haemoglobin — <b>falls in intravascular haemolysis</b>; ceruloplasmin carries copper</td></tr>\n        <tr><td class=\"k\">β</td><td><b>Transferrin</b>, complement C3, fibrinogen, β-lipoprotein, <b>IgM</b></td><td>Iron transport, complement</td></tr>\n        <tr><td class=\"k\">γ</td><td><b>Immunoglobulins IgG, IgA, IgM, IgE</b></td><td>Humoral immunity; made by plasma cells, <em>not</em> by the liver</td></tr>\n      </table>\n      <div class=\"vals\">\n        <div class=\"val\"><span class=\"v\">6–8</span><span class=\"c\">total protein, g/dL</span></div>\n        <div class=\"val\"><span class=\"v\">2.5–4.5</span><span class=\"c\">albumin, g/dL</span></div>\n        <div class=\"val\"><span class=\"v\">0.6–1.2</span><span class=\"c\">A : G ratio, cattle</span></div>\n        <div class=\"val\"><span class=\"v\">0.7–1.1</span><span class=\"c\">A : G ratio, dog</span></div>\n      </div>\n      <ul class=\"l\">\n        <li><b>Hypoalbuminaemia</b> — reduced synthesis (chronic liver disease, malnutrition, chronic inflammation), increased loss (<b>protein-losing nephropathy — glomerulonephritis, amyloidosis; protein-losing enteropathy; burns; severe haemorrhage</b>), or sequestration. Consequences: <b>oedema, ascites and effusions</b> once albumin falls below ≈1.5 g/dL — the direct application of oncotic pressure and the Donnan effect from Unit 1.</li>\n        <li><b>Hyperglobulinaemia</b> — <b>polyclonal</b> (a broad-based γ peak: chronic infection, ehrlichiosis, FIP, trypanosomiasis, dirofilariasis, chronic dermatitis, liver disease) or <b>monoclonal</b> (a tall narrow spike: <b>multiple myeloma, plasmacytoma, lymphoma, monoclonal gammopathy</b>).</li>\n        <li><b>A : G ratio</b> falls in almost every chronic disease — either because albumin falls, globulin rises, or both. A total protein that looks normal can hide a severe dysproteinaemia, which is why <b>the ratio, not the total, is the diagnostic figure</b>.</li>\n        <li><b>Failure of passive transfer</b> in the calf, foal, lamb and kid — inadequate colostral IgG gives a low total protein and low γ fraction in the first days of life; screened by <b>total protein by refractometer, zinc sulphate turbidity, glutaraldehyde coagulation or GGT</b>.</li>\n      </ul>"
+      "html": "<p class=\"l\"><b>All plasma proteins except the immunoglobulins are made in the liver.</b> On <b>cellulose-acetate electrophoresis at pH 8.6</b> they separate — fastest to slowest — as <b>albumin → α₁ → α₂ → β → γ</b>.</p>\n      <table>\n        <tr><th>Fraction</th><th>Chief members</th><th>Function &amp; diagnostic meaning</th></tr>\n        <tr><td class=\"k\">Albumin</td><td>Albumin (the single largest fraction)</td><td><b>≈75–80 % of colloid osmotic pressure</b>; transports bilirubin, free fatty acids, calcium, hormones and drugs; a <b>negative acute-phase protein</b>; the body's protein reserve</td></tr>\n        <tr><td class=\"k\">α₁</td><td>α₁-antitrypsin, α₁-acid glycoprotein, HDL</td><td>Antiprotease, acute-phase</td></tr>\n        <tr><td class=\"k\">α₂</td><td><b>Haptoglobin</b>, ceruloplasmin, α₂-macroglobulin</td><td>Haptoglobin binds free haemoglobin — <b>falls in intravascular haemolysis</b>; ceruloplasmin carries copper</td></tr>\n        <tr><td class=\"k\">β</td><td><b>Transferrin</b>, complement C3, fibrinogen, β-lipoprotein, <b>IgM</b></td><td>Iron transport, complement</td></tr>\n        <tr><td class=\"k\">γ</td><td><b>Immunoglobulins IgG, IgA, IgM, IgE</b></td><td>Humoral immunity; made by plasma cells, <em>not</em> by the liver</td></tr>\n      </table>\n      <div class=\"vals\">\n        <div class=\"val\"><span class=\"v\">6–8</span><span class=\"c\">total protein (mammals), g/dL</span></div>\n        <div class=\"val\"><span class=\"v\">2.5–4.5</span><span class=\"c\">albumin (mammals), g/dL</span></div>\n        <div class=\"val\"><span class=\"v\">0.6–1.2</span><span class=\"c\">A : G ratio, cattle</span></div>\n        <div class=\"val\"><span class=\"v\">0.7–1.1</span><span class=\"c\">A : G ratio, dog</span></div>\n      </div>\n      <ul class=\"l\">\n        <li><b>Hypoalbuminaemia</b> — reduced synthesis (chronic liver disease, malnutrition, chronic inflammation), increased loss (<b>protein-losing nephropathy — glomerulonephritis, amyloidosis; protein-losing enteropathy; burns; severe haemorrhage</b>), or sequestration. Consequences: <b>oedema, ascites and effusions</b> once albumin falls below ≈1.5 g/dL — the direct application of oncotic pressure and the Donnan effect from Unit 1.</li>\n        <li><b>Hyperglobulinaemia</b> — <b>polyclonal</b> (a broad-based γ peak: chronic infection, ehrlichiosis, FIP, trypanosomiasis, dirofilariasis, chronic dermatitis, liver disease) or <b>monoclonal</b> (a tall narrow spike: <b>multiple myeloma, plasmacytoma, lymphoma, monoclonal gammopathy</b>).</li>\n        <li><b>A : G ratio</b> falls in almost every chronic disease — either because albumin falls, globulin rises, or both. A total protein that looks normal can hide a severe dysproteinaemia, which is why <b>the ratio, not the total, is the diagnostic figure</b>.</li>\n        <li><b>Failure of passive transfer</b> in the calf, foal, lamb and kid — inadequate colostral IgG gives a low total protein and low γ fraction in the first days of life; screened by <b>total protein by refractometer, zinc sulphate turbidity, glutaraldehyde coagulation or GGT</b>.</li>\n      </ul>"
     },
     {
       "id": "u3-r06",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 2,
       "totalSheets": 5,
       "sheetTitle": "Ruminant & Neonatal Energy Disorders · Plasma Proteins",
@@ -1114,6 +1207,7 @@ window.rapidRevisionData = {
       "id": "u3-r07",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Lipid Profile · Clinical Enzymology · Liver Function Tests",
@@ -1134,6 +1228,7 @@ window.rapidRevisionData = {
       "id": "u3-r08",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Lipid Profile · Clinical Enzymology · Liver Function Tests",
@@ -1142,17 +1237,19 @@ window.rapidRevisionData = {
       "title": "Clinical enzymology",
       "tone": "c",
       "tags": [
+        "fix",
         "table",
         "mnem"
       ],
-      "preview": "Functional plasma enzymes are secreted into plasma to act there and rise in liver disease (coagulation factors, lipoprotein lipase, ceruloplasmin, pseudocholinesterase — these fall in hepatic failure). Non-func…",
+      "preview": "Functional plasma enzymes are secreted into plasma by the liver to act in circulation (coagulation factors, lipoprotein lipase, pseudocholinesterase, LCAT) — these fall in hepatic synthetic failure (note: cerul…",
       "relatedTopic": "u3-t07",
-      "html": "<p class=\"l\"><b>Functional plasma enzymes</b> are secreted into plasma to act there and rise in liver disease (coagulation factors, lipoprotein lipase, ceruloplasmin, pseudocholinesterase — these <em>fall</em> in hepatic failure). <b>Non-functional plasma enzymes</b> have no role in plasma; they leak from damaged cells and their <b>rise indicates cell injury or induced synthesis</b> — these are the diagnostic enzymes.</p>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Enzyme</th><th>Chief tissue</th><th>Rises in</th><th>Species note</th></tr>\n        <tr><td class=\"k\">ALT (SGPT)</td><td>Hepatocyte cytosol</td><td><b>Hepatocellular damage</b> — the liver-specific leakage enzyme</td><td><b>Useful only in dog, cat and primate</b>; of no value in cattle, sheep, horse</td></tr>\n        <tr><td class=\"k\">AST (SGOT)</td><td>Liver + <b>muscle</b> + RBC</td><td>Hepatocellular and <b>muscle</b> damage; haemolysis</td><td><b>The liver enzyme of large animals</b>, always paired with CK to decide liver vs muscle</td></tr>\n        <tr><td class=\"k\">SDH / GLDH</td><td>Hepatocyte</td><td>Acute hepatocellular necrosis</td><td><b>Liver-specific in horses and ruminants</b>; SDH is very labile</td></tr>\n        <tr><td class=\"k\">ALP</td><td>Biliary epithelium, bone, intestine</td><td><b>Cholestasis</b>; bone growth; drugs</td><td><b>Steroid-induced isoenzyme is unique to the dog</b>; short half-life in the cat makes any rise significant</td></tr>\n        <tr><td class=\"k\">GGT</td><td>Biliary epithelium; colostrum</td><td><b>Cholestasis</b>, especially in horse, ruminant and cat</td><td>Very high in <b>colostrum</b> — used to confirm passive transfer in calves and foals</td></tr>\n        <tr><td class=\"k\">CK (CPK)</td><td>Skeletal &amp; cardiac muscle, brain</td><td><b>Acute muscle damage</b> — the most specific and earliest muscle marker; short half-life</td><td><b>Equine exertional rhabdomyolysis, white muscle disease (Se/vit E), downer cow, IM injections</b></td></tr>\n        <tr><td class=\"k\">LDH</td><td>Ubiquitous</td><td>Any tissue damage; <b>haemolysis</b></td><td>Sensitive but non-specific; isoenzymes localise it</td></tr>\n        <tr><td class=\"k\">Amylase &amp; lipase</td><td>Pancreas (also salivary, gastric)</td><td><b>Acute pancreatitis</b> in the dog</td><td>Also rise in renal failure (reduced clearance); <b>DGGR-lipase / cPLI</b> are more specific</td></tr>\n        <tr><td class=\"k\">Cholinesterase</td><td>Plasma &amp; RBC</td><td><b>Falls</b> — never rises</td><td><b>&lt;25 % of normal confirms organophosphate/carbamate poisoning</b>; also falls in hepatic failure</td></tr>\n      </table>\n      </div>\n      <div class=\"mnem\"><u>Read the pattern, not the enzyme:</u> <b>ALT/AST/SDH ↑ = hepatocellular (leakage)</b> · <b>ALP/GGT ↑ = cholestatic (induction)</b> · <b>CK + AST ↑ but ALT normal = muscle</b> · <b>albumin ↓, urea ↓, glucose ↓, cholesterol ↓, bilirubin ↑ = loss of hepatic <em>function</em></b>. Damage and function are two different questions.</div>"
+      "html": "<p class=\"l\"><b>Functional plasma enzymes</b> are secreted into plasma by the liver to act in circulation (coagulation factors, lipoprotein lipase, pseudocholinesterase, LCAT) — these <b>fall in hepatic synthetic failure</b> (note: ceruloplasmin behaves as a positive acute-phase reactant in inflammation). <b>Non-functional plasma enzymes</b> have no physiological role in plasma; they leak from damaged cells or rise by biliary induction — these are the diagnostic markers that <b>rise</b> in organ injury.</p>\n      <div class=\"fix-box\"><span class=\"tag-fix\">✓ ERROR FIXED · PREVIOUSLY ON PRINTED SHEET</span><span class=\"fix-was\">Previously: Functional plasma enzymes are secreted into plasma to act there and rise in liver disease (... — these fall in hepatic failure).</span><span><b>Now Corrected:</b> Functional plasma enzymes (clotting factors, pseudocholinesterase, LCAT, LPL) <b>FALL in liver failure</b>; only <b>non-functional leakage/cholestatic enzymes</b> (ALT, AST, ALP, GGT) rise in liver disease.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Enzyme</th><th>Chief tissue</th><th>Rises in</th><th>Species note</th></tr>\n        <tr><td class=\"k\">ALT (SGPT)</td><td>Hepatocyte cytosol</td><td><b>Hepatocellular damage</b> — the liver-specific leakage enzyme</td><td><b>Useful only in dog, cat and primate</b>; of no value in cattle, sheep, horse</td></tr>\n        <tr><td class=\"k\">AST (SGOT)</td><td>Liver + <b>muscle</b> + RBC</td><td>Hepatocellular and <b>muscle</b> damage; haemolysis</td><td><b>The liver enzyme of large animals</b>, always paired with CK to decide liver vs muscle</td></tr>\n        <tr><td class=\"k\">SDH / GLDH</td><td>Hepatocyte</td><td>Acute hepatocellular necrosis</td><td><b>Liver-specific in horses and ruminants</b>; SDH is very labile</td></tr>\n        <tr><td class=\"k\">ALP</td><td>Biliary epithelium, bone, intestine</td><td><b>Cholestasis</b>; bone growth; drugs</td><td><b>Steroid-induced isoenzyme is unique to the dog</b>; short half-life in the cat makes any rise significant</td></tr>\n        <tr><td class=\"k\">GGT</td><td>Biliary epithelium; colostrum</td><td><b>Cholestasis</b>, especially in horse, ruminant and cat</td><td>Very high in <b>colostrum</b> — used to confirm passive transfer in calves and foals</td></tr>\n        <tr><td class=\"k\">CK (CPK)</td><td>Skeletal &amp; cardiac muscle, brain</td><td><b>Acute muscle damage</b> — the most specific and earliest muscle marker; short half-life</td><td><b>Equine exertional rhabdomyolysis, white muscle disease (Se/vit E), downer cow, IM injections</b></td></tr>\n        <tr><td class=\"k\">LDH</td><td>Ubiquitous</td><td>Any tissue damage; <b>haemolysis</b></td><td>Sensitive but non-specific; isoenzymes localise it</td></tr>\n        <tr><td class=\"k\">Amylase &amp; lipase</td><td>Pancreas (also salivary, gastric)</td><td><b>Acute pancreatitis</b> in the dog</td><td>Also rise in renal failure (reduced clearance); <b>DGGR-lipase / cPLI</b> are more specific</td></tr>\n        <tr><td class=\"k\">Cholinesterase</td><td>Plasma &amp; RBC</td><td><b>Falls</b> — never rises</td><td><b>&lt;25 % of normal confirms organophosphate/carbamate poisoning</b>; also falls in hepatic failure</td></tr>\n      </table>\n      </div>\n      <div class=\"mnem\"><u>Read the pattern, not the enzyme:</u> <b>ALT/AST/SDH ↑ = hepatocellular (leakage)</b> · <b>ALP/GGT ↑ = cholestatic (induction)</b> · <b>CK + AST ↑ but ALT normal = muscle</b> · <b>albumin ↓, urea ↓, glucose ↓, cholesterol ↓, bilirubin ↑ = loss of hepatic <em>function</em></b>. Damage and function are two different questions.</div>"
     },
     {
       "id": "u3-r09",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 3,
       "totalSheets": 5,
       "sheetTitle": "Lipid Profile · Clinical Enzymology · Liver Function Tests",
@@ -1174,6 +1271,7 @@ window.rapidRevisionData = {
       "id": "u3-r10",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Renal Function Tests · Urine Analysis · Acid–Base Disorders",
@@ -1193,6 +1291,7 @@ window.rapidRevisionData = {
       "id": "u3-r11",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Renal Function Tests · Urine Analysis · Acid–Base Disorders",
@@ -1212,6 +1311,7 @@ window.rapidRevisionData = {
       "id": "u3-r12",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 4,
       "totalSheets": 5,
       "sheetTitle": "Renal Function Tests · Urine Analysis · Acid–Base Disorders",
@@ -1234,6 +1334,7 @@ window.rapidRevisionData = {
       "id": "u3-r13",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Digestive Disorders · Oxidative Stress & Shock · Fluid Therapy · Detoxification",
@@ -1250,6 +1351,7 @@ window.rapidRevisionData = {
       "id": "u3-r14",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Digestive Disorders · Oxidative Stress & Shock · Fluid Therapy · Detoxification",
@@ -1268,6 +1370,7 @@ window.rapidRevisionData = {
       "id": "u3-r15",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Digestive Disorders · Oxidative Stress & Shock · Fluid Therapy · Detoxification",
@@ -1276,6 +1379,7 @@ window.rapidRevisionData = {
       "title": "Biochemical basis of fluid therapy · Detoxification and xenobiotic metabolism",
       "tone": "t",
       "tags": [
+        "new",
         "table",
         "hook",
         "trap",
@@ -1283,12 +1387,13 @@ window.rapidRevisionData = {
       ],
       "preview": "Fluid compartments. Total body water ≈ 60 % of body weight , split as ICF ≈ 40 % and ECF ≈ 20 % (interstitial 15 %, plasma 5 %). Na⁺ is the principal ECF cation and the determinant of ECF volume; K⁺ is the prin…",
       "relatedTopic": "u3-t14",
-      "html": "<div class=\"grid thirds\" style=\"gap:4mm\">\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Fluid compartments.</b> Total body water ≈ <b>60 % of body weight</b>, split as <b>ICF ≈ 40 %</b> and <b>ECF ≈ 20 %</b> (interstitial 15 %, plasma 5 %). <b>Na⁺ is the principal ECF cation and the determinant of ECF volume; K⁺ is the principal ICF cation.</b> Water moves by osmosis; protein holds it in the vessel by oncotic pressure (Starling forces + the Donnan effect).</p>\n          <table>\n            <tr><th>Fluid</th><th>Type</th><th>Use</th></tr>\n            <tr><td class=\"k\">Normal saline 0.9 %</td><td>Isotonic crystalloid, replacement</td><td><b>Hypochloraemic alkalosis, hyperkalaemia, hypercalcaemia</b>; contains no buffer</td></tr>\n            <tr><td class=\"k\">Ringer's lactate /<br>acetate</td><td>Balanced isotonic crystalloid</td><td><b>The default replacement fluid</b>; lactate is metabolised in the liver to bicarbonate — so use <b>acetate</b> when the liver is failing</td></tr>\n            <tr><td class=\"k\">5 % dextrose</td><td>Free water once metabolised</td><td>Pure water deficits, <b>hypoglycaemia, ketosis (40–50 % IV)</b>; never for volume replacement</td></tr>\n            <tr><td class=\"k\">Sodium bicarbonate</td><td>Alkalinising</td><td><b>Severe metabolic acidosis</b> — grain overload, calf diarrhoea, ketoacidosis. Deficit ≈ <span class=\"m\">BW(kg) × 0.3 × base deficit</span></td></tr>\n            <tr><td class=\"k\">Hypertonic saline 7.2 %</td><td>Small-volume resuscitation</td><td>Shock, GDV; must be followed by isotonic fluid</td></tr>\n            <tr><td class=\"k\">Colloids &amp; plasma</td><td>Oncotic support</td><td>Hypoalbuminaemia, severe hypoproteinaemia</td></tr>\n          </table>\n          <div class=\"mnem\"><u>Prescribing in three parts:</u> <b>① correct the existing deficit</b> = BW(kg) × % dehydration × 10 = mL · <b>② replace ongoing losses</b> (vomiting, diarrhoea, polyuria) · <b>③ supply maintenance</b> ≈ 50–60 mL/kg/day. Then decide the <em>route</em>, the <em>rate</em>, and the <em>potassium</em> — never exceed 0.5 mEq K⁺/kg/hour.</div>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Detoxification (biotransformation)</b> converts lipid-soluble xenobiotics — drugs, plant toxins, pesticides, mycotoxins, food additives, industrial chemicals — into <b>more water-soluble, less toxic, more readily excretable</b> compounds. The <b>liver</b> is the chief site (smooth ER); also kidney, lung, intestinal mucosa and skin.</p>\n          <div class=\"dl\">\n            <dt>Phase I —<br>functionalisation</dt><dd><b>Oxidation, reduction, hydrolysis</b>, hydration and dehalogenation. Introduces or unmasks a polar group (−OH, −NH₂, −SH, −COOH). Dominated by the <b>cytochrome P450 mixed-function oxidase system</b>. Products may be <em>more</em> toxic than the parent — <b>bioactivation</b>.</dd>\n            <dt>Phase II —<br>conjugation</dt><dd>Attachment of a bulky polar endogenous molecule, always making the product <b>less toxic and readily excreted</b>: <b>glucuronidation (UDP-glucuronyl transferase — the commonest), sulphation (PAPS), glutathione conjugation, acetylation, methylation (SAM), glycine conjugation (hippuric acid), and mercapturic-acid formation</b>.</dd>\n          </div>\n          <p class=\"l\"><b>Cytochrome P450</b> — a superfamily of <b>haem-thiolate monooxygenases</b> named for the 450 nm absorbance of their CO complex. Reaction: <span class=\"m\">RH + O₂ + NADPH + H⁺ → ROH + H₂O + NADP⁺</span> — <b>one atom of oxygen enters the substrate, the other becomes water</b>; the partner enzyme is <b>NADPH–cytochrome P450 reductase</b>. Besides xenobiotics, P450s make <b>steroid hormones, bile acids, vitamin D and eicosanoids</b>. They are strongly <b>inducible</b> (phenobarbitone, rifampicin, PCBs, some pesticides) and <b>inhibitable</b> (chloramphenicol, cimetidine, ketoconazole) — the mechanism of countless drug interactions and of altered withdrawal periods in food animals.</p>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <div class=\"hook\"><b>Species deficiencies — the most rewarding facts in this section:</b> ① <b>The cat has a deficient glucuronyl transferase</b>, so it cannot glucuronidate efficiently — hence its notorious sensitivity to <b>paracetamol (methaemoglobinaemia, Heinz bodies, facial oedema), aspirin, phenols and benzoic acid</b>. ② <b>The dog is a poor acetylator</b> (deficient N-acetyltransferase) — sulphonamide handling differs. ③ <b>The pig sulphates poorly.</b> ④ Neonates of all species have immature phase-II systems. Antidote logic follows directly: <b>N-acetylcysteine replenishes glutathione</b> in paracetamol poisoning.</div>\n          <div class=\"trap\"><b>Trap — bioactivation.</b> \"Detoxification\" does not always detoxify. Phase I can create a more dangerous metabolite: <b>paracetamol → NAPQI</b> (hepatotoxic and, in cats, met-Hb forming), <b>parathion → paraoxon</b> (a far stronger cholinesterase inhibitor), <b>aflatoxin B₁ → its 8,9-epoxide</b> (binds DNA, hepatocarcinogenic), <b>ethylene glycol → glycolic and oxalic acid</b> (metabolic acidosis and calcium-oxalate nephrosis, treated by blocking alcohol dehydrogenase with fomepizole or ethanol). Always name one such example when asked about biotransformation.</div>\n        </div>\n      </div>"
+      "html": "<div class=\"grid thirds\" style=\"gap:4mm\">\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Fluid compartments.</b> Total body water ≈ <b>60 % of body weight</b>, split as <b>ICF ≈ 40 %</b> and <b>ECF ≈ 20 %</b> (interstitial 15 %, plasma 5 %). <b>Na⁺ is the principal ECF cation and the determinant of ECF volume; K⁺ is the principal ICF cation.</b> Water moves by osmosis; protein holds it in the vessel by oncotic pressure (Starling forces + the Donnan effect).</p>\n          <table>\n            <tr><th>Fluid</th><th>Type</th><th>Use</th></tr>\n            <tr><td class=\"k\">Normal saline 0.9 %</td><td>Isotonic crystalloid, replacement</td><td><b>Hypochloraemic alkalosis, hyperkalaemia, hypercalcaemia</b>; contains no buffer</td></tr>\n            <tr><td class=\"k\">Ringer's lactate /<br>acetate</td><td>Balanced isotonic crystalloid</td><td><b>The default replacement fluid</b>; lactate is metabolised in the liver to bicarbonate — so use <b>acetate</b> when the liver is failing</td></tr>\n            <tr><td class=\"k\">5 % dextrose</td><td>Free water once metabolised</td><td>Pure water deficits, <b>hypoglycaemia, ketosis (40–50 % IV)</b>; never for volume replacement</td></tr>\n            <tr><td class=\"k\">Sodium bicarbonate</td><td>Alkalinising</td><td><b>Severe metabolic acidosis</b> — grain overload, calf diarrhoea, ketoacidosis. Deficit ≈ <span class=\"m\">BW(kg) × 0.3 × base deficit</span></td></tr>\n            <tr><td class=\"k\">Hypertonic saline 7.2 %</td><td>Small-volume resuscitation</td><td>Shock, GDV; must be followed by isotonic fluid</td></tr>\n            <tr><td class=\"k\">Colloids &amp; plasma</td><td>Oncotic support</td><td>Hypoalbuminaemia, severe hypoproteinaemia</td></tr>\n          </table>\n          <div class=\"mnem\"><u>Prescribing in three parts:</u> <b>① correct the existing deficit</b> = BW(kg) × % dehydration × 10 = mL · <b>② replace ongoing losses</b> (vomiting, diarrhoea, polyuria) · <b>③ supply maintenance</b> ≈ 50–60 mL/kg/day. Then decide the <em>route</em>, the <em>rate</em>, and the <em>potassium</em> — never exceed 0.5 mEq K⁺/kg/hour.</div>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <p class=\"l\"><b>Detoxification (biotransformation)</b> converts lipid-soluble xenobiotics — drugs, plant toxins, pesticides, mycotoxins, food additives, industrial chemicals — into <b>more water-soluble, less toxic, more readily excretable</b> compounds. The <b>liver</b> is the chief site (smooth ER); also kidney, lung, intestinal mucosa and skin.</p>\n          <div class=\"dl\">\n            <dt>Phase I —<br>functionalisation</dt><dd><b>Oxidation, reduction, hydrolysis</b>, hydration and dehalogenation. Introduces or unmasks a polar group (−OH, −NH₂, −SH, −COOH). Dominated by the <b>cytochrome P450 mixed-function oxidase system</b>. Products may be <em>more</em> toxic than the parent — <b>bioactivation</b>.</dd>\n            <dt>Phase II —<br>conjugation</dt><dd>Attachment of a bulky polar endogenous molecule, always making the product <b>less toxic and readily excreted</b>: <b>glucuronidation (UDP-glucuronyl transferase — the commonest), sulphation (PAPS), glutathione conjugation, acetylation, methylation (SAM), glycine conjugation (hippuric acid), and mercapturic-acid formation</b>.</dd>\n          </div>\n          <p class=\"l\"><b>Cytochrome P450</b> — a superfamily of <b>haem-thiolate monooxygenases</b> named for the 450 nm absorbance of their CO complex. Reaction: <span class=\"m\">RH + O₂ + NADPH + H⁺ → ROH + H₂O + NADP⁺</span> — <b>one atom of oxygen enters the substrate, the other becomes water</b>; the partner enzyme is <b>NADPH–cytochrome P450 reductase</b>. Besides xenobiotics, P450s make <b>steroid hormones, bile acids, vitamin D and eicosanoids</b>. They are strongly <b>inducible</b> (phenobarbitone, rifampicin, PCBs, some pesticides) and <b>inhibitable</b> (chloramphenicol, cimetidine, ketoconazole) — the mechanism of countless drug interactions and of altered withdrawal periods in food animals.</p>\n          <div class=\"new-box\">\n            <span class=\"tag-new\">★ NEWLY ADDED · SYLLABUS ADDITION</span>\n            <div><b>Key CYP Families &amp; Phase-I Reaction Subtypes:</b> Major drug-metabolising families are <b>CYP1A</b> (polycyclic hydrocarbons), <b>CYP2E1</b> (paracetamol → NAPQI), and <b>CYP3A</b> (highest hepatic abundance — macrolides, azoles, steroids). Phase-I subtypes include <b>aromatic/aliphatic hydroxylation</b> (pentobarbitone, phenytoin), <b>N-/O-dealkylation</b> (diazepam, codeine), <b>sulfoxidation</b> (albendazole, chlorpromazine), <b>epoxidation</b> (aflatoxin B₁), <b>azo/nitro reduction</b> (chloramphenicol), and <b>ester/amide hydrolysis</b> (esterases/amidases — procaine, organophosphates).</div>\n          </div>\n        </div>\n        <div style=\"display:flex;flex-direction:column;gap:8px\">\n          <div class=\"hook\"><b>Species deficiencies — the most rewarding facts in this section:</b> ① <b>The cat has a deficient glucuronyl transferase</b>, so it cannot glucuronidate efficiently — hence its notorious sensitivity to <b>paracetamol (methaemoglobinaemia, Heinz bodies, facial oedema), aspirin, phenols and benzoic acid</b>. ② <b>The dog is a poor acetylator</b> (deficient N-acetyltransferase) — sulphonamide handling differs. ③ <b>The pig sulphates poorly.</b> ④ Neonates of all species have immature phase-II systems. Antidote logic follows directly: <b>N-acetylcysteine replenishes glutathione</b> in paracetamol poisoning.</div>\n          <div class=\"trap\"><b>Trap — bioactivation.</b> \"Detoxification\" does not always detoxify. Phase I can create a more dangerous metabolite: <b>paracetamol → NAPQI</b> (hepatotoxic and, in cats, met-Hb forming), <b>parathion → paraoxon</b> (a far stronger cholinesterase inhibitor), <b>aflatoxin B₁ → its 8,9-epoxide</b> (binds DNA, hepatocarcinogenic), <b>ethylene glycol → glycolic and oxalic acid</b> (metabolic acidosis and calcium-oxalate nephrosis, treated by blocking alcohol dehydrogenase with fomepizole or ethanol). Always name one such example when asked about biotransformation.</div>\n        </div>\n      </div>"
     },
     {
       "id": "u3-r16",
       "unitId": "unit-3",
       "unitNo": 3,
+      "unitBadge": "UNIT 3",
       "sheetNo": 5,
       "totalSheets": 5,
       "sheetTitle": "Digestive Disorders · Oxidative Stress & Shock · Fluid Therapy · Detoxification",
@@ -1303,6 +1408,245 @@ window.rapidRevisionData = {
       "preview": "Only hypoglycaemic hormone Insulin Insulin-dependent glucose transporter GLUT-4 Normal blood glucose, cattle 45–60 mg/dL Renal threshold for glucose, dog / cat ≈180 / ≈280 mg/dL Anticoagulant for a glucose samp…",
       "relatedTopic": "u3-t16",
       "html": "<div class=\"grid\" style=\"gap:4mm\">\n        <div class=\"qa\">\n          <div><span>Only hypoglycaemic hormone</span><span>Insulin</span></div>\n          <div><span>Insulin-dependent glucose transporter</span><span>GLUT-4</span></div>\n          <div><span>Normal blood glucose, cattle</span><span>45–60 mg/dL</span></div>\n          <div><span>Renal threshold for glucose, dog / cat</span><span>≈180 / ≈280 mg/dL</span></div>\n          <div><span>Anticoagulant for a glucose sample</span><span>Sodium fluoride–oxalate</span></div>\n          <div><span>Test that distinguishes stress from true diabetes</span><span>Fructosamine</span></div>\n          <div><span>Ketone body <em>not</em> detected by Rothera's</span><span>β-hydroxybutyrate</span></div>\n          <div><span>Diagnostic analyte for bovine ketosis</span><span>Blood or milk BHB</span></div>\n          <div><span>Clinical BHB cut-off</span><span>&gt;2.6–3.0 mmol/L</span></div>\n          <div><span>Ketosis occurs in which stage of lactation</span><span>First 2–6 weeks (peak yield)</span></div>\n          <div><span>Pregnancy toxaemia occurs when</span><span>Last 3–4 weeks, twins/triplets</span></div>\n          <div><span>Definitive cure of pregnancy toxaemia</span><span>Remove the foetuses</span></div>\n          <div><span>Why baby pigs are not ketotic</span><span>Almost no body fat to mobilise</span></div>\n          <div><span>Oral gluconeogenic precursor for ketosis</span><span>Propylene glycol / glycerol</span></div>\n          <div><span>Functional β-cell tumour</span><span>Insulinoma — Whipple's triad</span></div>\n          <div><span>Electrophoretic order of plasma proteins</span><span>Albumin, α₁, α₂, β, γ</span></div>\n          <div><span>Protein contributing most oncotic pressure</span><span>Albumin (75–80 %)</span></div>\n          <div><span>Only plasma proteins not made in liver</span><span>Immunoglobulins</span></div>\n          <div><span>Protein binding free haemoglobin</span><span>Haptoglobin</span></div>\n          <div><span>Tall narrow γ spike means</span><span>Monoclonal gammopathy / myeloma</span></div>\n          <div><span>Major acute-phase protein in cattle</span><span>Haptoglobin</span></div>\n          <div><span>Major APP in horse and cat</span><span>Serum amyloid A</span></div>\n          <div><span>Major APP in dog and pig</span><span>C-reactive protein</span></div>\n          <div><span>The negative acute-phase protein</span><span>Albumin</span></div>\n          <div><span>Cytokines driving the APP response</span><span>IL-1, IL-6, TNF-α</span></div>\n          <div><span>Classic cause of canine hypercholesterolaemia</span><span>Hypothyroidism</span></div>\n          <div><span>Hyperlipaemia of ponies and donkeys</span><span>Equine hyperlipaemia</span></div>\n          <div><span>Dogs and cats are which lipoprotein animals</span><span>HDL animals</span></div>\n        </div>\n        <div class=\"qa\">\n          <div><span>Liver leakage enzyme in dog and cat</span><span>ALT</span></div>\n          <div><span>Liver enzyme of large animals</span><span>AST (with SDH / GLDH)</span></div>\n          <div><span>Enzymes of cholestasis</span><span>ALP and GGT</span></div>\n          <div><span>Best marker of acute muscle damage</span><span>Creatine kinase</span></div>\n          <div><span>Enzyme used to confirm passive transfer</span><span>GGT (high in colostrum)</span></div>\n          <div><span>Enzyme that falls in OP poisoning</span><span>Cholinesterase (&lt;25 %)</span></div>\n          <div><span>Most sensitive functional liver test</span><span>Serum bile acids</span></div>\n          <div><span>Urine bilirubin in haemolytic jaundice</span><span>Absent</span></div>\n          <div><span>Urine urobilinogen in obstruction</span><span>Absent</span></div>\n          <div><span>Direct van den Bergh means</span><span>Conjugated / obstructive</span></div>\n          <div><span>Portosystemic shunt triad</span><span>↑ammonia, ↓BUN, biurate crystals</span></div>\n          <div><span>% liver that must be lost before failure</span><span>&gt;70–80 %</span></div>\n          <div><span>Better index of GFR than urea</span><span>Creatinine</span></div>\n          <div><span>Gold-standard GFR marker</span><span>Inulin clearance</span></div>\n          <div><span>% nephron loss before azotaemia</span><span>≈75 %</span></div>\n          <div><span>Urea is low in</span><span>Liver failure &amp; portosystemic shunt</span></div>\n          <div><span>Nitrogenous end product of birds</span><span>Uric acid (uricotelic)</span></div>\n          <div><span>Isosthenuria range</span><span>1.008–1.012</span></div>\n          <div><span>Casts in urine prove</span><span>Renal (tubular) origin</span></div>\n          <div><span>Crystals in ethylene-glycol poisoning</span><span>Calcium oxalate monohydrate</span></div>\n          <div><span>Henderson–Hasselbalch ratio in blood</span><span>HCO₃⁻ : H₂CO₃ = 20 : 1</span></div>\n          <div><span>Metabolic component / respiratory component</span><span>HCO₃⁻ / pCO₂</span></div>\n          <div><span>Anion gap formula</span><span>(Na+K) − (Cl+HCO₃)</span></div>\n          <div><span>Acid–base state in grain overload</span><span>Metabolic acidosis (rumen pH &lt;5)</span></div>\n          <div><span>Acid–base state in displaced abomasum</span><span>Hypochloraemic metabolic alkalosis</span></div>\n          <div><span>Acid–base state in panting poultry</span><span>Respiratory alkalosis</span></div>\n          <div><span>Test for exocrine pancreatic insufficiency</span><span>Serum TLI</span></div>\n          <div><span>Selenium-dependent antioxidant enzyme</span><span>Glutathione peroxidase</span></div>\n          <div><span>Marker of lipid peroxidation</span><span>MDA / TBARS</span></div>\n          <div><span>Best prognostic indicator in shock</span><span>Blood lactate</span></div>\n          <div><span>Default balanced replacement fluid</span><span>Ringer's lactate</span></div>\n          <div><span>Commonest phase-II conjugation</span><span>Glucuronidation</span></div>\n          <div><span>Conjugation reaction deficient in the cat</span><span>Glucuronidation</span></div>\n          <div><span>Toxic metabolite of paracetamol</span><span>NAPQI (antidote N-acetylcysteine)</span></div>\n          <div><span>Enzyme system of phase-I oxidation</span><span>Cytochrome P450 (mixed-function oxidase)</span></div>\n        </div>\n      </div>\n      <div class=\"mnem\" style=\"margin-top:6px\"><u>Thirty-second closing sweep:</u> <b>insulin alone lowers glucose; five hormones raise it</b> · <b>fructosamine beats stress hyperglycaemia</b> · <b>Rothera's misses BHB</b> · <b>ketosis = lactation, toxaemia = twins, baby pig = no reserve</b> · <b>haptoglobin cattle, SAA horse/cat, CRP dog/pig, albumin negative</b> · <b>ALT/AST leak, ALP/GGT cholestasis, CK muscle, bile acids function</b> · <b>haemolytic = indirect + no urine bilirubin; obstructive = direct + no urobilinogen</b> · <b>creatinine beats urea; inulin is the gold standard; 75 % nephrons before azotaemia</b> · <b>HCO₃⁻ metabolic, pCO₂ respiratory, anion gap splits the acidoses</b> · <b>SOD → catalase/GSH-Px(Se) → water</b> · <b>phase I P450 can bioactivate; phase II always detoxifies; the cat cannot glucuronidate</b>.</div>"
+    },
+    {
+      "id": "p-r01",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 1,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 1 — Solutions · Standardization · Buffers · Qualitative Tests",
+      "sheetSub": "Practical syllabus Unit 1 (Topics 1–7) · ★ Newly Added",
+      "modNo": "01",
+      "title": "Concentration of solutions & SI unit conversions",
+      "tone": "b",
+      "tags": [
+        "new",
+        "table",
+        "mnem"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 1 Covers VCI Practical 1.1: solution strengths and conventional → SI unit conversion factors. Expression Definition & Formula Veterinary Lab Use Molarity (M) Moles of solute per l…",
+      "relatedTopic": "p1-t01",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 1</span><span>Covers VCI Practical 1.1: solution strengths and conventional → SI unit conversion factors.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Expression</th><th>Definition &amp; Formula</th><th>Veterinary Lab Use</th></tr>\n        <tr><td class=\"k\">Molarity (M)</td><td>Moles of solute per litre of solution (<span class=\"m\">mol/L</span>)</td><td>Reagent buffers, substrates, SI clinical chemistry</td></tr>\n        <tr><td class=\"k\">Normality (N)</td><td>Gram equivalents per litre (<span class=\"m\">N = M × n-factor</span>)</td><td>Acid–base titrations, serum electrolytes (<span class=\"m\">mEq/L</span>)</td></tr>\n        <tr><td class=\"k\">Molality (m)</td><td>Moles of solute per kg of solvent (<span class=\"m\">mol/kg</span>)</td><td>Colligative properties, serum osmometry (<span class=\"m\">mOsm/kg</span>)</td></tr>\n        <tr><td class=\"k\">% w/v &amp; % v/v</td><td>g solute per 100 mL solution / mL per 100 mL</td><td>0.9% NaCl, 10% BaCl₂, 70% ethanol</td></tr>\n        <tr><td class=\"k\">ppm</td><td><span class=\"m\">mg/L</span> or <span class=\"m\">µg/mL</span> (1 mg in 10⁶ mg)</td><td>Trace minerals &amp; toxins (Se, Cu, Pb, F in water/feed)</td></tr>\n      </table>\n      </div>\n      <div class=\"mnem\"><u>SI Conversion Factors (Conventional × Factor = SI):</u> <b>Glucose</b> mg/dL × <span class=\"m\">0.0555</span> = mmol/L · <b>BUN</b> mg/dL × <span class=\"m\">0.357</span> = mmol/L · <b>Creatinine</b> mg/dL × <span class=\"m\">88.4</span> = µmol/L · <b>TP / Albumin</b> g/dL × <span class=\"m\">10</span> = g/L · <b>Ca²⁺</b> mg/dL × <span class=\"m\">0.25</span> = mmol/L · <b>Inorg. P</b> mg/dL × <span class=\"m\">0.323</span> = mmol/L · <b>Bilirubin</b> mg/dL × <span class=\"m\">17.1</span> = µmol/L.</div>"
+    },
+    {
+      "id": "p-r02",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 1,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 1 — Solutions · Standardization · Buffers · Qualitative Tests",
+      "sheetSub": "Practical syllabus Unit 1 (Topics 1–7) · ★ Newly Added",
+      "modNo": "02",
+      "title": "Standardization of acids & alkalis · Buffers & titration curve",
+      "tone": "",
+      "tags": [
+        "new"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 1 Covers VCI Practicals 1.2 & 1.3: primary vs secondary standards, indicator selection & buffer capacity. Primary standard (pure, stable, non-hygroscopic, high Eq. Wt.): oxalic ac…",
+      "relatedTopic": "p1-t02",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 1</span><span>Covers VCI Practicals 1.2 &amp; 1.3: primary vs secondary standards, indicator selection &amp; buffer capacity.</span></div>\n      <ul class=\"l\">\n        <li><b>Primary standard</b> (pure, stable, non-hygroscopic, high Eq. Wt.): <b>oxalic acid</b> (H₂C₂O₄·2H₂O, Eq. Wt. <span class=\"m\">63.03</span>) for standardizing NaOH; anhydrous <b>Na₂CO₃</b> (Eq. Wt. <span class=\"m\">53.0</span>) for standardizing HCl. <b>Secondary standards</b> (hygroscopic/volatile): NaOH, HCl. Formula: <span class=\"m\">N₁V₁ = N₂V₂</span>.</li>\n        <li><b>Indicators:</b> <b>Phenolphthalein</b> (pH <span class=\"m\">8.2–10.0</span>, colourless → pink; oxalic acid vs NaOH). <b>Methyl orange</b> (pH <span class=\"m\">3.1–4.4</span>, red → yellow; HCl vs Na₂CO₃). <b>Bromothymol blue</b> (pH <span class=\"m\">6.0–7.6</span>, strong acid vs strong base). <b>Methyl red</b> (pH <span class=\"m\">4.4–6.2</span>, Kjeldahl).</li>\n        <li><b>Titration curve &amp; buffer preparation:</b> At half-equivalence (<span class=\"m\">[A⁻] = [HA]</span>), <b>pH = pK<sub>a</sub></b> and buffer capacity (β) is maximal (flat plateau over <span class=\"m\">pK<sub>a</sub> ± 1</span>). Lab buffers: <b>Sorensen's phosphate</b> (<span class=\"m\">Na₂HPO₄/NaH₂PO₄, pK<sub>a</sub> 6.86</span>), acetate (<span class=\"m\">4.76</span>), Tris-HCl (<span class=\"m\">8.06</span>), HEPES (<span class=\"m\">7.55</span>).</li>\n      </ul>"
+    },
+    {
+      "id": "p-r03",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 1,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 1 — Solutions · Standardization · Buffers · Qualitative Tests",
+      "sheetSub": "Practical syllabus Unit 1 (Topics 1–7) · ★ Newly Added",
+      "modNo": "03",
+      "title": "Systematic qualitative identification of carbohydrates",
+      "tone": "s",
+      "tags": [
+        "new",
+        "table"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 1 Covers VCI Practical 1.4: complete scheme for unknown carbohydrate identification. Test Reagent Positive Result Identifies Molisch α-Naphthol + conc. H₂SO₄ Purple/violet ring at…",
+      "relatedTopic": "p1-t04",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 1</span><span>Covers VCI Practical 1.4: complete scheme for unknown carbohydrate identification.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Test</th><th>Reagent</th><th>Positive Result</th><th>Identifies</th></tr>\n        <tr><td class=\"k\">Molisch</td><td>α-Naphthol + conc. H₂SO₄</td><td><b>Purple/violet ring</b> at junction</td><td>All carbohydrates (general screen)</td></tr>\n        <tr><td class=\"k\">Iodine</td><td>0.05 M Lugol's iodine</td><td>Deep blue (starch); red-brown (glycogen)</td><td>Polysaccharides (mono/di negative)</td></tr>\n        <tr><td class=\"k\">Benedict / Fehling</td><td>Alkaline Cu²⁺ + citrate/tartrate</td><td>Green → yellow → <b>brick-red Cu₂O</b></td><td>All reducing sugars (sucrose negative)</td></tr>\n        <tr><td class=\"k\">Barfoed</td><td>Cupric acetate in dil. acetic acid</td><td>Scanty red Cu₂O in <b>2–3 min</b></td><td><b>Monosaccharides</b> (disaccharides &gt;8 min)</td></tr>\n        <tr><td class=\"k\">Seliwanoff</td><td>Resorcinol + conc. HCl (boil 60 s)</td><td><b>Cherry-red colour</b></td><td><b>Ketohexoses</b> (fructose; sucrose after hydrolysis)</td></tr>\n        <tr><td class=\"k\">Bial</td><td>Orcinol + HCl + FeCl₃</td><td><b>Blue-green complex</b></td><td>Pentoses (ribose, xylose, arabinose)</td></tr>\n        <tr><td class=\"k\">Osazone</td><td>Phenylhydrazine + Na acetate + HAc</td><td>Yellow crystals under microscope</td><td><b>Glucosazone/fructosazone</b>: needle sheaves (5–10 min hot) · <b>Maltosazone</b>: sunflowers (cooling) · <b>Lactosazone</b>: powder-puff/hedgehog (cooling) · <b>Sucrose</b>: none</td></tr>\n      </table>\n      </div>"
+    },
+    {
+      "id": "p-r04",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 1,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 1 — Solutions · Standardization · Buffers · Qualitative Tests",
+      "sheetSub": "Practical syllabus Unit 1 (Topics 1–7) · ★ Newly Added",
+      "modNo": "04",
+      "title": "Acid number of oil · Protein reactions · Sørensen's formol titration",
+      "tone": "a",
+      "tags": [
+        "new"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 1 Covers VCI Practicals 1.5, 1.6 & 1.7: rancidity titration, protein precipitation & amino-acid estimation. Acid number of oil: mg KOH to neutralise free FA in 1 g oil. Dissolve o…",
+      "relatedTopic": "p1-t06",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 1</span><span>Covers VCI Practicals 1.5, 1.6 &amp; 1.7: rancidity titration, protein precipitation &amp; amino-acid estimation.</span></div>\n      <ul class=\"l\">\n        <li><b>Acid number of oil:</b> mg KOH to neutralise free FA in 1 g oil. Dissolve oil in pre-neutralised <b>1:1 ethanol–ether</b>, titrate with <span class=\"m\">0.1 N alcoholic KOH</span> (phenolphthalein). <span class=\"m\">Acid value = (V × N × 56.1) / W</span>. Fresh edible oil <span class=\"m\">&lt;1.0</span>, feed fat <span class=\"m\">&lt;4.0</span>, rancid <span class=\"m\">&gt;20 mg KOH/g</span>.</li>\n        <li><b>Protein colour &amp; precipitation:</b> <b>Biuret</b> (≥2 peptide bonds → violet), <b>Ninhydrin</b> (free α-NH₂ → purple; Pro → yellow), <b>Xanthoproteic</b> (aromatic → orange in alkali), <b>Millon</b> (Tyr → brick red), <b>Sakaguchi</b> (Arg → red), <b>Lead acetate</b> (Cys −SH → black PbS). Precipitation: <b>Heller's conc. HNO₃ ring test</b>, <b>heat &amp; acetic acid</b>, <b>20% SSA</b>, <b>salting out</b> (50% (NH₄)₂SO₄ = globulins; 100% = albumin).</li>\n        <li><b>Sørensen's formol titration:</b> Pre-neutralised formaldehyde reacts with −NH₂ to form dimethylol derivatives, lowering −NH₂ pK<sub>a</sub> from <span class=\"m\">~9.5 → ~5.5</span> so −COOH can be titrated directly with <span class=\"m\">0.1 N NaOH</span> (phenolphthalein). Also grades silage putrefaction (Amino-N : Total-N).</li>\n      </ul>"
+    },
+    {
+      "id": "p-r05",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 2,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 2 — Kinetics · Blood Estimations · Milk Lactose · Flame Photometry",
+      "sheetSub": "Practical syllabus Unit 2 (Topics 1–8) · ★ Newly Added",
+      "modNo": "05",
+      "title": "Enzyme activity (temp/pH) & Blood glucose (GOD-POD)",
+      "tone": "c",
+      "tags": [
+        "new"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 2 Covers VCI Practicals 2.1 & 2.2 (Glucose). Effect of Temperature & pH on α-Amylase: Hydrolyses starch α1→4 bonds to maltose/dextrins. Time to reach the achromic point (no blue/b…",
+      "relatedTopic": "p2-t01",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 2</span><span>Covers VCI Practicals 2.1 &amp; 2.2 (Glucose).</span></div>\n      <ul class=\"l\">\n        <li><b>Effect of Temperature &amp; pH on α-Amylase:</b> Hydrolyses starch α1→4 bonds to maltose/dextrins. Time to reach the <b>achromic point</b> (no blue/brown colour with iodine) is measured; <span class=\"m\">Velocity ∝ 1 / time</span>. Mammalian <span class=\"m\">T<sub>opt</sub> = 37–40 °C</span> (<span class=\"m\">Q₁₀ ≈ 2</span>; denatured ≥60–100 °C); salivary amylase <span class=\"m\">pH<sub>opt</sub> = 6.8</span>.</li>\n        <li><b>Blood/Plasma Glucose (GOD-POD):</b> Glucose oxidase oxidises β-D-glucose → gluconic acid + H₂O₂; peroxidase couples H₂O₂ with 4-aminoantipyrine + phenol → pink <b>quinoneimine dye at 505 nm</b>. Collect in <b>NaF–oxalate (grey top)</b> to inhibit enolase (prevents 5–10%/h RBC glycolysis).</li>\n      </ul>"
+    },
+    {
+      "id": "p-r06",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 2,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 2 — Kinetics · Blood Estimations · Milk Lactose · Flame Photometry",
+      "sheetSub": "Practical syllabus Unit 2 (Topics 1–8) · ★ Newly Added",
+      "modNo": "06",
+      "title": "Estimation of serum protein, calcium, phosphorus & magnesium",
+      "tone": "p",
+      "tags": [
+        "new",
+        "table",
+        "trap"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 2 Covers VCI Practical 2.2 (Protein, Inorganic Phosphate, Ca²⁺, Mg²⁺). Analyte Method / Principle λ (nm) Clinical Target Total Protein Biuret (Cu²⁺ + alkaline peptide bonds → viol…",
+      "relatedTopic": "p2-t03",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 2</span><span>Covers VCI Practical 2.2 (Protein, Inorganic Phosphate, Ca²⁺, Mg²⁺).</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Analyte</th><th>Method / Principle</th><th>λ (nm)</th><th>Clinical Target</th></tr>\n        <tr><td class=\"k\">Total Protein</td><td><b>Biuret</b> (Cu²⁺ + alkaline peptide bonds → violet)</td><td class=\"m\">540</td><td>Dehydration (↑), PLN/PLE/cirrhosis (↓)</td></tr>\n        <tr><td class=\"k\">Albumin</td><td><b>Bromocresol green (BCG)</b> dye-binding at pH 4.2</td><td class=\"m\">630</td><td>Globulin = TP − Alb; normal A:G 0.8–1.5</td></tr>\n        <tr><td class=\"k\">Inorg. Phosphate</td><td><b>Fiske–Subbarow</b> (molybdate + ANSA → molybdenum blue)</td><td class=\"m\">660</td><td>Post-parturient haemoglobinuria (&lt;2.0 mg/dL)</td></tr>\n        <tr><td class=\"k\">Calcium</td><td><b>OCPC</b> (o-cresolphthalein complexone) + <b>8-hydroxyquinoline</b> (masks Mg²⁺)</td><td class=\"m\">575</td><td>Milk fever / parturient paresis (&lt;6.0 mg/dL)</td></tr>\n        <tr><td class=\"k\">Magnesium</td><td><b>Xylidyl blue / Calmagite</b> (red complex)</td><td class=\"m\">520</td><td><b>Grass tetany</b> in cattle (&lt;1.2 mg/dL; normal 1.8–2.8)</td></tr>\n      </table>\n      </div>\n      <div class=\"trap\"><b>Tube trap:</b> <b>EDTA and citrate</b> chelate Ca²⁺/Mg²⁺ to zero and oxalate precipitates Ca²⁺ — always use <b>plain serum or lithium heparin</b> for Ca²⁺/Mg²⁺.</div>"
+    },
+    {
+      "id": "p-r07",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 2,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 2 — Kinetics · Blood Estimations · Milk Lactose · Flame Photometry",
+      "sheetSub": "Practical syllabus Unit 2 (Topics 1–8) · ★ Newly Added",
+      "modNo": "07",
+      "title": "Ascorbic acid (DCPIP) & Milk lactose (Benedict's quantitative)",
+      "tone": "t",
+      "tags": [
+        "new"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 2 Covers VCI Practicals 2.3 & 2.4. Ascorbic Acid by DCPIP: Redox titration of 3% metaphosphoric acid (HPO₃) extract (precipitates proteins & chelates Cu²⁺/Fe³⁺) against 2,6-dichlo…",
+      "relatedTopic": "p2-t04",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 2</span><span>Covers VCI Practicals 2.3 &amp; 2.4.</span></div>\n      <ul class=\"l\">\n        <li><b>Ascorbic Acid by DCPIP:</b> Redox titration of <b>3% metaphosphoric acid (HPO₃)</b> extract (precipitates proteins &amp; chelates Cu²⁺/Fe³⁺) against <b>2,6-dichlorophenolindophenol (DCPIP)</b>. Blue in alkali, pink in acid → reduced by ascorbate to colourless <b>leuco-DCPIP</b>; endpoint = <b>faint permanent pink for ≥15 s</b>. Bovine adrenal cortex holds <b>120–180 mg/100 g</b>.</li>\n        <li><b>Milk Lactose by Benedict's Quantitative Method:</b> Deproteinise milk <b>1:10</b> using sodium tungstate + H₂SO₄ (Folin–Wu filtrate). Titrate into <b>25.0 mL boiling Benedict's quantitative reagent</b> (contains KSCN + K₄Fe(CN)₆) until blue disappears and a <b>white precipitate of cuprous thiocyanate (CuSCN)</b> forms (no red Cu₂O). <b>25 mL reagent = 67.8 mg (0.0678 g) lactose</b> (67.6 mg in hydrated standards). For 1:10 dilution: <span class=\"m\">Lactose (% w/v) = 67.8 / V</span>. Cow <b>4.6–5.0%</b>, buffalo <b>4.8–5.2%</b>, mare <b>6.0–6.8%</b>, mastitis <b>&lt;3.8%</b>.</li>\n      </ul>"
+    },
+    {
+      "id": "p-r08",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 2,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 2 — Kinetics · Blood Estimations · Milk Lactose · Flame Photometry",
+      "sheetSub": "Practical syllabus Unit 2 (Topics 1–8) · ★ Newly Added",
+      "modNo": "08",
+      "title": "Flame photometry (Na⁺/K⁺) · Chromatography · Vitamin A colorimetry",
+      "tone": "a",
+      "tags": [
+        "new"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 2 Covers VCI Practicals 2.5, 2.6 & 2.7. Flame Photometry (Na⁺ & K⁺): Measures thermal emission of excited alkali metals returning to ground state. Na⁺ = 589 nm (yellow doublet) ;…",
+      "relatedTopic": "p2-t06",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 2</span><span>Covers VCI Practicals 2.5, 2.6 &amp; 2.7.</span></div>\n      <ul class=\"l\">\n        <li><b>Flame Photometry (Na⁺ &amp; K⁺):</b> Measures thermal emission of excited alkali metals returning to ground state. <b>Na⁺ = 589 nm (yellow doublet)</b>; <b>K⁺ = 766 nm (far-red/IR; 404 nm visual violet)</b>. Dilute serum <b>1:100 or 1:200</b> in pure deionised water; use <b>lithium (671 nm)</b> as internal standard. Normal <b>Na⁺ : K⁺ ratio = 27:1 to 40:1</b>; drops <b>&lt;20:1 in Addisonian crisis</b> (dog) and feline urethral obstruction.</li>\n        <li><b>Paper / TLC Chromatography of Amino Acids:</b> Stationary phase = water on cellulose (paper) or <b>Silica Gel G</b> (TLC); mobile phase = <b>n-butanol : acetic acid : water (4:1:1)</b>; spray = <b>ninhydrin</b> (105 °C). <span class=\"m\">R<sub>f</sub> = distance of solute / distance of solvent front</span>. Polar Lys (<b>0.14</b>) &lt; Gly (<b>0.26</b>) &lt; hydrophobic Leu (<b>0.73</b>); <b>Proline</b> gives bright yellow (440 nm). Keep solvent level below origin line!</li>\n        <li><b>Vitamin A by Colorimetry (Carr–Price):</b> Ethanolic KOH saponifies retinyl esters → extract free retinol into petroleum ether → evaporate &amp; redissolve in anhydrous CHCl₃ → add <b>SbCl₃ (antimony trichloride) in anhydrous CHCl₃</b> → intense <b>transient blue complex read at 620 nm within 10 s</b> (moisture destroys reagent). Normal cattle plasma <b>25–60 µg/dL</b> (deficiency <b>&lt;10 µg/dL</b> → night blindness, anasarca).</li>\n      </ul>"
+    },
+    {
+      "id": "p-r09",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 3,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 3 — Urine · Enzymes · Lipids · Renal/LFT · 7-Species Reference",
+      "sheetSub": "Practical syllabus Unit 3 (Topics 1–7) · ★ Newly Added",
+      "modNo": "09",
+      "title": "Pathological constituents in urine & red/brown urine algorithm",
+      "tone": "p",
+      "tags": [
+        "new",
+        "table"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 3 Covers VCI Practical 3.1 including Hay's sulphur test & haematuria vs haemoglobinuria vs myoglobinuria. Constituent Test & Reagent Positive Observation Protein Heat + 1–2% aceti…",
+      "relatedTopic": "p3-t01",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 3</span><span>Covers VCI Practical 3.1 including Hay's sulphur test &amp; haematuria vs haemoglobinuria vs myoglobinuria.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Constituent</th><th>Test &amp; Reagent</th><th>Positive Observation</th></tr>\n        <tr><td class=\"k\">Protein</td><td>Heat + 1–2% acetic acid / <b>20% SSA</b></td><td>Persistent white coagulum / turbidity (SSA also detects Bence–Jones)</td></tr>\n        <tr><td class=\"k\">Reducing sugar</td><td>Benedict's qualitative</td><td>Green → yellow → brick-red Cu₂O precipitate</td></tr>\n        <tr><td class=\"k\">Ketones</td><td><b>Rothera's</b> ((NH₄)₂SO₄ + Na nitroprusside + NH₄OH)</td><td>Purple permanganate ring (AcAc &amp; acetone; <em>misses BHB</em>)</td></tr>\n        <tr><td class=\"k\">Bile salts</td><td><b>Hay's sulphur test</b> (dry flowers of sulphur)</td><td><b>Sulphur sinks</b> to bottom (bile salts lower surface tension)</td></tr>\n        <tr><td class=\"k\">Bile pigments</td><td><b>Fouchet's</b> (10% BaCl₂ + TCA/FeCl₃)</td><td>Emerald green spot on filter paper (bilirubin)</td></tr>\n        <tr><td class=\"k\">Urobilinogen</td><td>Ehrlich's aldehyde</td><td>Cherry red (↑ haemolysis; absent in complete obstruction)</td></tr>\n        <tr><td class=\"k\">Blood/Hb/Mb</td><td>Benzidine / o-toluidine + 3% H₂O₂</td><td>Deep blue; spin + <b>80% (NH₄)₂SO₄</b> separates RBC vs Hb (precipitates) vs Mb (stays brown in supernatant, ↑↑CK)</td></tr>\n      </table>\n      </div>"
+    },
+    {
+      "id": "p-r10",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 3,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 3 — Urine · Enzymes · Lipids · Renal/LFT · 7-Species Reference",
+      "sheetSub": "Practical syllabus Unit 3 (Topics 1–7) · ★ Newly Added",
+      "modNo": "10",
+      "title": "Diagnostic serum assays — ALT/AST · Cholesterol · BUN · Creatinine · Bilirubin",
+      "tone": "c",
+      "tags": [
+        "new",
+        "table",
+        "hook"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 3 Covers VCI Practicals 3.2–3.6: exact assay wavelengths, reactions & pre-analytical rules. Assay Standard Method & Reaction λ (nm) Key Lab Rule ALT / AST Reitman–Frankel (pyruvat…",
+      "relatedTopic": "p3-t02",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 3</span><span>Covers VCI Practicals 3.2–3.6: exact assay wavelengths, reactions &amp; pre-analytical rules.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Assay</th><th>Standard Method &amp; Reaction</th><th>λ (nm)</th><th>Key Lab Rule</th></tr>\n        <tr><td class=\"k\">ALT / AST</td><td><b>Reitman–Frankel</b> (pyruvate/OAA + 2,4-DNPH → brown-red hydrazone) or <b>UV kinetic</b> (NADH → NAD⁺)</td><td class=\"m\">505 / 340</td><td>ALT liver-specific in dog/cat; AST + CK separates liver vs muscle in large animals</td></tr>\n        <tr><td class=\"k\">Cholesterol</td><td><b>CHOD-PAP</b> (esterase + oxidase + POD → quinoneimine); chemical: <b>Liebermann–Burchard</b> / Zak's</td><td class=\"m\">500</td><td>12 h fast avoids lipaemia; dogs &amp; cats are HDL animals</td></tr>\n        <tr><td class=\"k\">BUN</td><td><b>Urease–GLDH</b> (NADH consumed) or <b>Diacetyl monoxime (DAM)</b></td><td class=\"m\">340 / 520</td><td>BUN : Creatinine &gt;20:1 + concentrated USG = pre-renal azotaemia</td></tr>\n        <tr><td class=\"k\">Creatinine</td><td><b>Jaffé alkaline picrate</b> (orange-red complex)</td><td class=\"m\">505</td><td>2-point kinetic (20–80 s) avoids non-creatinine chromogens</td></tr>\n        <tr><td class=\"k\">Bilirubin</td><td><b>Malloy–Evelyn / van den Bergh</b> (diazotised sulphanilic acid → azobilirubin)</td><td class=\"m\">540</td><td>Direct reacts &lt;1 min; total needs methanol/caffeine; <b>photolabile</b> (protect from light!)</td></tr>\n      </table>\n      </div>\n      <div class=\"hook\"><b>Sample tube rule:</b> <b>EDTA</b> chelates Ca²⁺/Mg²⁺ to zero, inhibits ALP (Zn²⁺/Mg²⁺), and causes false severe <b>hyperkalaemia</b> (K₃EDTA). Always collect <b>NaF–oxalate</b> for glucose/lactate and <b>serum/lithium heparin</b> for routine chemistry.</div>"
+    },
+    {
+      "id": "p-r11",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 3,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 3 — Urine · Enzymes · Lipids · Renal/LFT · 7-Species Reference",
+      "sheetSub": "Practical syllabus Unit 3 (Topics 1–7) · ★ Newly Added",
+      "modNo": "11",
+      "title": "Master 7-species clinical reference intervals & Westgard QC",
+      "tone": "b",
+      "tags": [
+        "new",
+        "table",
+        "mnem"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL UNIT 3 Covers VCI Practical 3.7: cross-species normal values & laboratory quality control. Parameter Dog Cat Cattle Horse Sheep/Goat Poultry Glucose (mg/dL) 70–120 70–130 40–70 75–115…",
+      "relatedTopic": "p3-t05",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL UNIT 3</span><span>Covers VCI Practical 3.7: cross-species normal values &amp; laboratory quality control.</span></div>\n      <div class=\"scroll\">\n      <table>\n        <tr><th>Parameter</th><th>Dog</th><th>Cat</th><th>Cattle</th><th>Horse</th><th>Sheep/Goat</th><th>Poultry</th></tr>\n        <tr><td class=\"k\">Glucose (mg/dL)</td><td>70–120</td><td>70–130</td><td>40–70</td><td>75–115</td><td>50–70</td><td><b>200–300</b></td></tr>\n        <tr><td class=\"k\">TP (g/dL)</td><td>5.5–7.5</td><td>6.0–8.0</td><td>6.5–8.5</td><td>5.8–7.8</td><td>6.0–7.8</td><td><b>3.0–5.0</b></td></tr>\n        <tr><td class=\"k\">Albumin (g/dL)</td><td>2.6–3.8</td><td>2.6–3.8</td><td>3.0–4.0</td><td>2.6–3.7</td><td>2.7–3.8</td><td>1.5–2.5</td></tr>\n        <tr><td class=\"k\">BUN (mg/dL)</td><td>7–27</td><td>16–36</td><td>8–25</td><td>10–24</td><td>10–25</td><td><b>Uric acid 2–7</b></td></tr>\n        <tr><td class=\"k\">Creatinine (mg/dL)</td><td>0.5–1.4</td><td>0.8–2.4</td><td>0.7–1.5</td><td>0.8–1.8</td><td>0.8–1.6</td><td>0.1–0.4</td></tr>\n        <tr><td class=\"k\">Total Bilirubin</td><td>0.1–0.5</td><td>0.1–0.4</td><td>0.1–0.5</td><td><b>0.5–2.0 (↑fast)</b></td><td>0.1–0.4</td><td>Biliverdin main</td></tr>\n        <tr><td class=\"k\">Ca²⁺ (mg/dL)</td><td>9.0–11.5</td><td>8.5–10.5</td><td>8.5–10.5</td><td>10.0–13.0</td><td>8.5–11.0</td><td><b>9–18 (layer)</b></td></tr>\n        <tr><td class=\"k\">Inorg. P (mg/dL)</td><td>2.5–5.5</td><td>3.0–6.0</td><td>4.5–7.0</td><td>2.0–4.5</td><td>4.0–7.0</td><td>4.0–7.0</td></tr>\n        <tr><td class=\"k\">ALT / AST (U/L)</td><td>ALT 15–100<br>AST 15–50</td><td>ALT 15–80<br>AST 15–45</td><td>ALT n/u<br>AST 40–120</td><td>ALT n/u<br>AST 150–350</td><td>ALT n/u<br>AST 50–150</td><td>Pigs: BUN 10–30,<br>Glu 65–110</td></tr>\n      </table>\n      </div>\n      <div class=\"mnem\"><u>Westgard Quality Control Rules:</u> <b>1<sub>2S</sub></b> = warning only. <b>REJECT RUN</b> on: <b>1<sub>3S</sub></b> or <b>R<sub>4S</sub></b> (random error — bubbles/pipette) and <b>2<sub>2S</sub></b>, <b>4<sub>1S</sub></b>, or <b>10<sub>x</sub></b> (systematic error/bias — recalibrate or change reagent).</div>"
+    },
+    {
+      "id": "p-r12",
+      "unitId": "practical",
+      "unitNo": 4,
+      "unitBadge": "PRACTICAL",
+      "sheetNo": 3,
+      "totalSheets": 3,
+      "sheetTitle": "Practical Unit 3 — Urine · Enzymes · Lipids · Renal/LFT · 7-Species Reference",
+      "sheetSub": "Practical syllabus Unit 3 (Topics 1–7) · ★ Newly Added",
+      "modNo": "12",
+      "title": "Practical final recall bank — lab viva one-liners",
+      "tone": "a",
+      "tags": [
+        "new",
+        "qa"
+      ],
+      "preview": "★ NEWLY ADDED · PRACTICAL RECALL BANK Rapid-fire practical exam & viva checklist covering Units 1–3. Primary standards for NaOH / HCl Oxalic acid (63.03) / Na₂CO₃ (53.0) Indicator for oxalic acid vs NaOH Phenol…",
+      "relatedTopic": "p3-t07",
+      "html": "<div class=\"new-box\"><span class=\"tag-new\">★ NEWLY ADDED · PRACTICAL RECALL BANK</span><span>Rapid-fire practical exam &amp; viva checklist covering Units 1–3.</span></div>\n      <div class=\"qa\">\n        <div><span>Primary standards for NaOH / HCl</span><span>Oxalic acid (63.03) / Na₂CO₃ (53.0)</span></div>\n        <div><span>Indicator for oxalic acid vs NaOH</span><span>Phenolphthalein (pH 8.2–10.0)</span></div>\n        <div><span>Universal test for all carbohydrates</span><span>Molisch test (violet ring)</span></div>\n        <div><span>Test distinguishing monosaccharides (2–3 min)</span><span>Barfoed's test</span></div>\n        <div><span>Specific test for ketohexoses (60 s cherry red)</span><span>Seliwanoff's test</span></div>\n        <div><span>Osazone shape of lactose / maltose</span><span>Powder-puff / Sunflower</span></div>\n        <div><span>Purpose of formalin in Sørensen's titration</span><span>Masks −NH₂ (pKa 9.5→5.5) to titrate −COOH</span></div>\n        <div><span>Reagent &amp; λ for inorganic phosphate</span><span>Fiske–Subbarow (ANSA + molybdate), 660 nm</span></div>\n        <div><span>Reagent masking Mg²⁺ in OCPC calcium assay</span><span>8-Hydroxyquinoline (575 nm)</span></div>\n        <div><span>Endpoint of DCPIP vitamin C titration</span><span>Faint pink lasting ≥15 seconds</span></div>\n        <div><span>White precipitate in Benedict's quantitative</span><span>Cuprous thiocyanate (CuSCN)</span></div>\n        <div><span>Lactose factor for 25 mL Benedict's quantitative</span><span>67.8 mg (0.0678 g)</span></div>\n        <div><span>Flame photometer wavelengths for Na⁺ / K⁺</span><span>589 nm / 766 nm</span></div>\n        <div><span>Vitamin A Carr–Price reagent &amp; λ</span><span>SbCl₃ in anhydrous CHCl₃, 620 nm (&lt;10 s)</span></div>\n        <div><span>Urine test for bile salts / bile pigments</span><span>Hay's sulphur / Fouchet's test</span></div>\n        <div><span>80% (NH₄)₂SO₄ supernatant stays brown</span><span>Myoglobinuria (vs Hb precipitates)</span></div>\n        <div><span>Creatinine assay &amp; λ</span><span>Jaffé alkaline picrate, 505 nm</span></div>\n        <div><span>Why EDTA ruins Ca²⁺, Mg²⁺ &amp; K⁺</span><span>Chelates Ca/Mg to 0; K₃EDTA spikes K⁺</span></div>\n      </div>"
     }
   ]
 };

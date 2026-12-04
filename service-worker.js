@@ -4,7 +4,7 @@
    Network first, with a precached app shell for offline use.
    ============================================================ */
 
-var BUILD_HASH = "2f5f7276ab4b22b211ebc5d529d960f30134bd7c19952dbdadf5ccde75863e23";
+var BUILD_HASH = "adbf1f2044095f99ab4311bdaf5c414ef813a011fbd19180bb4680239716cdc2";
 var APP_SCOPE = self.registration.scope;
 var CACHE_PREFIX = "vbioc:" + new URL(APP_SCOPE).pathname + ":";
 var SHELL_CACHE = CACHE_PREFIX + BUILD_HASH;
