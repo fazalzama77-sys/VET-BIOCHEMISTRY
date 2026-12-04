@@ -84,6 +84,7 @@ var app = (function () {
     cycle:     '<path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>',
     flask:     '<path d="M10 2v5.5L4.5 18A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.8-3L14 7.5V2"/><path d="M8.5 2h7M7 14.5h10"/>',
     phone:     '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>',
+    bolt:      '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',
   };
 
   function icon(name, cls) {
@@ -252,7 +253,7 @@ var app = (function () {
 
     var map = {
       home: "home", theory: "theory", practical: "practical",
-      unit: "unit", topic: "topic", why: "why", qa: "qa",
+      unit: "unit", topic: "topic", why: "why", revision: "revision", qa: "qa",
       quiz: "quiz", dashboard: "dashboard", library: "library", me: "me"
     };
     state.section = map[name] || "home";
@@ -264,7 +265,7 @@ var app = (function () {
     // Section accent colour
     var accentFor = {
       theory: "theory", unit: "theory", topic: "theory",
-      practical: "practical", quiz: "quiz", why: "why",
+      practical: "practical", quiz: "quiz", why: "why", revision: "revision",
       dashboard: "dashboard", qa: "theory"
     };
     var sec = accentFor[state.section] || "";
@@ -294,6 +295,7 @@ var app = (function () {
      ============================================================ */
   function render() {
     if (window.BioSim && BioSim.unmountAll) BioSim.unmountAll();
+    if (window.rapidRevisionApp && rapidRevisionApp.unmount && state.section !== "revision") rapidRevisionApp.unmount();
     // Clean up any open WHY modal when navigating away
     var existingModal = document.getElementById("why-modal-overlay");
     if (existingModal && existingModal.parentNode && state.section !== "why") {
@@ -308,6 +310,10 @@ var app = (function () {
       unit: renderUnit,
       topic: renderTopic,
       why: renderWhy,
+      revision: function () {
+        if (window.rapidRevisionApp && rapidRevisionApp.render) rapidRevisionApp.render(view, state.params);
+        else view.innerHTML = notReady("Rapid Revision");
+      },
       qa: renderQa,
       library: renderLibrary,
       me: renderMe,
@@ -348,6 +354,7 @@ var app = (function () {
     if (state.section === "theory") push("Theory", null, "theory");
     else if (state.section === "practical") push("Practical", null, "practical");
     else if (state.section === "why") push("WHY", null, "why");
+    else if (state.section === "revision") push("Rapid Revision", null, "bolt");
     else if (state.section === "qa") push("Q & A", null, "qa");
     else if (state.section === "quiz") push("Quiz", null, "quiz");
     else if (state.section === "dashboard") push("Dashboard", null, "dashboard");
@@ -1034,6 +1041,41 @@ var app = (function () {
         '</a>' +
       '</div>' +
 
+      /* 3b. 60-Minute Rapid Revision Sheets Card Strip */
+      (function () {
+        var rr = window.rapidRevisionData;
+        if (!rr || !rr.units || !rr.cards) return "";
+        var doneList = store.getRevDone ? store.getRevDone() : [];
+        var totalCards = rr.cards.length;
+        var totalDone = doneList.length;
+        return '<section class="home-rr-strip">' +
+          '<div class="home-rr-head">' +
+            '<div>' +
+              '<span class="home-rr-eyebrow">' + icon("bolt") + ' 60-Minute Rapid Revision Deck · ' + totalDone + '/' + totalCards + ' Mastered</span>' +
+              '<h2 class="home-rr-title">Rapid Revision Sheets</h2>' +
+              '<p class="home-rr-sub">62 interactive high-yield cards with tables, diagrams, exam hooks, traps &amp; active-recall blur.</p>' +
+            '</div>' +
+            '<a class="btn btn--primary btn--sm" href="#/revision">' + icon("bolt") + ' Open All 62 Cards →</a>' +
+          '</div>' +
+          '<div class="home-rr-units">' +
+            rr.units.map(function (u) {
+              var uCards = rr.cards.filter(function (c) { return c.unitId === u.unitId; });
+              var uDone = uCards.filter(function (c) { return doneList.indexOf(c.id) !== -1; }).length;
+              var uPct = uCards.length ? Math.round((uDone / uCards.length) * 100) : 0;
+              return '<a class="home-rr-unit-card" data-u="' + u.unitNo + '" href="#/revision/' + esc(u.unitId) + '">' +
+                '<div class="home-rr-unit-top">' +
+                  '<span class="home-rr-unit-badge">UNIT ' + u.unitNo + '</span>' +
+                  '<span class="home-rr-unit-cnt">' + uDone + ' / ' + uCards.length + ' cards</span>' +
+                '</div>' +
+                '<div class="home-rr-unit-name">' + esc(u.short || u.title) + '</div>' +
+                '<div class="home-rr-unit-meta">' + u.sheets.length + ' Printable Sheets · ' + uCards.length + ' Interactive Cards</div>' +
+                '<div class="home-rr-unit-bar"><div style="width:' + uPct + '%"></div></div>' +
+              '</a>';
+            }).join("") +
+          '</div>' +
+        '</section>';
+      })() +
+
       /* 4. Biochemistry Spotter of the Day (Clinical Case Spotlight) */
       '<div class="home-spotter-card">' +
         '<div class="spotter-header">' +
@@ -1144,6 +1186,7 @@ var app = (function () {
             '<a href="#/qa">Written Exam Q&amp;A</a>' +
             '<a href="#/quiz">Interactive Quizzes</a>' +
             '<a href="#/why">WHY Mechanisms</a>' +
+            '<a href="#/revision">Rapid Revision Cards</a>' +
             '<a href="#/dashboard">Progress Dashboard</a>' +
             '<a href="#/library">My Library</a>' +
           '</div>' +
@@ -4806,7 +4849,7 @@ var app = (function () {
     var sec = state.section;
     var slotFor = {
       home: "home", theory: "theory", unit: "theory", topic: "theory",
-      practical: "practical", why: "why", qa: "qa", quiz: "quiz",
+      practical: "practical", why: "why", revision: "revision", qa: "qa", quiz: "quiz",
       dashboard: "dashboard", library: "library", me: "me"
     };
     // A topic/unit in the practical stream should light the Practical slot
@@ -4875,6 +4918,12 @@ var app = (function () {
       if (w.title) searchIndex.push({ title: w.title, sub: "WHY · " + (w.category || ""), kind: "Why", href: "#/why/" + w.id });
     });
 
+    if (window.rapidRevisionData && Array.isArray(rapidRevisionData.cards)) {
+      rapidRevisionData.cards.forEach(function (c) {
+        searchIndex.push({ title: c.title, sub: "Rapid Revision · Unit " + c.unitNo + " · Sheet " + c.sheetNo, kind: "Rapid Sheet", href: "#/revision/" + c.id });
+      });
+    }
+
     Object.keys(window.qaBank || {}).forEach(function (uid) {
       (qaBank[uid] || []).forEach(function (q) {
         if (q.question) searchIndex.push({ title: q.question, sub: "Q&A · " + uid, kind: "Q&A", href: "#/qa/" + uid });
@@ -4890,7 +4939,7 @@ var app = (function () {
       });
     });
 
-    [["Dashboard", "#/dashboard"], ["Quiz", "#/quiz"], ["Library", "#/library"], ["Settings", "#/me"], ["Glossary", "#/library/glossary"]]
+    [["Dashboard", "#/dashboard"], ["Rapid Revision", "#/revision"], ["Quiz", "#/quiz"], ["Library", "#/library"], ["Settings", "#/me"], ["Glossary", "#/library/glossary"]]
       .forEach(function (p) { searchIndex.push({ title: p[0], sub: "Go to section", kind: "Page", href: p[1] }); });
 
     return searchIndex;

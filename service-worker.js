@@ -4,7 +4,7 @@
    Network first, with a precached app shell for offline use.
    ============================================================ */
 
-var BUILD_HASH = "d81f83f74117a4b4e9ba80dd4801723358b8e04cd2236c10fc4d572f17d95cb2";
+var BUILD_HASH = "2f5f7276ab4b22b211ebc5d529d960f30134bd7c19952dbdadf5ccde75863e23";
 var APP_SCOPE = self.registration.scope;
 var CACHE_PREFIX = "vbioc:" + new URL(APP_SCOPE).pathname + ":";
 var SHELL_CACHE = CACHE_PREFIX + BUILD_HASH;
@@ -29,6 +29,7 @@ var PRECACHE = [
   "assets/css/events.css",
   "assets/css/animations.css",
   "assets/css/simulations.css",
+  "assets/css/rapid-revision.css",
 
   // Data & Syllabus
   "data/data-syllabus.JS",
@@ -42,6 +43,7 @@ var PRECACHE = [
   "data/data-sims-unit3.js",
   "data/data-sims-practical.js",
   "data/data-why.JS",
+  "data/data-rapid-revision.js",
   "data/data-qa.JS",
   "data/data-quiz.JS",
   "data/events-data.js",
@@ -57,6 +59,7 @@ var PRECACHE = [
   "js/sync.js",
   "js/simulations.js",
   "js/simulations-3d.js",
+  "js/rapid-revision.js",
   "js/app.js"
 ];
 

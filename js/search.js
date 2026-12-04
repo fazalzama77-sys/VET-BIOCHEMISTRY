@@ -152,7 +152,24 @@ const searchEngine = {
             });
         }
 
-        // 6. Index Glossary Dictionary (500 terms)
+        // 6. Index Rapid Revision Cards (60-Min Sheets)
+        if (typeof rapidRevisionData !== 'undefined' && Array.isArray(rapidRevisionData.cards)) {
+            rapidRevisionData.cards.forEach(card => {
+                searchEngine.index.push({
+                    type: 'revision',
+                    id: card.id,
+                    title: card.title,
+                    subtitle: `Rapid Revision · Unit ${card.unitNo} · Sheet ${card.sheetNo}/${card.totalSheets}`,
+                    description: card.preview || '',
+                    badge: 'Rapid Sheet',
+                    icon: 'fa-bolt',
+                    color: 'var(--ivri-coral, #d84315)',
+                    url: `#/revision/${card.id}`
+                });
+            });
+        }
+
+        // 7. Index Glossary Dictionary (500 terms)
         if (typeof glossary !== 'undefined' && typeof glossary.getAll === 'function') {
             glossary.getAll().forEach(item => {
                 searchEngine.index.push({

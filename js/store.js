@@ -29,6 +29,8 @@ var store = (function () {
     onboarded:  PREFIX + "onboarded",   // "1"
     lastTopic:  PREFIX + "last-topic",  // topicId — powers "Resume studying"
     qaDone:     PREFIX + "qa-done",     // [ "qaId", ... ]
+    revDone:    PREFIX + "rev-done",    // [ "cardId", ... ]
+    revBookmarks: PREFIX + "rev-bookmarks", // [ "cardId", ... ]
     notifySrs:  PREFIX + "notify-srs",  // boolean: whether daily SRS notification is enabled
     notifyTime: PREFIX + "notify-time", // preferred reminder time "HH:MM"
     navPos:     PREFIX + "nav-pos",     // "bottom" | "top" | "left" | "right"
@@ -374,6 +376,25 @@ var store = (function () {
     return i === -1;
   }
 
+  /* ---------- rapid revision cards ---------- */
+  function getRevDone() { return read(KEYS.revDone, []); }
+  function isRevDone(id) { return getRevDone().indexOf(id) !== -1; }
+  function toggleRevDone(id) {
+    var a = getRevDone(), i = a.indexOf(id);
+    if (i === -1) a.push(id); else a.splice(i, 1);
+    write(KEYS.revDone, a);
+    logActivity();
+    return i === -1;
+  }
+  function getRevBookmarks() { return read(KEYS.revBookmarks, []); }
+  function isRevBookmarked(id) { return getRevBookmarks().indexOf(id) !== -1; }
+  function toggleRevBookmark(id) {
+    var a = getRevBookmarks(), i = a.indexOf(id);
+    if (i === -1) a.push(id); else a.splice(i, 1);
+    write(KEYS.revBookmarks, a);
+    return i === -1;
+  }
+
   /* ---------- nav position (Desktop) ---------- */
   function getNavPos() { return read(KEYS.navPos, "left"); }
   function setNavPos(pos) {
@@ -496,6 +517,8 @@ var store = (function () {
       srs: getSrs(),
       activity: getActivity(),
       qaDone: getQaDone(),
+      revDone: getRevDone(),
+      revBookmarks: getRevBookmarks(),
       lastTopic: getLastTopic()
     };
   }
@@ -749,6 +772,28 @@ var store = (function () {
       }
     }
 
+    // 8b. Rapid Revision Done & Bookmarks
+    if (Array.isArray(remote.revDone)) {
+      var localRev = getRevDone();
+      var revSet = {};
+      localRev.forEach(function (id) { revSet[id] = true; });
+      var revDirty = false;
+      remote.revDone.forEach(function (id) {
+        if (!revSet[id]) { revSet[id] = true; revDirty = true; }
+      });
+      if (revDirty) { write(KEYS.revDone, Object.keys(revSet)); changed = true; }
+    }
+    if (Array.isArray(remote.revBookmarks)) {
+      var localRevBm = getRevBookmarks();
+      var revBmSet = {};
+      localRevBm.forEach(function (id) { revBmSet[id] = true; });
+      var revBmDirty = false;
+      remote.revBookmarks.forEach(function (id) {
+        if (!revBmSet[id]) { revBmSet[id] = true; revBmDirty = true; }
+      });
+      if (revBmDirty) { write(KEYS.revBookmarks, Object.keys(revBmSet)); changed = true; }
+    }
+
     if (remote.lastTopic && !getLastTopic()) {
       write(KEYS.lastTopic, remote.lastTopic);
     }
@@ -781,6 +826,8 @@ var store = (function () {
     getLastTopic: getLastTopic, setLastTopic: setLastTopic,
     isOnboarded: isOnboarded, setOnboarded: setOnboarded, resetOnboarding: resetOnboarding,
     getQaDone: getQaDone, toggleQaDone: toggleQaDone,
+    getRevDone: getRevDone, isRevDone: isRevDone, toggleRevDone: toggleRevDone,
+    getRevBookmarks: getRevBookmarks, isRevBookmarked: isRevBookmarked, toggleRevBookmark: toggleRevBookmark,
     getNavPos: getNavPos, setNavPos: setNavPos, applyNavPos: applyNavPos,
     isSidebarCollapsed: isSidebarCollapsed, setSidebarCollapsed: setSidebarCollapsed,
     toggleSidebarCollapsed: toggleSidebarCollapsed, applySidebarState: applySidebarState,
