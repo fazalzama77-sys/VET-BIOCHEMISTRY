@@ -1164,8 +1164,10 @@ var quizApp = (function () {
             '<span class="quiz-chip quiz-chip--diff">' + DIFF_STARS[q.diff] + ' ' + DIFF_NAMES[q.diff] + '</span>' +
           '</div>' +
 
-          '<h2 class="quiz-question-prompt mt-4">' + app.esc(q.q) + '</h2>' +
-          app.questionBookmarkButton("quiz", q.unitId + ":" + q.format + ":" + q.q, q.q) +
+          '<div class="question-bookmark-heading">' +
+            '<h2 class="quiz-question-prompt">' + app.esc(q.q) + '</h2>' +
+            app.questionBookmarkButton("quiz", q.unitId + ":" + q.format + ":" + q.q, q.q) +
+          '</div>' +
 
           body +
 
