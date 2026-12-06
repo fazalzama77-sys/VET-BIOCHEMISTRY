@@ -16,6 +16,7 @@ var store = (function () {
     theme:      PREFIX + "theme",       // "light" (default) | "dark"
     detail:     PREFIX + "detail",      // "standard" | "deep"
     read:       PREFIX + "read",        // { topicId: timestamp }
+    questionBookmarks: PREFIX + "question-bookmarks",
     bookmarks:  PREFIX + "bookmarks",   // [ "topicId", ... ]
     notes:      PREFIX + "notes",       // { topicId: "note text" }
     highlights: PREFIX + "highlights",  // { topicId: [ {text, color}, ... ] }
@@ -96,6 +97,21 @@ var store = (function () {
   }
 
   /* ---------- bookmarks ---------- */
+  function getQuestionBookmarks() {
+    var saved = read(KEYS.questionBookmarks, []);
+    return Array.isArray(saved) ? saved.filter(function (item) {
+      return item && typeof item.id === "string" && typeof item.prompt === "string";
+    }) : [];
+  }
+
+  function toggleQuestionBookmark(item) {
+    var saved = getQuestionBookmarks();
+    var index = saved.findIndex(function (entry) { return entry.id === item.id; });
+    if (index === -1) saved.unshift(item);
+    else saved.splice(index, 1);
+    return write(KEYS.questionBookmarks, saved) ? index === -1 : null;
+  }
+
   function getBookmarks() { return read(KEYS.bookmarks, []); }
   function isBookmarked(id) { return getBookmarks().indexOf(id) !== -1; }
   function toggleBookmark(id) {
@@ -813,6 +829,7 @@ var store = (function () {
     getTheme: getTheme, setTheme: setTheme, applyTheme: applyTheme,
     getDetail: getDetail, setDetail: setDetail,
     getRead: getRead, isRead: isRead, toggleRead: toggleRead,
+    getQuestionBookmarks: getQuestionBookmarks, toggleQuestionBookmark: toggleQuestionBookmark,
     getBookmarks: getBookmarks, isBookmarked: isBookmarked, toggleBookmark: toggleBookmark,
     getNotes: getNotes, getNote: getNote, setNote: setNote,
     getHighlights: getHighlights, addHighlight: addHighlight, removeHighlight: removeHighlight,
