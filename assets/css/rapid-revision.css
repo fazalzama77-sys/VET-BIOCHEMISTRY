@@ -817,7 +817,7 @@
   filter: blur(4px);
   user-select: none;
 }
-.rr-card:hover .rr-recall-on .rr-card-preview,
+.rr-recall-on .rr-card:hover .rr-card-preview,
 .rr-recall-on .rr-card-preview.is-peeked {
   filter: none;
 }
@@ -1152,6 +1152,9 @@
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 14px !important;
 }
+.rr-rich .grid.thirds {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .rr-rich p.l {
   margin: 0;
   font-size: 0.94rem;
@@ -1392,6 +1395,9 @@
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 10px;
 }
+.rr-rich .tree-row.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .rr-rich .tree-branch {
   display: flex;
   flex-direction: column;
@@ -1558,6 +1564,8 @@
   .rr-modal-header,
   .rr-modal-body,
   .rr-modal-footer { padding: var(--s4); }
+  .rr-rich .grid.thirds,
+  .rr-rich .tree-row.three { grid-template-columns: 1fr; }
   .rr-rich .qa > div { grid-template-columns: 1fr; }
   .rr-rich .qa > div > span:first-child {
     border-right: 0;
@@ -1570,17 +1578,35 @@
 }
 
 @media print {
-  .sidebar, .topbar, .bottomnav, .rr-hero, .rr-toolbar, .rr-modal-header, .rr-modal-footer, .rr-modal-close {
+  .sidebar, .topbar, .bottomnav, .appfoot, .toast, .install-banner, .rr-hero, .rr-toolbar, .rr-modal-header, .rr-modal-footer, .rr-modal-close, .rr-qa-toolbar {
+    display: none !important;
+  }
+  body.rr-modal-open .app {
+    display: none !important;
+  }
+  body:not(.rr-modal-open) .rr-modal-overlay {
     display: none !important;
   }
   .rr-modal-overlay {
     position: static !important;
     background: none !important;
     padding: 0 !important;
+    display: block !important;
+    opacity: 1 !important;
+  }
+  .rr-modal-scrim {
+    display: none !important;
   }
   .rr-modal-container {
     box-shadow: none !important;
     border: 0 !important;
+    max-width: none !important;
     max-height: none !important;
+    overflow: visible !important;
+    transform: none !important;
+  }
+  .rr-modal-body {
+    overflow: visible !important;
+    padding: 0 !important;
   }
 }

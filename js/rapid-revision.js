@@ -89,7 +89,7 @@ var rapidRevisionApp = (function () {
       values: { cls: "", label: "🔢 Values" },
       qa: { cls: "", label: "⚡ Recall Q&A" }
     };
-    return (card.tags || []).slice(0, 4).map(function (t) {
+    return (card.tags || []).map(function (t) {
       var m = map[t];
       return m ? '<span class="rr-cpill ' + m.cls + '">' + m.label + '</span>' : "";
     }).join("");
@@ -131,6 +131,13 @@ var rapidRevisionApp = (function () {
           qEl.querySelectorAll(":scope > div").forEach(function (row) {
             row.addEventListener("click", function (e) {
               e.stopPropagation();
+              var recallOn = !!row.closest(".rr-recall-active");
+              if (recallOn) {
+                var ans = row.querySelector(":scope > span:last-child");
+                if (ans) ans.classList.toggle("is-revealed");
+                if (qEl.classList.contains("qa-quiz-mode")) row.classList.toggle("is-qa-revealed");
+                return;
+              }
               if (!qEl.classList.contains("qa-quiz-mode")) {
                 groupQas.forEach(function (g) { g.classList.add("qa-quiz-mode"); });
                 btn.textContent = "Show All Answers";
@@ -161,6 +168,13 @@ var rapidRevisionApp = (function () {
         qa.querySelectorAll(":scope > div").forEach(function (row) {
           row.addEventListener("click", function (e) {
             e.stopPropagation();
+            var recallOn = !!row.closest(".rr-recall-active");
+            if (recallOn) {
+              var ans = row.querySelector(":scope > span:last-child");
+              if (ans) ans.classList.toggle("is-revealed");
+              if (qa.classList.contains("qa-quiz-mode")) row.classList.toggle("is-qa-revealed");
+              return;
+            }
             if (!qa.classList.contains("qa-quiz-mode")) {
               qa.classList.add("qa-quiz-mode");
               sBtn.textContent = "Show All Answers";
@@ -172,9 +186,10 @@ var rapidRevisionApp = (function () {
     });
 
     // Tap-to-reveal for blurred key terms when Active Recall Blur is on
-    container.querySelectorAll("b, strong, em, .val .v, .qa > div > span:last-child").forEach(function (el) {
+    container.querySelectorAll("b, strong, em, .val .v").forEach(function (el) {
+      if (el.closest(".qa > div > span:last-child")) return;
       el.addEventListener("click", function (e) {
-        if (!document.querySelector(".rr-recall-active")) return;
+        if (!el.closest(".rr-recall-active")) return;
         e.stopPropagation();
         el.classList.toggle("is-revealed");
       });
@@ -331,8 +346,8 @@ var rapidRevisionApp = (function () {
     enhanceRichBody(body);
 
     var topicHref = (card.relatedTopic && (card.relatedTopic.indexOf("-t") !== -1))
-      ? "#/topic/" + card.relatedTopic
-      : "#/unit/" + card.unitId;
+      ? "#/topic/" + esc(card.relatedTopic)
+      : (card.unitId === "practical" ? "#/practical" : "#/unit/" + esc(card.unitId));
     var quizHref = card.unitId === "practical" ? "#/practical" : "#/quiz/unit/" + esc(card.unitId);
     var quizLabel = card.unitId === "practical" ? "Practical Labs" : "Unit Quiz";
 
@@ -348,24 +363,33 @@ var rapidRevisionApp = (function () {
         '<button type="button" class="btn btn--sm btn--primary" id="rr-modal-close-btn">Done</button>' +
       '</div>';
 
-    header.querySelector("#rr-modal-recall-btn").addEventListener("click", function () {
+    var modalRecallBtn = header.querySelector("#rr-modal-recall-btn");
+    modalRecallBtn.addEventListener("click", function () {
       state.recallMode = !state.recallMode;
       overlay.classList.toggle("rr-recall-active", state.recallMode);
-      openModal(card.id, state.sprintMode);
+      modalRecallBtn.classList.toggle("btn--primary", state.recallMode);
+      modalRecallBtn.classList.toggle("btn--soft", !state.recallMode);
+      modalRecallBtn.innerHTML = ico(state.recallMode ? "eyeOff" : "eye") + (state.recallMode ? " Recall Blur: ON" : " Recall Blur: OFF");
       syncToolbarRecallBtn();
-    });
-
-    header.querySelector("#rr-modal-bm").addEventListener("click", function () {
-      var on = store.toggleRevBookmark(card.id);
-      if (window.app && app.toast) app.toast(on ? "Card bookmarked ★" : "Bookmark removed");
-      openModal(card.id, state.sprintMode);
       refreshGridOnly();
     });
 
-    header.querySelector("#rr-modal-done").addEventListener("click", function () {
+    var modalBmBtn = header.querySelector("#rr-modal-bm");
+    modalBmBtn.addEventListener("click", function () {
+      var on = store.toggleRevBookmark(card.id);
+      if (window.app && app.toast) app.toast(on ? "Card bookmarked ★" : "Bookmark removed");
+      modalBmBtn.classList.toggle("is-on", on);
+      modalBmBtn.title = on ? "Remove bookmark" : "Bookmark card";
+      refreshGridOnly();
+    });
+
+    var modalDoneBtn = header.querySelector("#rr-modal-done");
+    modalDoneBtn.addEventListener("click", function () {
       var on = store.toggleRevDone(card.id);
       checkUnitCelebration(card.unitId, on);
-      openModal(card.id, state.sprintMode);
+      modalDoneBtn.classList.toggle("btn--primary", on);
+      modalDoneBtn.classList.toggle("btn--soft", !on);
+      modalDoneBtn.innerHTML = ico("check") + (on ? " Revised" : " Mark Revised");
       refreshHeaderAndGrid();
     });
 
@@ -387,15 +411,25 @@ var rapidRevisionApp = (function () {
     overlay.style.display = "flex";
     void overlay.offsetHeight;
     overlay.classList.add("open");
+    document.body.classList.add("rr-modal-open");
     document.body.style.overflow = "hidden";
   }
 
-  function closeModal() {
+  function closeModal(immediate) {
     var overlay = document.getElementById("rr-modal-overlay");
     if (!overlay) return;
     state.modalId = null;
     state.sprintMode = false;
     overlay.classList.remove("open");
+    document.body.classList.remove("rr-modal-open");
+    if (location.hash && /^#\/revision\/[^/]+-r\d+/.test(location.hash) && window.history && history.replaceState) {
+      history.replaceState(null, "", "#/revision");
+    }
+    if (immediate === true) {
+      overlay.style.display = "none";
+      document.body.style.overflow = "";
+      return;
+    }
     setTimeout(function () {
       if (!state.modalId) {
         overlay.style.display = "none";
@@ -556,10 +590,19 @@ var rapidRevisionApp = (function () {
     var d = getData();
     var stats = buildProgressStats();
 
-    if (params && params.a) {
-      if (params.a.indexOf("unit-") === 0 || params.a === "practical") {
+    if (params && "a" in params) {
+      if (!params.a) {
+        state.unit = "all";
+        state.sheet = "all";
+      } else if (params.a.indexOf("unit-") === 0 || params.a === "practical") {
         state.unit = params.a;
         state.sheet = "all";
+      } else if (params.a.indexOf("-r") !== -1) {
+        var linkedCard = d.cards.find(function (c) { return c.id === params.a; });
+        if (linkedCard && state.unit !== "all" && state.unit !== linkedCard.unitId) {
+          state.unit = "all";
+          state.sheet = "all";
+        }
       }
     }
 
@@ -733,7 +776,8 @@ var rapidRevisionApp = (function () {
     var sprintBtn = document.getElementById("rr-sprint-btn");
     if (sprintBtn) {
       sprintBtn.addEventListener("click", function () {
-        var pool = filtered.length ? filtered : d.cards;
+        var currentFiltered = getFilteredCards();
+        var pool = currentFiltered.length ? currentFiltered : d.cards;
         var unrevised = pool.filter(function (c) { return !isDone(c.id); });
         var target = (unrevised.length ? unrevised : pool)[0];
         if (target) {
@@ -763,7 +807,7 @@ var rapidRevisionApp = (function () {
   }
 
   function unmount() {
-    closeModal();
+    closeModal(true);
   }
 
   return {

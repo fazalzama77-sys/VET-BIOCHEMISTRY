@@ -4,7 +4,7 @@
    Network first, with a precached app shell for offline use.
    ============================================================ */
 
-var BUILD_HASH = "5fbe059fe1b2cec3f919357902d623bd9e86408d5bde875f385f21ddef419579";
+var BUILD_HASH = "1391c0f6606e001ef75aa057583113f50a36561b5bec09e8796cc348261b1649";
 var APP_SCOPE = self.registration.scope;
 var CACHE_PREFIX = "vbioc:" + new URL(APP_SCOPE).pathname + ":";
 var SHELL_CACHE = CACHE_PREFIX + BUILD_HASH;
@@ -47,6 +47,12 @@ var PRECACHE = [
   "data/data-qa.JS",
   "data/data-quiz.JS",
   "data/events-data.js",
+
+  // Rapid Revision Printable PDFs
+  "revision pdf/Unit-1-Rapid-Revision.pdf",
+  "revision pdf/Unit-2-Rapid-Revision.pdf",
+  "revision pdf/Unit-3-Rapid-Revision.pdf",
+  "revision pdf/Practical-Rapid-Revision.pdf",
 
   // Application Logic
   "js/store.js",

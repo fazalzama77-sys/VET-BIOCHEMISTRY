@@ -1047,7 +1047,7 @@ var app = (function () {
         if (!rr || !rr.units || !rr.cards) return "";
         var doneList = store.getRevDone ? store.getRevDone() : [];
         var totalCards = rr.cards.length;
-        var totalDone = doneList.length;
+        var totalDone = rr.cards.filter(function (c) { return doneList.indexOf(c.id) !== -1; }).length;
         return '<section class="home-rr-strip">' +
           '<div class="home-rr-head">' +
             '<div>' +
