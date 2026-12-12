@@ -1747,5 +1747,462 @@ var qaBank = {
         "LUVAS 2021"
       ]
     }
+  ],
+  "prac-unit-1": [
+    {
+      "id": "p1-spot-01",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Define Primary and Secondary Standards in volumetric titrimetry, giving one laboratory example of each.",
+      "topicId": "p1-t02",
+      "answer": "<p><strong>Primary Standard:</strong> A highly pure, stable, non-hygroscopic substance of known exact composition that can be weighed accurately to prepare a standard solution of exact normality directly (e.g., <strong>Oxalic acid dihydrate, H₂C₂O₄·2H₂O</strong> for alkali standardization; anhydrous <strong>Na₂CO₃</strong> for acid standardization).</p><p><strong>Secondary Standard:</strong> A reagent whose exact concentration cannot be determined by direct weighing because it is hygroscopic, absorbs CO₂, or varies in strength, so it must be standardized against a primary standard (e.g., <strong>NaOH pellets</strong>, concentrated <strong>HCl</strong>).</p>",
+      "keyPoints": [
+        "Primary standard: ≥ 99.9% pure, non-hygroscopic, stable (Oxalic acid, anhydrous Na₂CO₃)",
+        "Secondary standard: hygroscopic/volatile, requires titration (NaOH, HCl)",
+        "Use phenolphthalein for oxalic acid vs NaOH; methyl orange for Na₂CO₃ vs HCl"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p1-spot-02",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: State the SI unit conversions for serum glucose (mg/dL → mmol/L) and serum calcium (mg/dL → mmol/L), and define Normality.",
+      "topicId": "p1-t01",
+      "answer": "<p><strong>Normality (N):</strong> Number of gram equivalents of solute dissolved per liter of solution (N = Molarity × n-factor).</p><p><strong>SI Conversions:</strong></p><ul><li><strong>Glucose:</strong> mg/dL × <strong>0.0555</strong> = mmol/L (MW = 180.16 g/mol).</li><li><strong>Calcium:</strong> mg/dL × <strong>0.25</strong> = mmol/L (AW = 40.08 g/mol).</li></ul>",
+      "keyPoints": [
+        "SI base unit of amount of substance is the mole (reported as mmol/L or µmol/L)",
+        "Glucose: mg/dL × 0.0555 = mmol/L",
+        "Calcium: mg/dL × 0.25 = mmol/L"
+      ],
+      "pyq": ["IVRI Practical Viva 2023", "GADVASU Practical 2022"]
+    },
+    {
+      "id": "p1-spot-03",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Differentiate Barfoed's Test from Benedict's Test for carbohydrate identification.",
+      "topicId": "p1-t04",
+      "answer": "<p><strong>Benedict's Test</strong> uses an <em>alkaline</em> cupric citrate reagent and detects <strong>all reducing sugars</strong> (both monosaccharides and reducing disaccharides like lactose/maltose) by forming a green, yellow, or brick-red Cu₂O precipitate.</p><p><strong>Barfoed's Test</strong> uses a <em>weakly acidic</em> cupric acetate reagent (in dilute acetic acid) to differentiate <strong>monosaccharides</strong> (reduce rapidly within <strong>1–2 minutes</strong>) from <strong>reducing disaccharides</strong> (require <strong>7–12 minutes</strong> of boiling).</p>",
+      "keyPoints": [
+        "Benedict's is alkaline — positive for all reducing monosaccharides and disaccharides",
+        "Barfoed's is weakly acidic — monosaccharides give red Cu₂O at base within 1–2 min",
+        "Wait too long (> 7 min) in Barfoed's and disaccharides hydrolyze to give false positives"
+      ],
+      "pyq": ["IVRI Practical Spotting 2024", "RAJUVAS Practical 2023"]
+    },
+    {
+      "id": "p1-spot-04",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Identify the osazone crystal morphology seen under microscopy for Glucose, Lactose, and Maltose.",
+      "topicId": "p1-t04",
+      "answer": "<ul><li><strong>Glucosazone (and Fructosazone / Mannosazone):</strong> Yellow <strong>needle-shaped / broomstick-like bundles</strong> (sheaves of wheat).</li><li><strong>Lactosazone:</strong> Spherical <strong>puffball / hedgehog / cotton-ball</strong> aggregates.</li><li><strong>Maltosazone:</strong> Broad <strong>sunflower / petal-shaped</strong> crystals.</li></ul><p><em>Note:</em> Sucrose is a non-reducing sugar and forms no osazone crystals unless first acid-hydrolyzed.</p>",
+      "keyPoints": [
+        "Glucose, fructose, and mannose share identical C-3 to C-6 configurations → identical needle osazones",
+        "Lactosazone forms puffball/hedgehog crystals upon cooling",
+        "Maltosazone forms sunflower/petal crystals upon cooling"
+      ],
+      "pyq": ["TANUVAS Practical Spotting 2023", "WBUAFS Practical 2022"]
+    },
+    {
+      "id": "p1-spot-05",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Define Acid Number of an oil and state its significance in livestock feed quality control.",
+      "topicId": "p1-t05",
+      "answer": "<p><strong>Acid Number (Acid Value):</strong> The number of milligrams (mg) of potassium hydroxide (KOH) required to neutralize the free fatty acids present in <strong>1 gram</strong> of fat or oil (titrated in neutralized hot ethanol using phenolphthalein).</p><p><strong>Significance:</strong> Directly measures <strong>hydrolytic rancidity</strong> caused by moisture, heat, or microbial lipases in stored feed oils/concentrates; values &gt; 3–5 mg KOH/g indicate feed spoilage.</p>",
+      "keyPoints": [
+        "Units: mg KOH per gram of oil/fat",
+        "Formula: Acid Value = (V_KOH × N_KOH × 56.1) / Weight of oil (g)",
+        "Fresh edible oil has acid value < 0.5–1.0; spoiled feed oil is elevated"
+      ],
+      "pyq": ["IVRI Practical Viva 2023", "KVAFSU Practical 2021"]
+    },
+    {
+      "id": "p1-spot-06",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Why does Gelatin give a positive Biuret test but a negative Hopkins-Cole and Millon's test?",
+      "topicId": "p1-t06",
+      "answer": "<p>Gelatin (derived from hydrolyzed collagen) contains abundant <strong>peptide bonds</strong> (-CO-NH-), so it chelates Cu²⁺ in alkaline medium to give a violet <strong>Biuret test</strong>. However, gelatin is nutritionally incomplete and lacks <strong>tryptophan</strong> (making <strong>Hopkins-Cole</strong> negative) and lacks <strong>tyrosine</strong> (making <strong>Millon's</strong> negative).</p>",
+      "keyPoints": [
+        "Biuret detects ≥ 2 peptide bonds → positive for all intact proteins including gelatin",
+        "Hopkins-Cole (glyoxylic acid + H₂SO₄) is specific for the indole ring of Tryptophan",
+        "Millon's test is specific for the phenolic -OH group of Tyrosine"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "GADVASU Practical 2023"]
+    },
+    {
+      "id": "p1-spot-07",
+      "type": "short",
+      "marks": 5,
+      "question": "Describe the principle and step-by-step protocol for Preparation of 0.1 M Sørensen's Phosphate Buffer (pH 7.4) and plotting the Acid-Base Titration Curve of Acetic Acid.",
+      "topicId": "p1-t03",
+      "answer": "<p><strong>1. Principle:</strong> Buffers resist pH changes according to the Henderson-Hasselbalch equation: <em>pH = pK<sub>a</sub> + log([A⁻]/[HA])</em>. Sørensen's phosphate buffer uses KH₂PO₄ (acid) and Na₂HPO₄ (conjugate base; pK<sub>a2</sub> ≈ 7.20).</p><p><strong>2. Buffer Preparation (pH 7.40, 100 mL):</strong> Mix 19.0 mL of 0.1 M KH₂PO₄ with 81.0 mL of 0.1 M Na₂HPO₄ (ratio ~1 : 4.26). Verify with a two-point calibrated digital pH meter (calibrated at pH 7.00 and pH 4.00/9.20).</p><p><strong>3. Titration Curve of 0.1 M Acetic Acid:</strong> Titrate 50 mL of 0.1 M CH₃COOH incrementally (2 mL aliquots) with 0.1 N NaOH while recording pH. Plotting pH (y-axis) vs mL NaOH (x-axis) yields a sigmoidal curve with a flat <strong>buffering region</strong> centered at the midpoint (25 mL NaOH, where <strong>pH = pK<sub>a</sub> = 4.76</strong> and buffer capacity β is maximal) and a steep vertical inflection at the equivalence point (50 mL NaOH, pH ≈ 8.72).</p>",
+      "keyPoints": [
+        "Always perform two-point calibration of pH meter before use",
+        "Sørensen's pH 7.4 phosphate buffer mixes KH₂PO₄ and Na₂HPO₄",
+        "Midpoint of weak acid titration (50% neutralized) gives pH = pKa and maximum buffer capacity",
+        "Equivalence point of weak acid vs strong base lies in the alkaline region (pH ~8.7)"
+      ],
+      "pyq": ["IVRI Practical Exam 2023", "TANUVAS Practical 2022"]
+    },
+    {
+      "id": "p1-spot-08",
+      "type": "short",
+      "marks": 5,
+      "question": "Outline the Systematic Scheme for Qualitative Identification of an Unknown Carbohydrate Solution (Glucose, Fructose, Lactose, Maltose, Sucrose, Starch).",
+      "topicId": "p1-t04",
+      "answer": "<ol><li><strong>Molisch's Test:</strong> Purple-violet ring confirms carbohydrate presence.</li><li><strong>Iodine Test:</strong> Deep blue-black → <strong>Starch</strong> (polysaccharide). If negative, proceed to reducing tests.</li><li><strong>Benedict's / Fehling's Test:</strong> Negative (remains blue) → non-reducing sugar: <strong>Sucrose</strong> (confirm by rapid cherry-red Seliwanoff's test or acid hydrolysis followed by positive Benedict's). Positive green/red Cu₂O → reducing sugar.</li><li><strong>Barfoed's Test (on reducing sugars):</strong> Red precipitate within 1–2 min → Monosaccharide (Glucose or Fructose); precipitate only after 7–12 min → Reducing Disaccharide (Lactose or Maltose).</li><li><strong>Differentiation:</strong>\n<ul><li><em>Monosaccharides:</em> <strong>Seliwanoff's Test</strong> — cherry-red within 30–60 s = <strong>Fructose</strong> (ketohexose); negative/slow = <strong>Glucose</strong> (aldohexose).</li><li><em>Disaccharides:</em> <strong>Osazone Test</strong> — puffball/hedgehog crystals = <strong>Lactose</strong>; sunflower/petal crystals = <strong>Maltose</strong>.</li></ul></li></ol>",
+      "keyPoints": [
+        "Molisch (general) → Iodine (starch) → Benedict (reducing vs sucrose)",
+        "Barfoed distinguishes monosaccharides (< 2 min) from reducing disaccharides (> 7 min)",
+        "Seliwanoff identifies ketohexose (fructose); Osazone crystal shape separates lactose vs maltose"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "RAJUVAS Practical 2023", "MAFSU 2022"]
+    },
+    {
+      "id": "p1-spot-09",
+      "type": "short",
+      "marks": 5,
+      "question": "Explain the principle, chemical reactions, and diagnostic specificity of the major Colour and Fractional Precipitation Reactions of Proteins.",
+      "topicId": "p1-t06",
+      "answer": "<p><strong>Colour Reactions:</strong></p><ul><li><strong>Biuret (540 nm):</strong> Cu²⁺ + alkaline NaOH forms violet complex with ≥ 2 peptide bonds.</li><li><strong>Ninhydrin (570 nm):</strong> Free α-amino groups yield blue-violet Ruhemann's purple (Proline/Hyp yield yellow).</li><li><strong>Xanthoproteic:</strong> Conc. HNO₃ + NaOH nitrates aromatic rings (Tyr, Trp, Phe) → orange.</li><li><strong>Millon's:</strong> Hg(NO₃)₂/HNO₃ → brick-red precipitate (Tyrosine phenolic -OH).</li><li><strong>Hopkins-Cole:</strong> Glyoxylic acid + H₂SO₄ → violet ring (Tryptophan indole ring).</li><li><strong>Sakaguchi:</strong> α-Naphthol + NaOCl → carmine red (Arginine guanidinium).</li><li><strong>Lead Acetate:</strong> 40% NaOH + Pb(CH₃COO)₂ → black PbS (Cysteine/Cystine; Methionine negative).</li></ul><p><strong>Precipitation Reactions:</strong> Heavy metals (Pb²⁺/Hg²⁺) precipitate at pH &gt; pI (basis of egg-white antidote); alkaloidal acids (TCA/SSA) precipitate at pH &lt; pI; heat coagulates at pI; and <strong>(NH₄)₂SO₄ salting-out</strong> precipitates <strong>Globulins at 50% saturation</strong> and <strong>Albumin at 100% saturation</strong>.</p>",
+      "keyPoints": [
+        "Know exact target functional group and positive color for all 7 protein color tests",
+        "Heavy metals precipitate Prot⁻ (pH > pI); TCA/SSA precipitate Prot⁺ (pH < pI)",
+        "50% (NH₄)₂SO₄ precipitates globulins; 100% saturation precipitates albumin"
+      ],
+      "pyq": ["IVRI Practical Exam 2023", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p1-spot-10",
+      "type": "short",
+      "marks": 5,
+      "question": "Explain the biochemical principle, role of formaldehyde, and procedure of Sørensen's Formol Titration for estimating amino acids.",
+      "topicId": "p1-t07",
+      "answer": "<p><strong>1. Why Direct Titration Fails:</strong> Neutral amino acids exist as dipolar zwitterions (H₃N⁺–CH(R)–COO⁻). The strongly basic α-amino group buffers added NaOH and masks the carboxyl endpoint, preventing direct volumetric estimation.</p><p><strong>2. Role of Formaldehyde:</strong> Adding neutralized formaldehyde (HCHO) selectively reacts with the unprotonated -NH₂ group to form a neutral dimethylol/methylene derivative (HOCH₂)₂N–CH(R)–COOH, liberating one H⁺ ion per amino group so the free -COOH group can be titrated stoichiometrically (1:1) with standard 0.1 N NaOH to a bright pink phenolphthalein endpoint.</p><p><strong>3. Veterinary Application:</strong> Quantifies free α-amino nitrogen in protein hydrolysates and evaluates clostridial protein degradation in farm grass/maize silages.</p>",
+      "keyPoints": [
+        "Zwitterions cannot be titrated directly with NaOH because -NH₃⁺ has high pKa (~9.6)",
+        "Formaldehyde must be neutralized to phenolphthalein before adding to the amino acid",
+        "1 mL of 0.1 N NaOH = 1.4 mg of amino nitrogen (0.1 mmol glycine)"
+      ],
+      "pyq": ["IVRI Practical Exam 2022", "GADVASU Practical 2021"]
+    }
+  ],
+  "prac-unit-2": [
+    {
+      "id": "p2-spot-01",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: What is the 'Achromic Point' in the salivary α-amylase experiment, and how do temperature and pH extremes alter it?",
+      "topicId": "p2-t01",
+      "answer": "<p><strong>Achromic Point:</strong> The elapsed incubation time at which the starch-amylase digest ceases to give any blue/purple/brown color with dilute iodine (remaining golden-yellow), signaling complete hydrolysis of starch past erythrodextrin to achrodextrin and maltose.</p><p><strong>Effects:</strong> Rapid at optimum <strong>37°C</strong> and <strong>pH 6.8</strong>; prolonged in cold (0–4°C) due to low kinetic energy; completely abolished (iodine stays blue-black indefinitely) after boiling (&gt; 65°C) or at pH &lt; 4 / &gt; 10 due to irreversible enzyme denaturation.</p>",
+      "keyPoints": [
+        "Achromic point time is inversely proportional to α-amylase catalytic velocity",
+        "Mammalian α-amylase optimum: 37°C and pH 6.8 (activated by Cl⁻ ions)",
+        "Boiling permanently unfolds the active site (achromic point never reached)"
+      ],
+      "pyq": ["IVRI Practical Spotting 2024", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p2-spot-02",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Name the anticoagulant mixture used in grey-top blood glucose tubes and explain its exact enzymatic mechanism.",
+      "topicId": "p2-t02",
+      "answer": "<p><strong>Tube Contents:</strong> <strong>Sodium Fluoride (NaF) + Potassium Oxalate</strong> (grey-top).</p><p><strong>Mechanism:</strong> Potassium oxalate chelates Ca²⁺ to prevent clotting, while <strong>Sodium Fluoride</strong> complexes with Mg²⁺ and phosphate to potently inhibit the glycolytic enzyme <strong>Enolase</strong>. This prevents erythrocytes and leukocytes from consuming glucose in vitro (~5–10% drop per hour in unpreserved whole blood).</p>",
+      "keyPoints": [
+        "Grey-top tube = Sodium Fluoride (glycolysis inhibitor) + Potassium Oxalate (anticoagulant)",
+        "Fluoride inhibits Enolase (2-phosphoglycerate → PEP)",
+        "GOD-POD method measures β-D-glucose specifically via Trinder's quinoneimine dye at 505 nm"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "RAJUVAS Practical 2023"]
+    },
+    {
+      "id": "p2-spot-03",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: State the principle, wavelength, and masking agent used in Serum Calcium (OCPC) and Serum Magnesium (Xylidyl Blue) estimations.",
+      "topicId": "p2-t03",
+      "answer": "<ul><li><strong>Serum Calcium (OCPC):</strong> In alkaline buffer (~pH 10.5), Ca²⁺ forms a purple complex with <strong>o-cresolphthalein complexone</strong> measured at <strong>575 nm</strong>; <strong>8-hydroxyquinoline</strong> masks Mg²⁺.</li><li><strong>Serum Magnesium (Xylidyl Blue / Calmagite):</strong> At alkaline pH 11.2, Mg²⁺ forms a red-violet complex measured at <strong>520 nm</strong>; <strong>EGTA</strong> chelates and masks Ca²⁺.</li></ul><p><em>Rule:</em> Never use EDTA, citrate, or oxalate plasma for Ca²⁺/Mg²⁺ assays.</p>",
+      "keyPoints": [
+        "Calcium: OCPC at 575 nm, 8-hydroxyquinoline masks Mg²⁺ (Milk fever < 6.0 mg/dL)",
+        "Magnesium: Xylidyl Blue / Calmagite at 520 nm, EGTA masks Ca²⁺ (Grass tetany < 1.2 mg/dL)",
+        "Plain serum or lithium heparin only; EDTA/citrate chelate divalent cations to near zero"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "GADVASU Practical 2023"]
+    },
+    {
+      "id": "p2-spot-04",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Why must Bromocresol Green (BCG) serum albumin absorbance at 630 nm be read within 1–2 minutes?",
+      "topicId": "p2-t03",
+      "answer": "<p>At pH 4.2, cationic serum albumin binds rapidly and specifically to anionic Bromocresol Green (BCG) within 30–60 seconds. If allowed to stand longer (&gt; 5–10 minutes), BCG slowly binds non-specifically to α- and β-globulins, falsely inflating measured serum albumin by 15–25%.</p>",
+      "keyPoints": [
+        "BCG binds albumin at pH 4.2 → blue-green complex read at 630 nm",
+        "Strict 1–2 min reading window avoids positive globulin interference",
+        "Globulin = Total Protein (Biuret 540 nm) − Albumin (BCG 630 nm)"
+      ],
+      "pyq": ["TANUVAS Practical Viva 2023", "KVAFSU Practical 2022"]
+    },
+    {
+      "id": "p2-spot-05",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Why does delayed separation of serum from the blood clot falsely elevate Inorganic Phosphorus and Potassium?",
+      "topicId": "p2-t03",
+      "answer": "<p>Erythrocytes contain high intracellular concentrations of organic phosphate esters (ATP, 2,3-BPG) and potassium (in high-K⁺ RBC species such as horses, pigs, and cattle). When unseparated blood stands at room temperature, RBC Na⁺/K⁺-ATPases fail and organic phosphates hydrolyze, leaking inorganic phosphate and K⁺ into serum and causing spurious hyperphosphatemia and hyperkalemia.</p>",
+      "keyPoints": [
+        "Inorganic P is measured by Fiske-Subbarow (10% TCA filtrate + molybdate + ANSA → 660 nm)",
+        "Hemolysis or delayed clot separation causes false hyperphosphatemia",
+        "Severe hypophosphatemia (< 2.0 mg/dL) in dairy cows causes postparturient hemoglobinuria"
+      ],
+      "pyq": ["IVRI Practical Viva 2023", "WBUAFS Practical 2022"]
+    },
+    {
+      "id": "p2-spot-06",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: In the DCPIP estimation of Vitamin C, why is tissue extracted in 4–6% Metaphosphoric Acid (HPO₃), and what is the titration endpoint?",
+      "topicId": "p2-t04",
+      "answer": "<p><strong>Metaphosphoric Acid (HPO₃)</strong> precipitates tissue proteins, maintains an acidic pH that stabilizes L-ascorbic acid, and chelates trace Cu²⁺/Fe³⁺ ions that would otherwise catalyze rapid aerobic oxidation of Vitamin C.</p><p><strong>Endpoint:</strong> Appearance of a <strong>persistent faint rose-pink color</strong> lasting at least 15 seconds (unreduced 2,6-DCPIP in acid medium).</p>",
+      "keyPoints": [
+        "Ascorbic acid reduces blue 2,6-DCPIP to colorless leuco-dye",
+        "Metaphosphoric acid prevents Cu²⁺/Fe³⁺-catalyzed auto-oxidation of Vitamin C",
+        "Guinea pigs and primates lack L-gulonolactone oxidase and require dietary Vitamin C"
+      ],
+      "pyq": ["IVRI Practical Spotting 2023", "MAFSU Practical 2022"]
+    },
+    {
+      "id": "p2-spot-07",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: State the emission wavelengths of Na⁺ and K⁺ in Flame Emission Photometry and name two pre-analytical artifacts.",
+      "topicId": "p2-t06",
+      "answer": "<p><strong>Characteristic Wavelengths:</strong> Sodium (Na⁺) emits intense yellow light at <strong>589 nm</strong>; Potassium (K⁺) emits violet-red light at <strong>766 nm</strong>.</p><p><strong>Artifacts:</strong> (1) <strong>Lipemia</strong> displaces plasma water volume, causing false low Na⁺ (<em>pseudohyponatremia</em>); (2) <strong>Hemolysis</strong> in high-K⁺ RBC species or use of <strong>K₃-EDTA</strong> causes false severe <em>hyperkalemia</em>.</p>",
+      "keyPoints": [
+        "Na⁺ = 589 nm (yellow flame); K⁺ = 766 nm (violet-red flame)",
+        "Specimen is diluted 1:100 or 1:200 with deionized water before aspiration",
+        "Lipemia → pseudohyponatremia; K-EDTA or hemolysis → pseudohyperkalemia"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "GADVASU Practical 2023"]
+    },
+    {
+      "id": "p2-spot-08",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Write the formula for Retention Factor (Rf) in Paper/TLC Chromatography of amino acids and state why non-polar amino acids migrate farthest.",
+      "topicId": "p2-t07",
+      "answer": "<p><strong>Formula:</strong> Rf = (Distance moved by amino acid spot from origin) ÷ (Distance moved by mobile-phase solvent front from origin). Rf always lies between 0 and 1.</p><p><strong>Migration Rule:</strong> In ascending partition chromatography using n-butanol : acetic acid : water (4:1:1), the mobile phase is relatively non-polar while stationary hydrated cellulose is polar. Therefore, hydrophobic amino acids (<strong>Leucine, Phenylalanine</strong>) dissolve preferentially in the moving organic phase and have the highest Rf values.</p>",
+      "keyPoints": [
+        "Rf = Solute distance / Solvent front distance (dimensionless, ≤ 1.0)",
+        "Visualized by spraying 0.2% ninhydrin in acetone and heating at 105°C",
+        "Hydrophobic R-groups (Leu, Phe) yield high Rf; polar/charged (Asp, Lys) yield low Rf"
+      ],
+      "pyq": ["TANUVAS Practical Spotting 2024", "RAJUVAS Practical 2022"]
+    },
+    {
+      "id": "p2-spot-09",
+      "type": "short",
+      "marks": 5,
+      "question": "Describe the principle, reagent chemistry, protocol, and calculation of Milk Lactose Estimation by Benedict's Quantitative Method.",
+      "topicId": "p2-t05",
+      "answer": "<p><strong>1. Principle:</strong> Unlike qualitative Benedict's (which precipitates brick-red Cu₂O), <strong>Benedict's Quantitative Reagent</strong> contains <strong>potassium thiocyanate (KSCN)</strong> and potassium ferrocyanide alongside CuSO₄, Na₂CO₃, and sodium citrate. When boiled with reducing lactose, reduced Cu⁺ precipitates as <strong>chalk-white cuprous thiocyanate (CuSCN)</strong>, providing a crisp endpoint where the final trace of blue Cu²⁺ disappears completely.</p><p><strong>2. Protocol:</strong></p><ol><li><strong>Deproteinization (1:10 Milk Filtrate):</strong> Precipitate milk casein and fat from 10.0 mL milk using dialyzed iron or sodium tungstate + H₂SO₄, make up to 100 mL with water, and filter.</li><li><strong>Titration:</strong> Pipet 25.0 mL Benedict's quantitative reagent into a conical flask, add 3–5 g anhydrous Na₂CO₃ (to maintain alkalinity) and glass beads, and bring to a gentle boil.</li><li>Titrate dropwise from a burette with the 1:10 clear milk filtrate while boiling continuously until the last trace of blue vanishes into a pure white suspension. Record titre volume <em>V</em> (mL).</li></ol><p><strong>3. Calculation:</strong> 25 mL Benedict's quantitative reagent is reduced by exactly <strong>67.6 mg (0.0676 g) of lactose</strong>. Accounting for the 1:10 dilution:</p><div class='equation-block'><b>Milk Lactose (g/dL)</b> = (0.0676 / V) × 10 × 100 = <b>67.6 / V</b></div><p>(Normal bovine milk lactose ≈ 4.6–4.9 g/dL, dropping markedly in clinical mastitis).</p>",
+      "keyPoints": [
+        "KSCN converts Cu⁺ into white CuSCN precipitate so blue disappearance is sharp",
+        "Always deproteinize milk (1:10 filtrate) to remove casein and fat before titration",
+        "25 mL quantitative reagent = 67.6 mg lactose → Milk Lactose (g/dL) = 67.6 / V",
+        "Mastitis reduces lactose synthesis and elevates milk Na⁺/Cl⁻"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "GADVASU Practical 2023", "TANUVAS Practical 2022"]
+    },
+    {
+      "id": "p2-spot-10",
+      "type": "short",
+      "marks": 5,
+      "question": "Explain the biochemical principle, precautions, and veterinary diagnostic relevance of Vitamin A Estimation by the Carr-Price Colorimetric Method.",
+      "topicId": "p2-t08",
+      "answer": "<p><strong>1. Principle:</strong> Retinol (Vitamin A) dissolved in anhydrous chloroform reacts with saturated <strong>antimony trichloride (SbCl₃, Carr-Price reagent)</strong> to produce an unstable conjugated polyene carbonium ion complex that is <strong>brilliant blue</strong> with maximum absorption at <strong>λ = 620 nm</strong>.</p><p><strong>2. Sample Preparation &amp; Extraction:</strong> Plasma or liver homogenate is saponified with ethanolic KOH to hydrolyze retinyl esters and convert interfering neutral triglycerides into water-soluble soaps. Unconjugated retinol is extracted into petroleum ether, evaporated under nitrogen (to avoid oxidation), and redissolved in dry chloroform.</p><p><strong>3. Critical Laboratory Precautions:</strong></p><ul><li><strong>Strict Anhydrous Conditions:</strong> Even trace moisture hydrolyzes SbCl₃ into insoluble white antimony oxychloride (SbOCl) turbidity, ruining optical readings.</li><li><strong>Rapid Reading (5–10 seconds):</strong> The blue chromogen fades within 10–15 seconds, requiring immediate zeroing and reading at 620 nm.</li><li><strong>Carotenoid Correction:</strong> β-Carotene also gives a weak blue color with SbCl₃ at 620 nm; measure yellow carotenoid absorbance first at 440–450 nm and subtract its correction factor.</li></ul><p><strong>4. Clinical Relevance:</strong> Plasma retinol &lt; 20 µg/dL in feedlot calves/lambs causes night blindness (nyctalopia), squamous metaplasia, and CSF hypertension (papilledema).</p>",
+      "keyPoints": [
+        "Carr-Price reagent = saturated SbCl₃ in dry chloroform → blue complex at 620 nm",
+        "Moisture causes white SbOCl cloudiness; chromogen fades rapidly (read within 5–10 s)",
+        "Subtract β-carotene absorbance (440 nm) interference in cattle plasma",
+        "Deficiency (< 20 µg/dL) causes nyctalopia and papilledema in young calves"
+      ],
+      "pyq": ["IVRI Practical Exam 2023", "RAJUVAS Practical 2022"]
+    },
+    {
+      "id": "p2-spot-11",
+      "type": "short",
+      "marks": 5,
+      "question": "Summarize the analytical methods, wavelengths, masking agents, and clinical veterinary disorders associated with Serum Total Protein, Albumin, Inorganic Phosphate, Calcium, and Magnesium.",
+      "topicId": "p2-t03",
+      "answer": "<ul><li><strong>Total Protein — Biuret Method (540 nm):</strong> Cu²⁺ chelates ≥ 2 peptide bonds in alkaline medium (stabilized by Na-K tartrate) → violet complex. Elevated in dehydration/hyperglobulinemia; decreased in PLE/PLN/hepatic failure.</li><li><strong>Albumin — BCG Method (630 nm):</strong> At pH 4.2, albumin binds Bromocresol Green → blue-green complex (read within 1–2 min). Globulin = TP − Albumin.</li><li><strong>Inorganic Phosphorus — Fiske-Subbarow (660 nm):</strong> 10% TCA protein-free filtrate + ammonium molybdate + ANSA → Molybdenum Blue. Low (&lt; 2.0 mg/dL) in bovine postparturient hemoglobinuria; high in renal failure/hemolysis.</li><li><strong>Calcium — OCPC Method (575 nm):</strong> Alkaline o-cresolphthalein complexone + <strong>8-hydroxyquinoline</strong> (masks Mg²⁺) → purple complex. Low (&lt; 6.0 mg/dL) in bovine milk fever and canine eclampsia.</li><li><strong>Magnesium — Xylidyl Blue / Calmagite (520 nm):</strong> Alkaline dye + <strong>EGTA</strong> (masks Ca²⁺) → red-violet chelate. Low (&lt; 1.2 mg/dL) confirms grass tetany in lactating cows/ewes.</li></ul>",
+      "keyPoints": [
+        "Biuret (540 nm), BCG (630 nm), Fiske-Subbarow (660 nm), OCPC (575 nm), Xylidyl Blue (520 nm)",
+        "8-Hydroxyquinoline masks Mg²⁺ in Ca assay; EGTA masks Ca²⁺ in Mg assay",
+        "Milk fever (low Ca), Postparturient hemoglobinuria (low P), Grass tetany (low Mg)"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p2-spot-12",
+      "type": "diff",
+      "marks": 5,
+      "question": "Compare the GOD-POD Enzymatic Method vs. Folin-Wu Chemical Method for Blood Glucose Estimation.",
+      "topicId": "p2-t02",
+      "answer": "<ul><li><strong>Specificity:</strong> <strong>GOD-POD</strong> uses Glucose Oxidase and is strictly specific for <strong>β-D-glucose</strong> (true glucose), whereas <strong>Folin-Wu</strong> uses hot alkaline copper tartrate and non-specifically reduces saccharoids (glutathione, uric acid, creatinine, Vitamin C), overestimating true glucose by 10–20 mg/dL.</li><li><strong>Chromogen &amp; Wavelength:</strong> GOD-POD couples H₂O₂ via Peroxidase with 4-aminophenazone + phenol (Trinder's reaction) to red quinoneimine at <strong>505 nm</strong>; Folin-Wu reduces phosphomolybdic acid to molybdenum blue read at <strong>420–660 nm</strong>.</li><li><strong>Deproteinization &amp; Tube:</strong> GOD-POD runs directly on small serum/NaF-oxalate plasma volumes (10 µL); Folin-Wu requires protein-free tungstic acid filtrate and boiling water bath.</li></ul>",
+      "keyPoints": [
+        "GOD-POD is specific for β-D-glucose (true glucose); Folin-Wu measures total reducing substances",
+        "GOD-POD uses Trinder's reaction (505 nm); Folin-Wu uses alkaline copper + phosphomolybdic acid",
+        "Both require grey-top NaF + K-oxalate tubes when plasma separation is delayed"
+      ],
+      "pyq": ["GADVASU Practical 2023", "WBUAFS Practical 2022"]
+    }
+  ],
+  "prac-unit-3": [
+    {
+      "id": "p3-spot-01",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: How do you distinguish Hematuria, Hemoglobinuria, and Myoglobinuria using a benchtop centrifugation + 80% Ammonium Sulfate test?",
+      "topicId": "p3-t01",
+      "answer": "<ol><li><strong>Centrifugation (2,000 rpm, 5 min):</strong> If red sediment settles and supernatant becomes clear → <strong>Hematuria</strong> (intact RBCs). If supernatant stays red/brown → Hemoglobinuria or Myoglobinuria.</li><li><strong>80% Ammonium Sulfate [(NH₄)₂SO₄] Saturation (2.8 g per 5 mL supernatant):</strong> Mix and centrifuge. Hemoglobin (64.5 kDa) precipitates leaving a <strong>clear supernatant</strong> (<strong>Hemoglobinuria</strong>); Myoglobin (17 kDa) remains dissolved, keeping the <strong>supernatant brown/red</strong> (<strong>Myoglobinuria</strong>, accompanied by elevated serum CK).</li></ol>",
+      "keyPoints": [
+        "Centrifugation separates intact RBCs (hematuria) from dissolved heme pigments",
+        "80% (NH₄)₂SO₄ precipitates hemoglobin (clear supernatant) but leaves myoglobin in solution",
+        "Myoglobinuria correlates with massively elevated serum CK and clear plasma"
+      ],
+      "pyq": ["IVRI Practical Spotting 2024", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p3-spot-02",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Name the chemical principles and positive observations for Hay's Sulfur Test and Fouchet's Test on urine.",
+      "topicId": "p3-t01",
+      "answer": "<ul><li><strong>Hay's Sulfur Test (Bile Salts):</strong> Dry flowers of sulfur are sprinkled on chilled urine; bile salts lower surface tension, causing sulfur powder to <strong>sink to the bottom</strong>.</li><li><strong>Fouchet's Test (Bile Pigments / Bilirubin):</strong> BaCl₂ precipitates urinary sulfates as BaSO₄ which adsorbs bilirubin; adding Fouchet's reagent (FeCl₃ in 25% TCA) oxidizes bilirubin to <strong>emerald-green biliverdin</strong> on the filter paper precipitate.</li></ul>",
+      "keyPoints": [
+        "Hay's test detects bile salts via surface tension lowering (sulfur sinks)",
+        "Fouchet's test detects bilirubin by oxidation to green biliverdin on BaSO₄ precipitate",
+        "Positive together in obstructive/post-hepatic jaundice; mild bilirubinuria can be normal in male dogs"
+      ],
+      "pyq": ["IVRI Practical Spotting 2023", "RAJUVAS Practical 2023"]
+    },
+    {
+      "id": "p3-spot-03",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Compare the Reitman-Frankel colorimetric method vs. IFCC UV-kinetic method for Serum ALT and AST assays.",
+      "topicId": "p3-t02",
+      "answer": "<ul><li><strong>Reitman-Frankel Method (505 nm):</strong> Endpoint colorimetric assay in which enzymatic product ketoacids (pyruvate from ALT, oxaloacetate from AST) react with <strong>2,4-dinitrophenylhydrazine (2,4-DNPH)</strong> and NaOH to form a brown-red hydrazone.</li><li><strong>IFCC UV-Kinetic Method (340 nm):</strong> Couples transamination continuously to LDH (for ALT) or MDH (for AST), monitoring the rate of <strong>NADH oxidation to NAD⁺</strong> (absorbance decrease at 340 nm).</li></ul>",
+      "keyPoints": [
+        "Reitman-Frankel = 2,4-DNPH hydrazone endpoint at 505 nm",
+        "UV-Kinetic = NADH → NAD⁺ coupled rate at 340 nm (higher linearity and precision)",
+        "ALT is liver-specific in dogs/cats; AST + CK or SDH/GLDH is used in horses and cattle"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "GADVASU Practical 2022"]
+    },
+    {
+      "id": "p3-spot-04",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Describe the 56°C Heat-Precipitation Refractometric Method for Plasma Fibrinogen and state its veterinary significance in cattle.",
+      "topicId": "p3-t03",
+      "answer": "<p><strong>Principle:</strong> Fibrinogen precipitates selectively at <strong>56°C</strong> for 3 minutes while albumin and globulins stay dissolved. Total protein of unheated EDTA plasma (TP₁) and heated 56°C supernatant (TP₂) are read by refractometer: <strong>Fibrinogen (mg/dL) = (TP₁ − TP₂) × 1000</strong>.</p><p><strong>Significance:</strong> Cattle have small bone-marrow neutrophil reserves, so fibrinogen (&gt; 800–1500 mg/dL; <strong>PP:F ratio &lt; 10:1</strong>) is the premier early inflammatory marker in traumatic reticuloperitonitis and mastitis.</p>",
+      "keyPoints": [
+        "Heat EDTA microhematocrit plasma at 56°C for 3 minutes, re-centrifuge, read TP₂",
+        "Fibrinogen (mg/dL) = (TP₁ − TP₂) × 1000; PP:F ratio < 10:1 confirms active inflammation",
+        "Major APPs: Cattle → Haptoglobin/Fibrinogen; Dog/Pig → CRP; Horse/Cat → SAA"
+      ],
+      "pyq": ["IVRI Practical Viva 2024", "TANUVAS Practical 2023"]
+    },
+    {
+      "id": "p3-spot-05",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: State the reactions and wavelengths of the CHOD-PAP and Liebermann-Burchard methods for Total Serum Cholesterol.",
+      "topicId": "p3-t04",
+      "answer": "<ul><li><strong>CHOD-PAP Enzymatic Method (500 nm):</strong> Cholesterol esterase hydrolyzes cholesteryl esters → cholesterol oxidase produces cholest-4-en-3-one + H₂O₂ → peroxidase couples H₂O₂ with 4-aminophenazone + phenol (Trinder's reaction) to form a <strong>red quinoneimine dye</strong>.</li><li><strong>Liebermann-Burchard Chemical Method (~620–680 nm):</strong> Cholesterol reacts with <strong>acetic anhydride and concentrated H₂SO₄</strong> in anhydrous medium to form an <strong>emerald-green</strong> cholestapolyene sulfonate complex.</li></ul>",
+      "keyPoints": [
+        "CHOD-PAP is enzymatic, specific, and read at 500 nm",
+        "Liebermann-Burchard uses corrosive acetic anhydride + conc. H₂SO₄ → green color",
+        "Hypercholesterolemia in dogs strongly suggests hypothyroidism, Cushing's, or nephrotic syndrome"
+      ],
+      "pyq": ["IVRI Practical Viva 2023", "KVAFSU Practical 2022"]
+    },
+    {
+      "id": "p3-spot-06",
+      "type": "spot",
+      "marks": 2,
+      "question": "Practical Spotting: Why must serum bilirubin tubes be shielded from light, and how are Direct, Indirect, and Total Bilirubin separated in Malloy-Evelyn?",
+      "topicId": "p3-t06",
+      "answer": "<p><strong>Light Protection:</strong> Bilirubin is highly photolabile; exposure to sunlight or room fluorescent light photo-oxidizes bilirubin, falsely lowering serum levels by up to 50% within hours.</p><p><strong>Fractionation:</strong> Water-soluble conjugated bilirubin reacts with diazotized sulfanilic acid in aqueous medium within 1 min (<strong>Direct Bilirubin</strong>, 540 nm); adding <strong>50% methanol</strong> releases albumin-bound unconjugated bilirubin to measure <strong>Total Bilirubin</strong>. <strong>Indirect = Total − Direct</strong>.</p>",
+      "keyPoints": [
+        "Wrap bilirubin tubes in aluminum foil immediately after collection",
+        "Malloy-Evelyn reads purple azobilirubin at 540 nm (50% methanol for Total)",
+        "Indirect Bilirubin = Total Bilirubin − Direct Bilirubin"
+      ],
+      "pyq": ["IVRI Practical Spotting 2024", "WBUAFS Practical 2023"]
+    },
+    {
+      "id": "p3-spot-07",
+      "type": "short",
+      "marks": 5,
+      "question": "Describe the principles and laboratory protocols for enzymatic Blood Urea Nitrogen (Urease-GLDH) and kinetic Serum Creatinine (Jaffé) estimations, and explain how the BUN:Creatinine ratio localizes azotemia.",
+      "topicId": "p3-t05",
+      "answer": "<p><strong>1. BUN (Urease-GLDH, 340 nm):</strong> Urease hydrolyzes urea → 2 NH₃ + CO₂; Glutamate Dehydrogenase (GLDH) couples NH₃ with α-ketoglutarate + NADH → L-glutamate + NAD⁺. The rate of absorbance drop (ΔA = A₁ at 30 s − A₂ at 90 s) at 340 nm is proportional to BUN (<em>Serum Urea = BUN × 2.14</em>). Never use ammonium heparin!</p><p><strong>2. Creatinine (Kinetic Jaffé, 505 nm):</strong> Creatinine reacts with alkaline picric acid to form an orange-red Janovsky complex. Reading ΔA = A₂ (80 s) − A₁ (20 s) eliminates fast (&lt; 15 s, acetoacetate) and slow (&gt; 2 min, protein/glucose) pseudochromogens.</p><p><strong>3. Azotemia Localization:</strong></p><ul><li><strong>Prerenal Azotemia:</strong> BUN:Cr &gt; 20:1 with high USG (&gt; 1.030 dogs, &gt; 1.035 cats) from sluggish tubular flow and passive urea reabsorption.</li><li><strong>Renal Azotemia:</strong> Proportional BUN &amp; Cr rise (ratio ~10–15:1) with fixed isosthenuria (USG 1.008–1.012).</li><li><strong>Postrenal Azotemia:</strong> Severe elevation of both BUN &amp; Cr plus hyperkalemia (urinary obstruction/uroabdomen).</li></ul>",
+      "keyPoints": [
+        "BUN: Urease-GLDH at 340 nm (NADH → NAD⁺); never use ammonium heparin",
+        "Creatinine: 2-point kinetic Jaffé (20–80 s) at 505 nm removes pseudochromogens",
+        "Ruminants recycle 50–70% urea to rumen → creatinine is far more reliable than BUN in cattle"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "GADVASU Practical 2023", "TANUVAS Practical 2022"]
+    },
+    {
+      "id": "p3-spot-08",
+      "type": "short",
+      "marks": 5,
+      "question": "Explain the Pre-Analytical, Analytical, and Post-Analytical phases of Veterinary Clinical Chemistry Quality Assurance, including Sample Tube Selection and the H-L-I Interference Triad.",
+      "topicId": "p3-t07",
+      "answer": "<p><strong>1. Pre-Analytical Phase (&gt; 65% of Lab Errors):</strong></p><ul><li><strong>Patient Prep:</strong> 12-hour fast in dogs/cats to avoid postprandial lipemia (do not fast ruminants).</li><li><strong>Tube Selection:</strong> <em>Red-top</em> (plain serum for routine chemistry); <em>Green-top</em> (lithium heparin plasma; never ammonium heparin for BUN); <em>Grey-top</em> (NaF + K-oxalate for glucose/lactate); <em>Lavender-top</em> (K₂-EDTA for CBC only — strictly forbidden for chemistry as it chelates Ca²⁺/Mg²⁺/Zn²⁺ and falsely spikes K⁺).</li><li><strong>H-L-I Triad:</strong> <em>Hemolysis</em> falsely elevates K⁺, AST, LDH, P, Mg²⁺; <em>Lipemia</em> causes light-scattering artifact and pseudohyponatremia; <em>Icterus</em> interferes spectrally/chemically with creatinine and cholesterol.</li></ul><p><strong>2. Analytical Phase:</strong> Daily QC plotted on <strong>Levey-Jennings charts</strong> using <strong>Westgard Multi-Rules</strong> (1₂S = warning; 1₃S / R₄S = reject random error; 2₂S / 4₁S / 10x = reject systematic bias) and % CV = (SD / Mean) × 100.</p><p><strong>3. Post-Analytical Phase:</strong> Apply <strong>species-specific reference intervals</strong> (e.g., bovine glucose 40–70 vs avian 200–300 mg/dL) and report critical panic values.</p>",
+      "keyPoints": [
+        "Pre-analytical errors account for > 65% of all laboratory discrepancies",
+        "EDTA tube = zero Ca²⁺/Mg²⁺, low ALP, extreme false hyperkalemia",
+        "Westgard: 1₂S warning; 1₃S/R₄S random error; 2₂S/4₁S/10x systematic drift"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "RAJUVAS Practical 2023"]
+    },
+    {
+      "id": "p3-spot-09",
+      "type": "short",
+      "marks": 5,
+      "question": "Describe the systematic chemical screening battery for Detection of Pathological Constituents in Veterinary Urine (Protein, Sugar, Ketones, Bile Salts, Bile Pigments, Blood).",
+      "topicId": "p3-t01",
+      "answer": "<ul><li><strong>Proteinuria:</strong> <em>Heat &amp; 1–2% Acetic Acid</em> (persistent white coagulum; phosphates dissolve) or <em>20% Sulfosalicylic Acid (SSA)</em> (precipitates albumin, globulins, and Bence Jones proteins).</li><li><strong>Glucosuria:</strong> <em>Benedict's Qualitative Test</em> (green → yellow → brick-red Cu₂O precipitate when plasma glucose exceeds renal threshold: ~180 mg/dL dogs, ~280 mg/dL cats, ~100 mg/dL cattle).</li><li><strong>Ketonuria:</strong> <em>Rothera's Nitroprusside Test</em> (purple permanganate ring at NH₄OH junction; detects acetoacetate and acetone, misses BHB).</li><li><strong>Bile Salts:</strong> <em>Hay's Sulfur Test</em> (flowers of sulfur sink due to reduced surface tension).</li><li><strong>Bile Pigments:</strong> <em>Fouchet's Test</em> (BaSO₄ precipitate + FeCl₃/TCA → emerald green) or <em>Gmelin's HNO₃ ring test</em>.</li><li><strong>Blood / Hb / Mb:</strong> <em>Benzidine / o-Toluidine + 3% H₂O₂</em> → deep blue (pseudoperoxidase activity), differentiated by centrifugation + 80% (NH₄)₂SO₄.</li></ul>",
+      "keyPoints": [
+        "Acetic acid differentiates persistent protein coagulum from soluble phosphate turbidity",
+        "Rothera's detects acetoacetate & acetone (not β-hydroxybutyrate)",
+        "Hay's (bile salts), Fouchet's (bilirubin), Benzidine + 80% (NH₄)₂SO₄ (RBC vs Hb vs Mb)"
+      ],
+      "pyq": ["IVRI Practical Exam 2023", "TANUVAS Practical 2022", "MAFSU 2021"]
+    },
+    {
+      "id": "p3-spot-10",
+      "type": "diff",
+      "marks": 5,
+      "question": "Differentiate Acute-Phase Protein (APP) and Albumin:Globulin (A:G) Ratio profiles across Canine, Feline, Equine, and Bovine inflammatory diseases.",
+      "topicId": "p3-t03",
+      "answer": "<ul><li><strong>A:G Ratio Principle:</strong> Globulin = Total Protein (Biuret) − Albumin (BCG). Normal A:G is 0.8–1.5 (dogs/cats) and 0.7–1.2 (cattle/horses). Low A:G (&lt; 0.6) reflects decreased albumin (negative APP) + elevated globulins (positive APPs + immunoglobulins).</li><li><strong>Feline (Cat):</strong> Major positive APPs are <strong>Serum Amyloid A (SAA)</strong> and <strong>α₁-Acid Glycoprotein (AGP)</strong>. In <strong>Feline Infectious Peritonitis (FIP)</strong>, IL-6 drives polyclonal hypergammaglobulinemia, dropping <strong>A:G &lt; 0.4</strong> with positive effusion Rivalta test.</li><li><strong>Canine (Dog):</strong> <strong>C-Reactive Protein (CRP)</strong> is the premier positive APP (surges 100–1000× within 4–6 h of sepsis/trauma).</li><li><strong>Bovine (Cattle):</strong> <strong>Haptoglobin (Hp)</strong> (virtually undetectable in healthy cattle) and <strong>Fibrinogen</strong> (56°C heat precipitation, PP:F &lt; 10:1) are the diagnostic gold standards because bovine leukograms respond sluggishly.</li><li><strong>Equine (Horse):</strong> <strong>SAA</strong> and <strong>Fibrinogen</strong> rapidly monitor synovial/surgical sepsis.</li></ul>",
+      "keyPoints": [
+        "Negative APPs: Albumin and Transferrin decrease by ≥ 25% during acute inflammation",
+        "Species-specific major APPs: Dog/Pig = CRP; Cattle = Hp/Fibrinogen; Horse/Cat = SAA (+ AGP in FIP)",
+        "Feline A:G < 0.4 + positive Rivalta test strongly supports wet FIP"
+      ],
+      "pyq": ["IVRI Practical Exam 2024", "GADVASU Practical 2023"]
+    }
   ]
 };

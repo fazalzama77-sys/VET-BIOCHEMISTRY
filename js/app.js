@@ -3137,13 +3137,15 @@ var app = (function () {
        HUB VIEW (#/qa) — Exam Master Studio & Analytics
        ------------------------------------------------------------ */
     if (!unitId) {
-      var allUnits = syllabus.theory || [];
+      var allUnits = (syllabus.theory || []).concat(syllabus.practical || []);
       var done = store.getQaDone();
 
       var totalQ = 0;
       var totalMarks = 0;
       var totalDone = 0;
       var totalMarksDone = 0;
+      var theoryQ = 0;
+      var pracQ = 0;
 
       var unitData = allUnits.map(function (u) {
         var list = ((window.qaBank || {})[u.id] || []).filter(function (q) { return q && q.question; });
@@ -3153,7 +3155,8 @@ var app = (function () {
                              .reduce(function (sum, q) { return sum + (q.marks || 0); }, 0);
         var pct = list.length ? Math.round((uDone / list.length) * 100) : 0;
 
-        var count2m = list.filter(function (q) { return q.marks === 2; }).length;
+        var count2m = list.filter(function (q) { return q.marks === 2 && q.type !== "spot"; }).length;
+        var countSpot = list.filter(function (q) { return q.type === "spot"; }).length;
         var count5m = list.filter(function (q) { return q.marks === 5; }).length;
         var count12m = list.filter(function (q) { return q.marks === 12; }).length;
 
@@ -3161,6 +3164,8 @@ var app = (function () {
         totalMarks += uMarks;
         totalDone += uDone;
         totalMarksDone += uMarksDone;
+        if (u.stream === "practical") pracQ += list.length;
+        else theoryQ += list.length;
 
         return {
           unit: u,
@@ -3170,6 +3175,7 @@ var app = (function () {
           marksDone: uMarksDone,
           pct: pct,
           count2m: count2m,
+          countSpot: countSpot,
           count5m: count5m,
           count12m: count12m
         };
@@ -3178,23 +3184,12 @@ var app = (function () {
       var overallPct = totalQ ? Math.round((totalDone / totalQ) * 100) : 0;
       var overallMarksPct = totalMarks ? Math.round((totalMarksDone / totalMarks) * 100) : 0;
 
-      var p1Q = 0, p1M = 0, p2Q = 0, p2M = 0;
-      unitData.forEach(function (d) {
-        if (d.unit.paper === "paper-1") {
-          p1Q += d.count;
-          p1M += d.marks;
-        } else {
-          p2Q += d.count;
-          p2M += d.marks;
-        }
-      });
-
       var heroHtml =
         '<div class="qa-hub-hero">' +
           '<div class="qa-hub-hero__badge">' + icon("sparkle") + ' Written Examination Studio</div>' +
           '<h1>' + icon("qa") + ' Question &amp; Answer Master Bank</h1>' +
-          '<p>High-Yield Exam Questions across Theory Units 1 to 5 with gold-standard model answers, ' +
-          'examiner marking criteria, and past university questions (TANUVAS, GADVASU, RAJUVAS, WBUAFS, State Universities).</p>' +
+          '<p>High-Yield Exam Questions across Theory Units 1–3 and Practical Units 1–3 with gold-standard model answers, ' +
+          'examiner marking criteria, practical spotting, and university questions (IVRI, TANUVAS, GADVASU, RAJUVAS, WBUAFS).</p>' +
           '<div class="qa-stats-grid">' +
             '<div class="qa-stat-card">' +
               '<div class="qa-stat-card__icon is-blue">' + icon("quiz") + '</div>' +
@@ -3221,34 +3216,42 @@ var app = (function () {
 
       var filterTabsHtml =
         '<div class="qa-paper-nav">' +
-          '<button class="qa-paper-tab is-active" data-paper="all">' +
-            icon("filter") + ' All Units <span class="count-badge">3 Units · ' + totalQ + ' Q</span>' +
+          '<button class="qa-paper-tab is-active" data-filter="all">' +
+            icon("filter") + ' All Units <span class="count-badge">' + allUnits.length + ' Units · ' + totalQ + ' Q</span>' +
           '</button>' +
-          '<button class="qa-paper-tab" data-paper="unit-1">' +
-            icon("atom") + ' Unit 1 (General) <span class="count-badge">' + qaCount("unit-1") + ' Q</span>' +
+          '<button class="qa-paper-tab" data-filter="theory">' +
+            icon("book") + ' Theory Units <span class="count-badge">3 Units · ' + theoryQ + ' Q</span>' +
           '</button>' +
-          '<button class="qa-paper-tab" data-paper="unit-2">' +
-            icon("cycle") + ' Unit 2 (Metabolism) <span class="count-badge">' + qaCount("unit-2") + ' Q</span>' +
+          '<button class="qa-paper-tab" data-filter="practical">' +
+            icon("flask") + ' Practical &amp; Spotting <span class="count-badge">3 Units · ' + pracQ + ' Q</span>' +
           '</button>' +
-          '<button class="qa-paper-tab" data-paper="unit-3">' +
-            icon("flask") + ' Unit 3 (Analytical) <span class="count-badge">' + qaCount("unit-3") + ' Q</span>' +
+          '<button class="qa-paper-tab" data-filter="unit-1">' +
+            icon("atom") + ' Unit 1 <span class="count-badge">' + (qaCount("unit-1") + qaCount("prac-unit-1")) + ' Q</span>' +
+          '</button>' +
+          '<button class="qa-paper-tab" data-filter="unit-2">' +
+            icon("cycle") + ' Unit 2 <span class="count-badge">' + (qaCount("unit-2") + qaCount("prac-unit-2")) + ' Q</span>' +
+          '</button>' +
+          '<button class="qa-paper-tab" data-filter="unit-3">' +
+            icon("flask") + ' Unit 3 <span class="count-badge">' + (qaCount("unit-3") + qaCount("prac-unit-3")) + ' Q</span>' +
           '</button>' +
         '</div>';
 
       var cardsHtml = unitData.map(function (d) {
         var u = d.unit;
-        var paperLabel = "Annual Exam";
-        return '<a class="qa-unit-card" data-paper="' + (u.paper || "") + '" href="#/qa/' + u.id + '">' +
+        var isPrac = u.stream === "practical";
+        var cardTag = isPrac ? "Practical Unit " + u.no + " · Lab &amp; Spotting" : "Unit " + u.no + " · Theory";
+        return '<a class="qa-unit-card" data-unit="' + esc(u.id) + '" data-stream="' + esc(u.stream || "theory") + '" href="#/qa/' + u.id + '">' +
           '<div class="qa-unit-card__top">' +
-            '<span class="qa-unit-card__tag">' + icon(getUnitIcon(u)) + ' Unit ' + u.no + ' · ' + paperLabel + '</span>' +
+            '<span class="qa-unit-card__tag">' + icon(getUnitIcon(u)) + ' ' + cardTag + '</span>' +
             '<span class="qa-unit-card__marks">' + icon("star") + ' ' + d.marks + ' Marks</span>' +
           '</div>' +
           '<div class="qa-unit-card__title">' + esc(u.title) + '</div>' +
           '<div class="qa-unit-card__blurb">' + esc(u.blurb || "") + '</div>' +
           '<div class="qa-unit-card__breakdown">' +
-            '<span class="qa-pill-sm qa-pill-sm--2m">' + d.count2m + ' Def (2M)</span>' +
-            '<span class="qa-pill-sm qa-pill-sm--5m">' + d.count5m + ' Short (5M)</span>' +
-            '<span class="qa-pill-sm qa-pill-sm--12m">' + d.count12m + ' Long (12M)</span>' +
+            (d.countSpot ? '<span class="qa-pill-sm qa-pill-sm--2m">' + d.countSpot + ' Spot (2M)</span>' : '') +
+            (d.count2m ? '<span class="qa-pill-sm qa-pill-sm--2m">' + d.count2m + ' Def (2M)</span>' : '') +
+            (d.count5m ? '<span class="qa-pill-sm qa-pill-sm--5m">' + d.count5m + ' Short (5M)</span>' : '') +
+            (d.count12m ? '<span class="qa-pill-sm qa-pill-sm--12m">' + d.count12m + ' Long (12M)</span>' : '') +
           '</div>' +
           '<div class="qa-progress-wrap">' +
             '<div class="qa-progress-meta">' +
@@ -3264,18 +3267,20 @@ var app = (function () {
 
       view.innerHTML = heroHtml + filterTabsHtml + '<div class="grid grid--3 mt-4" id="qa-units-grid">' + cardsHtml + '</div>';
 
-      // Interactive Paper tabs filtering
+      // Interactive Stream / Unit tabs filtering
       els(".qa-paper-tab").forEach(function (tab) {
         tab.addEventListener("click", function () {
           els(".qa-paper-tab").forEach(function (t) { t.classList.remove("is-active"); });
           tab.classList.add("is-active");
-          var paper = tab.getAttribute("data-paper");
+          var f = tab.getAttribute("data-filter");
           els(".qa-unit-card").forEach(function (card) {
-            if (paper === "all" || card.getAttribute("data-paper") === paper) {
-              card.style.display = "";
-            } else {
-              card.style.display = "none";
-            }
+            var cUnit = card.getAttribute("data-unit");
+            var cStream = card.getAttribute("data-stream");
+            var show = (f === "all") ||
+              (f === "theory" && cStream === "theory") ||
+              (f === "practical" && cStream === "practical") ||
+              (cUnit === f || cUnit === "prac-" + f);
+            card.style.display = show ? "" : "none";
           });
         });
       });
@@ -3312,22 +3317,24 @@ var app = (function () {
                             .reduce(function (sum, q) { return sum + (q.marks || 0); }, 0);
     var unitPct = Math.round((doneUnitCount / real.length) * 100);
 
-    var count2m = real.filter(function (q) { return q.marks === 2; }).length;
+    var count2m = real.filter(function (q) { return q.marks === 2 && q.type !== "spot"; }).length;
+    var countSpot = real.filter(function (q) { return q.type === "spot"; }).length;
     var count5m = real.filter(function (q) { return q.marks === 5; }).length;
     var count12m = real.filter(function (q) { return q.marks === 12; }).length;
     var countDiff = real.filter(function (q) { return q.type === "diff"; }).length;
 
-    var paperLabel = "Annual Exam";
+    var unitPrefix = u2.stream === "practical" ? "Practical Unit " + u2.no : "Unit " + u2.no;
+    var paperLabel = u2.stream === "practical" ? "Practical &amp; Spotting" : "Annual Exam";
 
     var hudHtml =
       '<div class="qa-hud">' +
         '<div class="qa-hud__breadcrumbs">' +
           '<a href="#/qa">' + icon("back") + ' Q&amp;A Bank</a> · ' +
-          '<span>Unit ' + u2.no + ' (' + paperLabel + ')</span>' +
+          '<span>' + unitPrefix + ' (' + paperLabel + ')</span>' +
         '</div>' +
         '<div class="qa-hud__main">' +
           '<div>' +
-            '<h1 class="qa-hud__title">' + icon(getUnitIcon(u2)) + ' Unit ' + u2.no + ' · ' + esc(u2.short) + '</h1>' +
+            '<h1 class="qa-hud__title">' + icon(getUnitIcon(u2)) + ' ' + unitPrefix + ' · ' + esc(u2.short) + '</h1>' +
             '<div class="qa-hud__meta-chips">' +
               '<span class="chip">' + paperLabel + '</span>' +
               '<span class="chip">' + real.length + ' High-Yield Questions</span>' +
@@ -3367,9 +3374,10 @@ var app = (function () {
         '<div class="qa-toolbar__controls">' +
           '<div class="qa-filter-chips">' +
             '<button class="qa-filter-chip is-active" data-filter="all">All <span class="chip-count">' + real.length + '</span></button>' +
-            '<button class="qa-filter-chip" data-filter="2m">2M Definitions <span class="chip-count">' + count2m + '</span></button>' +
-            '<button class="qa-filter-chip" data-filter="5m">5M Short Notes <span class="chip-count">' + count5m + '</span></button>' +
-            '<button class="qa-filter-chip" data-filter="12m">12M Long Essays <span class="chip-count">' + count12m + '</span></button>' +
+            (countSpot ? '<button class="qa-filter-chip" data-filter="spot">Spotting <span class="chip-count">' + countSpot + '</span></button>' : '') +
+            (count2m ? '<button class="qa-filter-chip" data-filter="2m">2M Definitions <span class="chip-count">' + count2m + '</span></button>' : '') +
+            (count5m ? '<button class="qa-filter-chip" data-filter="5m">5M Short Notes <span class="chip-count">' + count5m + '</span></button>' : '') +
+            (count12m ? '<button class="qa-filter-chip" data-filter="12m">12M Long Essays <span class="chip-count">' + count12m + '</span></button>' : '') +
             (countDiff ? '<button class="qa-filter-chip" data-filter="diff">Differences <span class="chip-count">' + countDiff + '</span></button>' : '') +
             '<button class="qa-filter-chip" data-filter="pending">Pending <span class="chip-count" id="chip-pending-count">' + (real.length - doneUnitCount) + '</span></button>' +
             '<button class="qa-filter-chip" data-filter="revised">Revised <span class="chip-count" id="chip-revised-count">' + doneUnitCount + '</span></button>' +
@@ -3496,7 +3504,8 @@ var app = (function () {
         // 1. Filter match
         var filterMatch = false;
         if (currentFilter === "all") filterMatch = true;
-        else if (currentFilter === "2m" && cardMarks === 2) filterMatch = true;
+        else if (currentFilter === "spot" && cardType === "spot") filterMatch = true;
+        else if (currentFilter === "2m" && cardMarks === 2 && cardType !== "spot") filterMatch = true;
         else if (currentFilter === "5m" && cardMarks === 5) filterMatch = true;
         else if (currentFilter === "12m" && cardMarks === 12) filterMatch = true;
         else if (currentFilter === "diff" && cardType === "diff") filterMatch = true;

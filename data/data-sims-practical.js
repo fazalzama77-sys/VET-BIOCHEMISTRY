@@ -230,7 +230,7 @@
       wavelength: 540, stdConc: 6.0, stdOD: 0.32, defaultConc: 6.8, minConc: 2.0, maxConc: 11.0, stepConc: 0.2,
       unit: "g/dL", refMin: 5.8, refMax: 7.8,
       chromogen: "#7b1fa2", chromogenName: "Violet Cu-Peptide Complex",
-      info: "Biuret requires ≥2 peptide bonds (free amino acids & dipeptides are negative). Phosphate uses Fiske-Subbarow (molybdenum blue, 660 nm); Calcium uses O-Cresolphthalein (570 nm)."
+      info: "Biuret requires ≥2 peptide bonds (free amino acids & dipeptides are negative). Phosphate uses Fiske-Subbarow (molybdenum blue, 660 nm); Calcium uses O-Cresolphthalein (575 nm, 8-hydroxyquinoline masks Mg²⁺); Magnesium uses Xylidyl Blue / Calmagite (520 nm, EGTA masks Ca²⁺; grass tetany < 1.2 mg/dL)."
     }
   ];
 

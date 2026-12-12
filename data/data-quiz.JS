@@ -5,7 +5,10 @@
    Unit 1: 250 questions (126 MCQ, 62 TF, 62 FIB)
    Unit 2: 250 questions (126 MCQ, 62 TF, 62 FIB)
    Unit 3: 180 questions (90 MCQ, 45 TF, 45 FIB)
-   Total Questions: 680 | MCQ : TF : FIB kept close to 2 : 1 : 1
+   Practical Unit 1: 40 questions (20 MCQ, 10 TF, 10 FIB)
+   Practical Unit 2: 48 questions (24 MCQ, 12 TF, 12 FIB)
+   Practical Unit 3: 44 questions (22 MCQ, 11 TF, 11 FIB)
+   Total Questions: 812 | MCQ : TF : FIB kept close to 2 : 1 : 1
    NOTE: add new questions at the END of each list. Question keys are
    unit:format:index, so re-ordering would detach saved Smart Review history.
    ============================================================ */
@@ -8265,6 +8268,1285 @@ var quizBank = {
         "topicId": "u3-t15",
         "subSection": "u3-s4",
         "diff": 1
+      }
+    ]
+  },
+  "prac-unit-1": {
+    "mcq": [
+      {
+        "q": "A 0.9% (w/v) physiological normal saline solution of NaCl (MW = 58.44 g/mol) has a molarity closest to:",
+        "o": ["0.154 M", "0.90 M", "1.54 M", "0.015 M"],
+        "a": 0,
+        "e": "0.9% (w/v) equals 9.0 g NaCl per liter. Molarity = 9.0 / 58.44 = 0.154 M (154 mmol/L), which is isotonic with mammalian plasma.",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the SI (Système International) unit system recommended for clinical biochemistry, serum glucose and urea are ideally reported in:",
+        "o": ["mg/dL", "mmol/L", "g%", "mEq/L"],
+        "a": 1,
+        "e": "SI units express small molecular weight metabolites such as glucose, urea, and electrolytes on a molar basis (mmol/L or µmol/L).",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "What is the normality of a 0.5 M aqueous solution of sulfuric acid (H₂SO₄)?",
+        "o": ["0.25 N", "0.50 N", "1.00 N", "2.00 N"],
+        "a": 2,
+        "e": "H₂SO₄ is a dibasic acid (n = 2 replaceable H⁺ ions per mole). Normality = Molarity × n = 0.5 × 2 = 1.00 N.",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "Which compound serves as a reliable primary standard for standardizing ~0.1 N NaOH solution in a veterinary biochemistry laboratory?",
+        "o": ["Concentrated HCl", "Oxalic acid dihydrate (H₂C₂O₄·2H₂O)", "Sodium hydroxide pellets", "Ammonium hydroxide"],
+        "a": 1,
+        "e": "Oxalic acid dihydrate is non-hygroscopic, pure, stable, and has a definite composition (eq. wt. = 63.035), whereas NaOH pellets absorb atmospheric CO₂ and moisture.",
+        "topicId": "p1-t02",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "When standardizing an unknown HCl solution against primary standard anhydrous Na₂CO₃, which indicator gives the sharpest endpoint?",
+        "o": ["Phenolphthalein", "Methyl orange", "Bromocresol green", "Litmus"],
+        "a": 1,
+        "e": "Titration of strong acid (HCl) against weak base (Na₂CO₃) has an acidic equivalence point (~pH 3.8), matching methyl orange's transition range (pH 3.1–4.4).",
+        "topicId": "p1-t02",
+        "subSection": "p1-s1",
+        "diff": 2
+      },
+      {
+        "q": "Why cannot sodium hydroxide (NaOH) pellets be weighed directly to prepare an exact primary standard solution?",
+        "o": ["NaOH is insoluble in distilled water", "NaOH is hygroscopic and absorbs atmospheric CO₂ to form Na₂CO₃", "NaOH decomposes rapidly under fluorescent light", "NaOH has an unacceptably high molecular weight"],
+        "a": 1,
+        "e": "NaOH absorbs water vapor (deliquescent/hygroscopic) and atmospheric CO₂, altering its true mass and making it a secondary standard requiring titration.",
+        "topicId": "p1-t02",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "In Sørensen's phosphate buffer (pH 7.4), which conjugate acid-base pair is mixed in varying ratios?",
+        "o": ["Acetic acid and sodium acetate", "KH₂PO₄ and Na₂HPO₄", "H₃PO₄ and Na₃PO₄", "NH₄Cl and NH₄OH"],
+        "a": 1,
+        "e": "Sørensen's phosphate buffer mixes monobasic potassium phosphate (KH₂PO₄, weak acid H₂PO₄⁻) and dibasic sodium phosphate (Na₂HPO₄, conjugate base HPO₄²⁻; pKa2 ≈ 7.2).",
+        "topicId": "p1-t03",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "During the titration curve of 0.1 M acetic acid (pKa = 4.76) with 0.1 N NaOH, maximum buffering capacity (β) is observed at:",
+        "o": ["pH 2.0", "pH 4.76 (midpoint of titration)", "pH 7.00", "pH 8.72 (equivalence point)"],
+        "a": 1,
+        "e": "Buffering capacity is maximal at the flattest region of the titration curve where pH = pKa (4.76) and [CH₃COO⁻] = [CH₃COOH].",
+        "topicId": "p1-t03",
+        "subSection": "p1-s1",
+        "diff": 2
+      },
+      {
+        "q": "In Molisch's test, concentrated H₂SO₄ dehydrates pentoses and hexoses to furfural and 5-hydroxymethylfurfural, which condense with _____ to form a violet ring.",
+        "o": ["Resorcinol", "α-Naphthol", "Orcinol", "Diphenylamine"],
+        "a": 1,
+        "e": "Molisch's reagent is alcoholic α-naphthol; it condenses with acid-generated furfural derivatives to produce a characteristic purple-violet ring at the liquid interface.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Which qualitative carbohydrate test specifically differentiates monosaccharides from reducing disaccharides based on reaction speed in a weakly acidic medium?",
+        "o": ["Benedict's test", "Barfoed's test", "Seliwanoff's test", "Fehling's test"],
+        "a": 1,
+        "e": "Barfoed's reagent (cupric acetate in dilute acetic acid) is reduced rapidly within 1–2 minutes by monosaccharides, whereas reducing disaccharides require 7–12 minutes.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Upon boiling with phenylhydrazine hydrochloride and sodium acetate, lactose characteristically forms:",
+        "o": ["Yellow broomstick / needle-shaped crystals", "Sunflower / petal-shaped crystals", "Puffball / hedgehog-shaped crystals", "No osazone crystals"],
+        "a": 2,
+        "e": "Lactosazone crystallizes upon cooling as characteristic spherical puffball/hedgehog/cotton-ball aggregates; glucose/fructose/mannose form needle bundles, and maltose forms sunflower crystals.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "Seliwanoff's test produces a rapid cherry-red color within 30–60 seconds with fructose and also with sucrose because:",
+        "o": ["Sucrose is a reducing ketohexose", "Concentrated HCl in Seliwanoff's reagent hydrolyzes sucrose into glucose and fructose", "Glucose rapidly isomerizes to galactose in acid", "Resorcinol directly binds α(1→4) glycosidic bonds"],
+        "a": 1,
+        "e": "Hot concentrated HCl in Seliwanoff's reagent rapidly hydrolyzes sucrose's glycosidic linkage, liberating free fructose which then dehydrates to give a positive cherry-red reaction.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "The acid number of an edible oil or livestock feed fat is defined as the milligrams of KOH required to neutralize the free fatty acids present in:",
+        "o": ["100 g of fat", "10 g of fat", "5 g of fat", "1 g of fat"],
+        "a": 3,
+        "e": "Acid number (acid value) = mg of KOH needed to neutralize the free fatty acids in 1 gram of fat or oil, serving as an index of hydrolytic rancidity.",
+        "topicId": "p1-t05",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Why is neutral (neutralized) ethanol used as the solvent when titrating an oil sample for acid number determination?",
+        "o": ["To saponify all triacylglycerols before titration", "To dissolve the hydrophobic lipid and provide an acid-free medium for free fatty acid titration", "To oxidize unsaturated double bonds", "To precipitate phospholipids from the oil"],
+        "a": 1,
+        "e": "Neutralized hot ethanol dissolves water-insoluble lipids and free fatty acids without contributing background acidity to the KOH titration.",
+        "topicId": "p1-t05",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "Which protein color reaction is positive for gelatin? (Remembering gelatin lacks tyrosine, tryptophan, and cysteine)",
+        "o": ["Millon's test", "Hopkins-Cole test", "Lead acetate sulfur test", "Biuret test"],
+        "a": 3,
+        "e": "Gelatin is rich in glycine, proline, and hydroxyproline and contains abundant peptide bonds, so it gives a positive Biuret test while testing negative in Millon's (Tyr), Hopkins-Cole (Trp), and Lead Acetate (Cys).",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 3
+      },
+      {
+        "q": "In the Ninhydrin reaction, imino acids such as proline and hydroxyproline produce a _____ color instead of Ruhemann's purple.",
+        "o": ["Brick-red", "Bright yellow", "Emerald green", "Carmine red"],
+        "a": 1,
+        "e": "Free α-amino acids yield blue-violet Ruhemann's purple (570 nm), whereas secondary imino acids (proline, hydroxyproline) yield a distinct bright yellow product (440 nm).",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "Which specific side-chain test gives a brilliant carmine-red color with arginine using α-naphthol and alkaline sodium hypochlorite?",
+        "o": ["Xanthoproteic test", "Sakaguchi test", "Hopkins-Cole test", "Millon's test"],
+        "a": 1,
+        "e": "The Sakaguchi test specifically detects the guanidinium group of arginine, producing an intense carmine-red color.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "During fractional salting-out of serum proteins using ammonium sulfate [(NH₄)₂SO₄], which fraction precipitates first at half-saturation (50%)?",
+        "o": ["Serum albumin", "Serum globulins", "Hemoglobin", "Free amino acids"],
+        "a": 1,
+        "e": "Serum globulins have higher molecular weight and a less dense hydration shell, precipitating at 50% (half) saturation; albumin requires 100% (full) saturation.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Why must neutralized formaldehyde be added before titrating an amino acid with standard NaOH in Sørensen's formol titration?",
+        "o": ["To oxidize the carboxyl group into a stronger acid", "To react with and block the basic -NH₂ group, preventing zwitterion buffering during alkali titration", "To hydrolyze peptide bonds into free amino acids", "To precipitate interfering proteins out of solution"],
+        "a": 1,
+        "e": "Formaldehyde reacts with the unprotonated -NH₂ group to form a dimethylol/methylene derivative, shifting equilibrium to release H⁺ from -NH₃⁺ so the -COOH group titrates cleanly at the phenolphthalein endpoint.",
+        "topicId": "p1-t07",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "In veterinary feed analysis, a high amino-nitrogen to total-nitrogen ratio measured by Sørensen's formol titration in grass silage indicates:",
+        "o": ["Superior preservation with intact proteins", "Excessive clostridial proteolysis and poor silage fermentation quality", "Zero bacterial fermentation", "High fat rancidity"],
+        "a": 1,
+        "e": "Undesirable clostridial proteolysis breaks down forage proteins into free amino acids and ammonia, raising the formol-titratable amino-nitrogen fraction.",
+        "topicId": "p1-t07",
+        "subSection": "p1-s2",
+        "diff": 3
+      }
+    ],
+    "tf": [
+      {
+        "q": "Molality (m) is temperature-independent because it expresses moles of solute per kilogram of solvent rather than per liter of solution.",
+        "a": true,
+        "e": "True. Mass does not expand or contract with temperature, whereas solution volume (used in molarity) varies slightly with temperature.",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 2
+      },
+      {
+        "q": "To convert conventional serum calcium (mg/dL) to SI units (mmol/L), multiply by 0.25 (since atomic weight of Ca ≈ 40).",
+        "a": true,
+        "e": "True. (mg/dL × 10) / 40.08 = mg/dL × 0.2495 ≈ 0.25 mmol/L.",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 2
+      },
+      {
+        "q": "Phenolphthalein is colorless in acidic solutions and turns pink in alkaline solutions above pH 8.2.",
+        "a": true,
+        "e": "True. Phenolphthalein transitions from colorless to pink over pH 8.2–10.0.",
+        "topicId": "p1-t02",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "Before measuring buffer pH in the lab, a digital pH meter requires only a single-point calibration at pH 7.00.",
+        "a": false,
+        "e": "False. Accurate pH measurement requires at least a two-point calibration (e.g., pH 7.00 offset plus pH 4.00 or pH 9.20/10.00 slope buffer).",
+        "topicId": "p1-t03",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "Bial's orcinol test yields a blue-green color specifically with pentoses such as ribose and xylose.",
+        "a": true,
+        "e": "True. Pentoses dehydrate to furfural in hot conc. HCl, reacting with orcinol and FeCl₃ to form a blue-green complex.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Starch gives a reddish-brown color with dilute iodine solution, whereas glycogen gives a deep blue-black color.",
+        "a": false,
+        "e": "False. Amylose in starch forms a helical complex giving a deep blue-black color with iodine, whereas highly branched glycogen yields a mahogany/reddish-brown color.",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "A high acid value in stored poultry or dairy concentrate fat indicates hydrolytic rancidity and liberation of free fatty acids.",
+        "a": true,
+        "e": "True. Lipase- or moisture-driven hydrolysis of triacylglycerols releases free fatty acids, elevating the acid number.",
+        "topicId": "p1-t05",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Free glycine gives a strongly positive Biuret test because it contains an α-amino group.",
+        "a": false,
+        "e": "False. Biuret requires at least two peptide bonds (-CO-NH-); free amino acids and dipeptides are negative in the Biuret test (though positive in Ninhydrin).",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Methionine gives a negative Lead Acetate sulfur test because its sulfur is locked in a stable thioether (-S-CH₃) linkage.",
+        "a": true,
+        "e": "True. Only labile sulfur from cysteine (-SH) and cystine (-S-S-) is released as Na₂S upon boiling with 40% NaOH to form black PbS.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "In Sørensen's formol titration, each mole of monoprotic amino acid such as glycine reacts with NaOH in a 1:1 molar stoichiometry after adding formaldehyde.",
+        "a": true,
+        "e": "True. Once the amino group is blocked by formaldehyde, the single α-carboxyl proton is titrated stoichiometrically 1:1 with NaOH.",
+        "topicId": "p1-t07",
+        "subSection": "p1-s2",
+        "diff": 2
+      }
+    ],
+    "fib": [
+      {
+        "q": "The dilution law used to prepare working dilutions from a stock solution is expressed as N₁V₁ = _____.",
+        "a": ["n2v2", "n₂v₂", "n2*v2"],
+        "a_display": "N₂V₂",
+        "e": "Conservation of solute equivalents gives N₁V₁ = N₂V₂ (or C₁V₁ = C₂V₂).",
+        "topicId": "p1-t01",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "In acid-base titrimetry, the exact point at which stoichiometrically equal amounts of acid and base have reacted is called the _____ point.",
+        "a": ["equivalence", "equivalence point", "stoichiometric"],
+        "a_display": "Equivalence",
+        "e": "The equivalence point is the true stoichiometric point, whereas the endpoint is where the visual indicator changes color.",
+        "topicId": "p1-t02",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "The quantitative index measuring a buffer's resistance to pH change upon addition of strong acid or alkali is the buffer _____ (Van Slyke index, β).",
+        "a": ["capacity", "buffer capacity"],
+        "a_display": "Capacity",
+        "e": "Buffer capacity (β) equals the moles of strong acid/base needed to shift 1 L of buffer by 1 pH unit.",
+        "topicId": "p1-t03",
+        "subSection": "p1-s1",
+        "diff": 1
+      },
+      {
+        "q": "In Benedict's qualitative test, reducing sugars reduce blue cupric hydroxide (Cu²⁺) to an insoluble brick-red precipitate of _____ oxide.",
+        "a": ["cuprous", "cuprous oxide", "cu2o", "copper(i)", "copper (i)"],
+        "a_display": "Cuprous (Cu₂O)",
+        "e": "Cupric ions (Cu²⁺) are reduced in alkaline medium to red cuprous oxide (Cu₂O).",
+        "topicId": "p1-t04",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "The specific test using concentrated H₂SO₄ and glyoxylic acid to detect the indole ring of tryptophan via a violet junction ring is the _____-Cole test.",
+        "a": ["hopkins", "hopkins-cole"],
+        "a_display": "Hopkins",
+        "e": "The Hopkins-Cole (glyoxylic acid) test specifically detects the indole ring of tryptophan.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "Heating protein with concentrated nitric acid in the _____ test nitrates aromatic rings to yield yellow derivatives that turn orange with alkali.",
+        "a": ["xanthoproteic", "xanthoproteic test"],
+        "a_display": "Xanthoproteic",
+        "e": "The Xanthoproteic test detects aromatic amino acids (Tyr, Trp, Phe) via ring nitration.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "In acute heavy metal (Pb²⁺/Hg²⁺) poisoning in calves, raw _____ white (ovalbumin) is administered orally as an emergency antidote to precipitate the metal.",
+        "a": ["egg", "egg white"],
+        "a_display": "Egg",
+        "e": "At pH > pI, negatively charged ovalbumin binds Pb²⁺/Hg²⁺ cations into an insoluble proteinate before gastric lavage.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "The deep blue-violet chromophore formed when α-amino acids are heated with ninhydrin is called _____ purple.",
+        "a": ["ruhemann's", "ruhemanns", "ruhemann"],
+        "a_display": "Ruhemann's",
+        "e": "Ninhydrin oxidative deamination yields ammonia, which condenses with hydrindantin and ninhydrin to form Ruhemann's purple.",
+        "topicId": "p1-t06",
+        "subSection": "p1-s2",
+        "diff": 2
+      },
+      {
+        "q": "In the acid number determination of an oil, the titrant used is standardized alcoholic _____ (chemical formula).",
+        "a": ["koh", "potassium hydroxide"],
+        "a_display": "KOH",
+        "e": "Standardized 0.1 N ethanolic/alcoholic KOH is used with phenolphthalein indicator.",
+        "topicId": "p1-t05",
+        "subSection": "p1-s2",
+        "diff": 1
+      },
+      {
+        "q": "In Sørensen's formol titration, the reagent added to mask the α-amino group before titrating with NaOH is neutralized _____.",
+        "a": ["formaldehyde", "formalin", "hcho"],
+        "a_display": "Formaldehyde",
+        "e": "Formaldehyde converts -NH₂ into a non-basic methylene/dimethylol derivative.",
+        "topicId": "p1-t07",
+        "subSection": "p1-s2",
+        "diff": 1
+      }
+    ]
+  },
+  "prac-unit-2": {
+    "mcq": [
+      {
+        "q": "In the salivary α-amylase activity practical using iodine as an indicator, the 'achromic point' represents:",
+        "o": [
+          "The temperature at which amylase precipitates",
+          "The exact time when the starch-iodine reaction stops producing a blue color, indicating complete starch hydrolysis",
+          "The pH at which iodine oxidizes maltose",
+          "The point of maximum starch concentration"
+        ],
+        "a": 1,
+        "e": "As α-amylase hydrolyzes starch → amylodextrin → erythrodextrin → achrodextrin + maltose, the iodine color shifts from blue-black → purple → brown → colorless (achromic point).",
+        "topicId": "p2-t01",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "When investigating the effect of temperature on mammalian α-amylase, why does reaction velocity plunge sharply above 60°C?",
+        "o": [
+          "Substrate starch evaporates",
+          "Thermal denaturation unfolds the enzyme's tertiary active-site conformation",
+          "Iodine decomposes into iodide",
+          "Maltose inhibits amylase competitively at 60°C"
+        ],
+        "a": 1,
+        "e": "Above ~55–60°C, heat disrupts hydrogen bonds and hydrophobic interactions maintaining the 3D active site, irreversibly denaturing the enzyme.",
+        "topicId": "p2-t01",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the GOD-POD enzymatic method for blood glucose, Glucose Oxidase oxidizes β-D-glucose to gluconic acid and H₂O₂; Peroxidase then couples H₂O₂ with phenol and 4-aminophenazone to produce a red quinoneimine dye measured at:",
+        "o": ["340 nm", "405 nm", "505 nm", "660 nm"],
+        "a": 2,
+        "e": "Trinder's quinoneimine chromogen in the GOD-POD glucose assay exhibits maximum absorbance at 505 nm (green filter).",
+        "topicId": "p2-t02",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "Why is whole blood for glucose estimation collected in a grey-top tube containing sodium fluoride and potassium oxalate?",
+        "o": [
+          "Fluoride stimulates erythrocyte hexokinase",
+          "Fluoride inhibits erythrocyte enolase, preventing in vitro glycolysis that lowers glucose by ~5–10% per hour",
+          "Oxalate stabilizes glucose oxidase directly",
+          "Fluoride prevents hemolysis completely"
+        ],
+        "a": 1,
+        "e": "NaF inhibits the glycolytic enzyme enolase (via fluorophosphate Mg²⁺ complexation), halting RBC glucose consumption during sample transport.",
+        "topicId": "p2-t02",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Bromocresol Green (BCG) serum albumin assay at pH 4.2 (630 nm), why must absorbance be read strictly within 1–2 minutes?",
+        "o": [
+          "Albumin precipitates after 3 minutes",
+          "BCG dye slowly binds α- and β-globulins on prolonged standing, falsely elevating albumin",
+          "Citrate buffer evaporates quickly",
+          "The blue-green complex fades to colorless in 2 minutes"
+        ],
+        "a": 1,
+        "e": "BCG binds albumin instantaneously (< 60 s), whereas delayed reading (> 5–10 min) allows non-specific binding to globulins, overestimating albumin by 15–25%.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the Fiske-Subbarow method for serum inorganic phosphorus, phosphomolybdic acid is reduced by ANSA (1-amino-2-naphthol-4-sulfonic acid) to form Molybdenum Blue measured at:",
+        "o": ["440 nm", "520 nm", "575 nm", "660 nm"],
+        "a": 3,
+        "e": "Fiske-Subbarow inorganic phosphate estimation measures the Molybdenum Blue chromophore at 660 nm.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the OCPC colorimetric assay for serum calcium (575 nm), which masking agent is added to eliminate magnesium (Mg²⁺) interference?",
+        "o": ["EGTA", "8-Hydroxyquinoline", "Metaphosphoric acid", "Potassium iodide"],
+        "a": 1,
+        "e": "8-Hydroxyquinoline selectively binds Mg²⁺ in the OCPC calcium reagent, whereas EGTA is used in the Xylidyl Blue magnesium reagent to mask Ca²⁺.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the Xylidyl Blue (Magon) or Calmagite colorimetric estimation of serum magnesium (520 nm), which chelator prevents calcium (Ca²⁺) interference?",
+        "o": ["EGTA", "8-Hydroxyquinoline", "Sodium fluoride", "Ammonium molybdate"],
+        "a": 0,
+        "e": "EGTA selectively chelates Ca²⁺ at alkaline pH (~11.2), ensuring Xylidyl Blue/Calmagite reacts exclusively with Mg²⁺ to form a red-violet complex at 520 nm.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "A lactating beef cow grazing lush spring pasture develops muscle twitching, staggering, and tetanic convulsions; serum Mg²⁺ measured by Xylidyl Blue is 0.9 mg/dL (Ref: 1.8–3.0 mg/dL). What is the diagnosis?",
+        "o": ["Parturient paresis (Milk fever)", "Hypomagnesaemic tetany (Grass tetany)", "Postparturient hemoglobinuria", "Bovine ketosis"],
+        "a": 1,
+        "e": "Serum Mg²⁺ < 1.2 mg/dL in grazing adult cattle is diagnostic for hypomagnesaemic tetany (grass tetany / lactation tetany).",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "Why must serum never be left unseparated on the blood clot for hours before estimating inorganic phosphorus?",
+        "o": [
+          "Phosphate precipitates with albumin",
+          "Erythrocyte organic phosphates hydrolyze and leak out, causing spurious hyperphosphatemia",
+          "Clot retraction consumes inorganic phosphate",
+          "Serum pH drops and destroys molybdate"
+        ],
+        "a": 1,
+        "e": "Delayed clot separation or hemolysis releases intracellular organic phosphate esters that hydrolyze to inorganic phosphate, falsely elevating serum P.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the 2,6-dichlorophenolindophenol (DCPIP) estimation of ascorbic acid, what is the role of 4–6% metaphosphoric acid (HPO₃)?",
+        "o": [
+          "It acts as the blue redox indicator",
+          "It precipitates interfering proteins, maintains acidic pH, and chelates Cu²⁺/Fe³⁺ to prevent Vitamin C oxidation",
+          "It oxidizes dehydroascorbic acid back to ascorbic acid",
+          "It adjusts the wavelength to 620 nm"
+        ],
+        "a": 1,
+        "e": "Metaphosphoric acid stabilizes L-ascorbic acid by precipitating proteins, keeping pH acidic, and chelating trace copper/iron catalysts.",
+        "topicId": "p2-t04",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "What visual color change marks the endpoint of titrating an ascorbic acid extract with standardized 2,6-DCPIP dye?",
+        "o": [
+          "Blue to permanent deep green",
+          "Colorless solution to persistent faint pink (for ≥ 15 seconds)",
+          "Brick-red precipitate to colorless",
+          "Yellow to deep orange"
+        ],
+        "a": 1,
+        "e": "Ascorbic acid reduces blue DCPIP to colorless leuco-DCPIP; once all Vitamin C is oxidized, the first drop of excess DCPIP remains unreduced and turns faint pink in acidic medium.",
+        "topicId": "p2-t04",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In Benedict's quantitative reagent for milk lactose estimation, potassium thiocyanate (KSCN) and potassium ferrocyanide are added so that:",
+        "o": [
+          "Lactose is hydrolyzed into glucose and galactose",
+          "Reduced copper forms a chalk-white CuSCN precipitate instead of brick-red Cu₂O, making the disappearance of blue color sharp",
+          "Milk casein precipitates during titration",
+          "Bilirubin interference is blocked"
+        ],
+        "a": 1,
+        "e": "White cuprous thiocyanate (CuSCN) provides a clean contrast against the fading blue Cu²⁺ solution so the exact endpoint (complete decolorization) is easily seen.",
+        "topicId": "p2-t05",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "If 25 mL of Benedict's quantitative reagent is completely reduced by 67.6 mg of lactose, and 15.0 mL of 1:10 diluted protein-free milk filtrate is required to reach the endpoint, what is the milk lactose concentration (g/dL)?",
+        "o": ["2.25 g/dL", "4.51 g/dL", "6.76 g/dL", "9.01 g/dL"],
+        "a": 1,
+        "e": "Using Lactose (g/dL) = 67.6 / V = 67.6 / 15.0 = 4.51 g/dL (normal bovine milk lactose is ~4.6–4.9 g/dL).",
+        "topicId": "p2-t05",
+        "subSection": "p2-s2",
+        "diff": 3
+      },
+      {
+        "q": "In flame emission photometry, sodium (Na⁺) and potassium (K⁺) emit characteristic monochromatic light at which respective wavelengths?",
+        "o": ["Na⁺ = 766 nm; K⁺ = 589 nm", "Na⁺ = 589 nm (yellow); K⁺ = 766 nm (violet-red)", "Na⁺ = 540 nm; K⁺ = 620 nm", "Na⁺ = 340 nm; K⁺ = 505 nm"],
+        "a": 1,
+        "e": "Excited Na⁺ atoms emit at 589 nm (intense yellow D-line), whereas K⁺ atoms emit at 766 nm (deep red-violet).",
+        "topicId": "p2-t06",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "A severely hemolysed equine serum sample analyzed by flame photometry shows a serum K⁺ of 8.9 mEq/L in an asymptomatic horse. Why is this result spurious?",
+        "o": [
+          "Equine red blood cells actively synthesize potassium after clot formation",
+          "Equine erythrocytes contain ~20–30× higher intracellular K⁺ than plasma, so hemolysis causes false hyperkalemia",
+          "Hemoglobin emits intense orange light at 589 nm",
+          "Flame photometry cannot detect K⁺ in the presence of glucose"
+        ],
+        "a": 1,
+        "e": "Intracellular RBC K⁺ is ~100–140 mEq/L in horses, pigs, cattle, and cats (and Akita/Shiba dogs), so hemolysis leaks K⁺ into serum causing severe pseudohyperkalemia.",
+        "topicId": "p2-t06",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "What is the effect of severe lipemia on serum Na⁺ measured by conventional flame photometry?",
+        "o": ["Pseudohypernatremia", "Pseudohyponatremia (solvent displacement effect)", "No effect on flame emission", "Complete blockage of potassium filter"],
+        "a": 1,
+        "e": "In severe lipemia or hyperproteinemia, lipids/proteins displace plasma water volume per mL aspirated into the flame photometer, yielding falsely low Na⁺ (pseudohyponatremia).",
+        "topicId": "p2-t06",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "In ascending paper or thin-layer chromatography (TLC) of amino acids using n-butanol : acetic acid : water (4:1:1), the Retention Factor (Rf) is calculated as:",
+        "o": [
+          "Distance moved by solvent front ÷ Distance moved by amino acid",
+          "Distance moved by amino acid spot ÷ Distance moved by solvent front",
+          "Total strip length ÷ Spot diameter",
+          "Absorbance at 570 nm ÷ Molecular weight"
+        ],
+        "a": 1,
+        "e": "Rf = (Distance travelled by solute center from origin) / (Distance travelled by solvent front from origin), always lying between 0 and 1.",
+        "topicId": "p2-t07",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In partition chromatography of amino acids with a non-polar organic mobile phase (n-butanol:acetic acid:water) and polar stationary water/cellulose phase, which amino acid shows the HIGHEST Rf value?",
+        "o": ["Aspartic acid", "Lysine", "Leucine (hydrophobic side chain)", "Glycine"],
+        "a": 2,
+        "e": "Hydrophobic amino acids like leucine and phenylalanine partition preferentially into the non-polar butanol-rich mobile phase and travel farthest near the solvent front (highest Rf).",
+        "topicId": "p2-t07",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "After drying the amino acid chromatogram, which locating reagent is sprayed and heated at 100–105°C to visualize the separated amino acid spots?",
+        "o": ["Iodine vapor only", "0.2% Ninhydrin in acetone", "2,4-DNPH", "Benedict's reagent"],
+        "a": 1,
+        "e": "Spraying with 0.2% ninhydrin in acetone and oven heating develops purple-violet spots for α-amino acids (yellow for proline).",
+        "topicId": "p2-t07",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In the Carr-Price colorimetric method for Vitamin A (retinol), the unsaponifiable chloroform extract reacts with _____ to yield a transient blue complex measured at 620 nm.",
+        "o": ["Ammonium molybdate", "Antimony trichloride (SbCl₃)", "2,6-DCPIP", "Sodium nitroprusside"],
+        "a": 1,
+        "e": "Retinol reacts with saturated anhydrous antimony trichloride (SbCl₃) in chloroform (Carr-Price reagent) to form a brilliant blue carbonium complex absorbing at 620 nm.",
+        "topicId": "p2-t08",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "Why must absorbance be read rapidly (within 5–10 seconds) under strictly anhydrous conditions in the Carr-Price Vitamin A assay?",
+        "o": [
+          "SbCl₃ boils at room temperature",
+          "The blue complex is unstable and fades rapidly, while traces of moisture hydrolyze SbCl₃ into cloudy SbOCl precipitate",
+          "Chloroform converts retinol into β-carotene",
+          "Vitamin A fluoresces only for 5 seconds"
+        ],
+        "a": 1,
+        "e": "Even trace water hydrolyzes SbCl₃ to white insoluble antimony oxychloride (SbOCl) turbidity, and the blue Carr-Price chromogen fades within ~10–15 seconds.",
+        "topicId": "p2-t08",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "Which clinical ocular sign in vitamin A-deficient feedlot calves correlates with plasma retinol < 20 µg/dL?",
+        "o": ["Glaucoma", "Nyctalopia (night blindness) and papilledema", "Cherry-red macula", "Cataract only"],
+        "a": 1,
+        "e": "Deficient 11-cis-retinal impairs rhodopsin regeneration (nyctalopia/night blindness), while defective CSF absorption at arachnoid villi elevates CSF pressure causing papilledema and blindness.",
+        "topicId": "p2-t08",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "A serum sample has A_Test = 0.240 and A_Standard (100 mg/dL glucose) = 0.300 in a GOD-POD assay. What is the calculated blood glucose concentration?",
+        "o": ["60 mg/dL", "80 mg/dL", "125 mg/dL", "140 mg/dL"],
+        "a": 1,
+        "e": "Glucose = (A_Test / A_Standard) × Conc_Std = (0.240 / 0.300) × 100 = 80 mg/dL.",
+        "topicId": "p2-t02",
+        "subSection": "p2-s1",
+        "diff": 2
+      }
+    ],
+    "tf": [
+      {
+        "q": "Mammalian salivary or pancreatic α-amylase typically shows optimum catalytic activity around pH 6.8–7.0 and temperature 37–40°C.",
+        "a": true,
+        "e": "True. Mammalian amylases work maximally near neutral pH (6.8–7.0) and physiological body temperature (37–40°C).",
+        "topicId": "p2-t01",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "The older Folin-Wu blood glucose method yields slightly higher values than GOD-POD because non-glucose reducing substances (glutathione, uric acid, creatinine) also reduce alkaline copper.",
+        "a": true,
+        "e": "True. Folin-Wu measures 'total reducing sugars' including saccharoids, whereas GOD-POD is specific for β-D-glucose.",
+        "topicId": "p2-t02",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "EDTA, citrate, or oxalate plasma is the preferred specimen for serum calcium and magnesium estimations.",
+        "a": false,
+        "e": "False. EDTA and citrate chelate Ca²⁺/Mg²⁺ and oxalate precipitates Ca²⁺, producing falsely near-zero results. Always use plain serum or lithium heparin.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "Serum magnesium < 1.2 mg/dL in grazing dairy cows confirms hypomagnesaemic tetany (grass tetany).",
+        "a": true,
+        "e": "True. Normal bovine serum Mg²⁺ is 1.8–3.0 mg/dL; levels below 1.2 mg/dL precipitate clinical tetany.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Fiske-Subbarow inorganic phosphate estimation, proteins must first be precipitated with 10% TCA before adding ammonium molybdate and ANSA.",
+        "a": true,
+        "e": "True. Deproteinization with 10% TCA removes serum proteins that would cause turbidity in strong acid.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the DCPIP titration for Vitamin C, L-ascorbic acid is oxidized to dehydroascorbic acid while blue DCPIP is reduced to a colorless leuco form.",
+        "a": true,
+        "e": "True. DCPIP accepts two hydrogen atoms from L-ascorbic acid, losing its blue color until the endpoint.",
+        "topicId": "p2-t04",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "Before titrating milk against Benedict's quantitative reagent, milk proteins and fat are precipitated (e.g., with zinc hydroxide / tungstic acid / dialyzed iron) to obtain a clear protein-free filtrate.",
+        "a": true,
+        "e": "True. Casein and milk fat interfere with copper reduction and endpoint visibility unless removed first.",
+        "topicId": "p2-t05",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "Flame emission photometry measures light absorbed by ground-state atoms rather than light emitted by thermally excited atoms.",
+        "a": false,
+        "e": "False. Flame emission photometry measures light emitted when thermally excited Na⁺ or K⁺ electrons fall back to the ground state (unlike atomic absorption spectroscopy).",
+        "topicId": "p2-t06",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "In paper chromatography, the Retention Factor (Rf) of an amino acid can never exceed 1.0.",
+        "a": true,
+        "e": "True. A solute cannot migrate ahead of the mobile-phase solvent front, so 0 ≤ Rf ≤ 1.",
+        "topicId": "p2-t07",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In the Carr-Price assay for plasma Vitamin A, saponification with ethanolic KOH removes triacylglycerols before extracting retinol into petroleum ether/chloroform.",
+        "a": true,
+        "e": "True. Alkaline saponification hydrolyzes esterified retinyl palmitate and removes neutral fats into the aqueous soap phase.",
+        "topicId": "p2-t08",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "Boiling salivary amylase for 5 minutes prior to adding starch accelerates the rate of reaching the achromic point.",
+        "a": false,
+        "e": "False. Boiling permanently denatures α-amylase, completely abolishing enzymatic starch hydrolysis.",
+        "topicId": "p2-t01",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Biuret total protein reagent, potassium sodium tartrate (Rochelle salt) prevents Cu(OH)₂ precipitation in strongly alkaline solution.",
+        "a": true,
+        "e": "True. Tartrate chelates and stabilizes Cu²⁺ ions in alkaline NaOH so they remain soluble until reacting with peptide bonds.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      }
+    ],
+    "fib": [
+      {
+        "q": "The glycolytic enzyme inhibited by sodium fluoride in grey-top blood glucose collection tubes is _____.",
+        "a": ["enolase"],
+        "a_display": "Enolase",
+        "e": "Fluoride forms a magnesium-fluorophosphate complex that inhibits enolase.",
+        "topicId": "p2-t02",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "Serum albumin is quantified colorimetrically at 630 nm using _____ Green dye at pH 4.2.",
+        "a": ["bromocresol", "bromocresol green", "bcg"],
+        "a_display": "Bromocresol",
+        "e": "Bromocresol Green (BCG) binds cationic albumin at pH 4.2 to yield a blue-green complex measured at 630 nm.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Fiske-Subbarow method, inorganic phosphate reacts with ammonium molybdate and ANSA to form _____ blue measured at 660 nm.",
+        "a": ["molybdenum", "molybdenum blue"],
+        "a_display": "Molybdenum",
+        "e": "Phosphomolybdic acid is reduced by ANSA to Molybdenum Blue.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the OCPC calcium assay, _____ is added to mask magnesium interference.",
+        "a": ["8-hydroxyquinoline", "hydroxyquinoline"],
+        "a_display": "8-Hydroxyquinoline",
+        "e": "8-Hydroxyquinoline binds Mg²⁺ selectively so only Ca²⁺ reacts with OCPC at 575 nm.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the Xylidyl Blue / Calmagite magnesium assay at 520 nm, _____ is added to chelate and mask interfering calcium ions.",
+        "a": ["egta"],
+        "a_display": "EGTA",
+        "e": "EGTA selectively chelates Ca²⁺ without binding Mg²⁺, giving magnesium specificity.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "Vitamin C (ascorbic acid) is quantitatively estimated by redox titration against the blue dye 2,6-_____ (abbreviation).",
+        "a": ["dcpip", "dichlorophenolindophenol", "dichlorophenol indophenol"],
+        "a_display": "DCPIP",
+        "e": "2,6-Dichlorophenolindophenol (DCPIP) acts as both oxidizer and self-indicator.",
+        "topicId": "p2-t04",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In Benedict's quantitative milk lactose titration, reduced copper precipitates as chalk-white cuprous _____ (CuSCN).",
+        "a": ["thiocyanate", "cuprous thiocyanate"],
+        "a_display": "Thiocyanate",
+        "e": "Potassium thiocyanate converts Cu⁺ into white CuSCN so the disappearance of blue Cu²⁺ is clearly visible.",
+        "topicId": "p2-t05",
+        "subSection": "p2-s2",
+        "diff": 2
+      },
+      {
+        "q": "On flame photometry, sodium emits yellow light at 589 nm, whereas potassium emits violet-red light at _____ nm.",
+        "a": ["766", "766 nm", "768"],
+        "a_display": "766",
+        "e": "Potassium resonance emission occurs at 766 nm (766–768 nm).",
+        "topicId": "p2-t06",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "In paper or thin-layer chromatography, the ratio of solute migration distance to solvent front migration distance is called the _____ factor (Rf).",
+        "a": ["retention", "retardation"],
+        "a_display": "Retention (Retardation)",
+        "e": "Rf stands for Retention Factor (or Retardation Factor).",
+        "topicId": "p2-t07",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "The Carr-Price reagent used to estimate Vitamin A at 620 nm consists of _____ trichloride (SbCl₃) dissolved in dry chloroform.",
+        "a": ["antimony", "antimony trichloride"],
+        "a_display": "Antimony",
+        "e": "Anhydrous antimony trichloride (SbCl₃) reacts with retinol to form a transient blue complex at 620 nm.",
+        "topicId": "p2-t08",
+        "subSection": "p2-s2",
+        "diff": 1
+      },
+      {
+        "q": "Postparturient hemoglobinuria in dairy cows and buffaloes is precipitated by severe hypophosphatemia when serum inorganic phosphorus falls below _____ mg/dL.",
+        "a": ["2.0", "2", "< 2.0", "<2.0"],
+        "a_display": "2.0",
+        "e": "Severe hypophosphatemia (< 2.0 mg/dL) depletes erythrocyte ATP, causing intravascular hemolysis and hemoglobinuria.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 2
+      },
+      {
+        "q": "A 6-hour post-calving Jersey cow in sternal recumbency with serum Ca²⁺ of 4.8 mg/dL is suffering from parturient paresis, commonly called _____ fever.",
+        "a": ["milk", "milk fever"],
+        "a_display": "Milk",
+        "e": "Parturient paresis (milk fever) occurs when sudden colostral calcium drain drops serum Ca²⁺ below ~6.0 mg/dL.",
+        "topicId": "p2-t03",
+        "subSection": "p2-s1",
+        "diff": 1
+      }
+    ]
+  },
+  "prac-unit-3": {
+    "mcq": [
+      {
+        "q": "In routine urinalysis, Rothera's nitroprusside test gives a purple permanganate ring with acetoacetate and acetone, but FAILS to detect:",
+        "o": ["Acetoacetic acid", "Acetone", "β-Hydroxybutyric acid (BHB)", "Urobilinogen"],
+        "a": 2,
+        "e": "Rothera's reagent reacts with ketone carbonyl groups (acetoacetate and acetone); β-hydroxybutyrate lacks a ketone group and is missed unless measured enzymatically.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "In Hay's sulfur test for urinary bile salts, dry flowers of sulfur sink to the bottom of the urine tube because:",
+        "o": [
+          "Bile salts form a dense black precipitate with sulfur",
+          "Bile salts lower the surface tension of urine so sulfur particles can no longer float",
+          "Sulfur reacts with bilirubin to form biliverdin",
+          "Bile salts increase urine specific gravity above 1.060"
+        ],
+        "a": 1,
+        "e": "Bile salts are amphipathic detergents that reduce urine surface tension, causing sprinkled sulfur powder to sink.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "A horse with exertional rhabdomyolysis passes dark reddish-brown urine that stays clear red after centrifugation and remains brown/red in the supernatant after 80% ammonium sulfate saturation. What pigment is present?",
+        "o": ["Intact erythrocytes (Hematuria)", "Hemoglobin (Hemoglobinuria)", "Myoglobin (Myoglobinuria)", "Bilirubin"],
+        "a": 2,
+        "e": "Centrifugation removes intact RBCs (hematuria); 80% (NH₄)₂SO₄ precipitates larger hemoglobin (64.5 kDa) while smaller myoglobin (17 kDa) stays dissolved in the colored supernatant.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "In Fouchet's test for urinary bilirubin, barium chloride (BaCl₂) first precipitates urinary sulfate as BaSO₄, which adsorbs bilirubin and turns _____ when ferric chloride in TCA is added.",
+        "o": ["Cherry red", "Emerald green (due to oxidation to biliverdin)", "Purple ring", "Brick-red"],
+        "a": 1,
+        "e": "Fouchet's reagent (FeCl₃ in 25% TCA) oxidizes adsorbed yellow bilirubin on the BaSO₄ precipitate into emerald-green biliverdin.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Reitman-Frankel colorimetric assay for serum ALT and AST, pyruvate or oxaloacetate reacts with 2,4-DNPH and NaOH to form a brown-red hydrazone read at:",
+        "o": ["340 nm", "405 nm", "505 nm", "660 nm"],
+        "a": 2,
+        "e": "The Reitman-Frankel endpoint hydrazone color is measured at 505 nm, whereas the IFCC continuous UV-kinetic assay monitors NADH consumption at 340 nm.",
+        "topicId": "p3-t02",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "Why must serum AST elevation in a cow or horse always be interpreted alongside serum Creatine Kinase (CK)?",
+        "o": [
+          "CK is liver-specific in ruminants",
+          "AST is abundant in both liver and skeletal muscle, whereas CK is muscle-specific (normal CK points to liver)",
+          "AST inhibits CK in hemolysed samples",
+          "ALT is preferred over CK in horses"
+        ],
+        "a": 1,
+        "e": "ALT is useless in horses and cattle; AST rises in both hepatopathy and myopathy, so pairing AST with muscle-specific CK (and liver-specific SDH/GLDH) localizes the tissue source.",
+        "topicId": "p3-t02",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the heat-precipitation refractometric method for plasma fibrinogen, EDTA plasma is heated in a water bath for 3 minutes at _____ °C to selectively precipitate fibrinogen.",
+        "o": ["37°C", "56°C", "75°C", "100°C"],
+        "a": 1,
+        "e": "Fibrinogen coagulates selectively at 56°C while albumin and globulins stay dissolved; Fibrinogen (mg/dL) = (TP_unheated − TP_heated) × 1000.",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "A 1-year-old cat with abdominal effusion has Total Protein 8.8 g/dL, Albumin 2.2 g/dL, and Globulin 6.6 g/dL. What is the A:G ratio and its strongest diagnostic implication?",
+        "o": [
+          "A:G = 0.33 — strongly supports Feline Infectious Peritonitis (FIP)",
+          "A:G = 3.00 — confirms dehydration only",
+          "A:G = 0.33 — rules out inflammatory disease",
+          "A:G = 1.50 — normal feline profile"
+        ],
+        "a": 0,
+        "e": "A:G = 2.2 / 6.6 = 0.33 (< 0.4), combined with hyperglobulinemia in a young effusive cat, strongly supports Feline Infectious Peritonitis (FIP).",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "Which positive acute-phase protein (APP) is virtually undetectable in healthy cattle but surges dramatically (> 1.5 g/L) during acute mastitis, metritis, or pneumonia?",
+        "o": ["C-Reactive Protein (CRP)", "Haptoglobin (Hp)", "Albumin", "Transferrin"],
+        "a": 1,
+        "e": "Haptoglobin (and Serum Amyloid A / Fibrinogen) are the major positive APPs in cattle; CRP is major in dogs/pigs, while albumin and transferrin are negative APPs.",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "In the enzymatic CHOD-PAP estimation of total serum cholesterol, which enzyme first hydrolyzes cholesteryl esters to free cholesterol and fatty acids?",
+        "o": ["Cholesterol oxidase", "Cholesterol esterase", "Peroxidase", "Lipoprotein lipase"],
+        "a": 1,
+        "e": "Cholesterol esterase cleaves cholesteryl esters so cholesterol oxidase can oxidize total free cholesterol to cholest-4-en-3-one + H₂O₂, coupled via POD/Trinder's reaction at 500 nm.",
+        "topicId": "p3-t04",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "Which chemical cholesterol assay uses acetic anhydride and concentrated sulfuric acid to generate an emerald-green color?",
+        "o": ["CHOD-PAP", "Liebermann-Burchard reaction", "Jaffé reaction", "Malloy-Evelyn reaction"],
+        "a": 1,
+        "e": "The classical Liebermann-Burchard reaction dehydrates and oxidizes cholesterol in acetic anhydride + conc. H₂SO₄ to a green chromophore (~620–680 nm).",
+        "topicId": "p3-t04",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In the enzymatic Urease-GLDH kinetic method for BUN, what is directly measured at 340 nm?",
+        "o": [
+          "Formation of orange-red creatinine picrate",
+          "Decrease in absorbance as NADH is oxidized to NAD⁺ by Glutamate Dehydrogenase",
+          "Increase in pink diazine dye",
+          "Formation of blue indophenol"
+        ],
+        "a": 1,
+        "e": "Urease releases NH₃, which GLDH couples with α-ketoglutarate and NADH → L-glutamate + NAD⁺; the rate of absorbance drop at 340 nm is proportional to BUN.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "Why does the two-point kinetic Jaffé creatinine assay read absorbance specifically at 20 seconds (A₁) and 80 seconds (A₂)?",
+        "o": [
+          "To allow urea to react first",
+          "To eliminate fast-reacting (< 15 s) and slow-reacting (> 2 min) non-creatinine pseudochromogens",
+          "To convert creatinine into creatine",
+          "To prevent picric acid crystallization"
+        ],
+        "a": 1,
+        "e": "Acetoacetate reacts within 15 s and proteins/glucose react after 2 min; true creatinine reacts linearly between 20 and 80 seconds.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "A dehydrated dog has BUN = 54 mg/dL, Serum Creatinine = 1.6 mg/dL (BUN:Cr = 33.8:1), and Urine Specific Gravity (USG) = 1.046. This profile represents:",
+        "o": ["Intrinsic renal failure", "Prerenal azotemia", "Postrenal obstruction", "Hepatic failure"],
+        "a": 1,
+        "e": "Markedly elevated BUN:Cr (> 20:1) from sluggish tubular urea reabsorption paired with intact renal concentrating ability (USG > 1.030 in dogs) indicates prerenal azotemia.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "Why must serum bilirubin samples be strictly protected from direct sunlight or bright laboratory illumination prior to assay?",
+        "o": [
+          "Light converts direct bilirubin into cholesterol",
+          "Bilirubin is photolabile and undergoes rapid photo-oxidation, falsely lowering measured concentrations by up to 50%",
+          "Light triggers hemolysis in separated serum",
+          "Diazo reagent evaporates in light"
+        ],
+        "a": 1,
+        "e": "Bilirubin undergoes rapid photodegradation/photo-oxidation under UV or visible light; wrap tubes in foil and assay promptly.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In the Malloy-Evelyn serum bilirubin assay, what is the function of adding 50% methanol for Total Bilirubin measurement?",
+        "o": [
+          "To precipitate albumin",
+          "To act as an accelerator/dissociating solvent releasing albumin-bound unconjugated (indirect) bilirubin so it couples with diazo reagent",
+          "To oxidize biliverdin to bilirubin",
+          "To mask hemoglobin at 540 nm"
+        ],
+        "a": 1,
+        "e": "Water-soluble conjugated (direct) bilirubin reacts directly in water within 1 min; 50% methanol dissociates lipophilic unconjugated bilirubin from albumin to measure Total Bilirubin.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "A dog presents with Total Bilirubin = 8.0 mg/dL and Direct Bilirubin = 6.4 mg/dL. Calculate Indirect Bilirubin and identify the likely icterus type:",
+        "o": [
+          "Indirect = 1.6 mg/dL; Post-hepatic (obstructive) jaundice",
+          "Indirect = 14.4 mg/dL; Pre-hepatic jaundice",
+          "Indirect = 1.6 mg/dL; Pre-hepatic hemolytic jaundice",
+          "Indirect = 6.4 mg/dL; Equine fasting hyperbilirubinemia"
+        ],
+        "a": 0,
+        "e": "Indirect = Total − Direct = 8.0 − 6.4 = 1.6 mg/dL. Predominantly direct/conjugated bilirubin (80%) indicates post-hepatic obstructive cholestasis.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "Which blood collection tube is strictly prohibited for routine serum chemistry because its potassium salt causes extreme false hyperkalemia and its chelator drives Ca²⁺, Mg²⁺, and ALP near zero?",
+        "o": ["Plain red-top clot tube", "Lithium heparin green-top tube", "K₂-EDTA / K₃-EDTA lavender-top tube", "Sodium fluoride grey-top tube"],
+        "a": 2,
+        "e": "EDTA chelates divalent cations (Ca²⁺, Mg²⁺, Zn²⁺ needed for ALP activity) and K-EDTA injects massive potassium into the specimen.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "On a Levey-Jennings quality control chart, which Westgard rule acts strictly as a WARNING to inspect the system rather than an automatic run rejection rule?",
+        "o": ["1₃S", "2₂S", "1₂S", "R₄S"],
+        "a": 2,
+        "e": "1₂S (one control value exceeding ±2 SD) is a warning trigger; 1₃S, 2₂S, R₄S, 4₁S, and 10x are run-rejection rules.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "Which physiological blood glucose range is normal for healthy adult poultry (chickens) compared to cattle?",
+        "o": [
+          "Poultry: 40–70 mg/dL; Cattle: 200–300 mg/dL",
+          "Poultry: 200–300 mg/dL; Cattle: 40–70 mg/dL",
+          "Both species share 70–120 mg/dL",
+          "Poultry: 10–30 mg/dL; Cattle: 150–200 mg/dL"
+        ],
+        "a": 1,
+        "e": "Healthy birds maintain very high blood glucose (200–300 mg/dL), whereas adult ruminants rely on VFA/propionate metabolism and normally maintain low glucose (40–70 mg/dL).",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In the Pre-Analytical Interference Triad (H-L-I), severe lipemia can falsely elevate spectrophotometric total protein/bilirubin and cause which flame-photometry artifact?",
+        "o": ["True hyperkalemia", "Pseudohyponatremia", "False zero creatinine", "Spurious hypoglycemia"],
+        "a": 1,
+        "e": "Lipemic chylomicrons/VLDL scatter light in colorimeters and displace aqueous plasma volume in flame photometry, producing pseudohyponatremia.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "A Westgard 2₂S violation (two consecutive QC measurements exceeding +2 SD on the same side of the mean) indicates:",
+        "o": ["Random pipetting error only", "Systematic error / calibration drift requiring recalibration or fresh reagents", "Normal analytical variation", "Pre-analytical hemolysis in the control vial only"],
+        "a": 1,
+        "e": "2₂S, 4₁S, and 10x detect one-directional systematic bias (lamp drift, deteriorated reagent, miscalibrated standard), whereas 1₃S and R₄S detect random error.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 2
+      }
+    ],
+    "tf": [
+      {
+        "q": "A positive heat-and-acetic-acid urine test that persists upon adding a few drops of 1–2% acetic acid confirms proteinuria rather than dissolved phosphates.",
+        "a": true,
+        "e": "True. Phosphate turbidity dissolves completely upon adding dilute acetic acid, whereas coagulated albumin persists.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "Bence Jones proteins in canine multiple myeloma precipitate when urine is heated to 45–55°C, redissolve on boiling at 95–100°C, and re-precipitate on cooling.",
+        "a": true,
+        "e": "True. This reversible thermal precipitation behavior is classic for free monoclonal immunoglobulin light chains (Bence Jones proteins).",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "Serum ALT is the single best liver-specific enzyme for diagnosing acute hepatopathy in cattle and horses.",
+        "a": false,
+        "e": "False. Hepatocyte ALT activity is negligible in cattle, sheep, goats, and horses; SDH and GLDH are the liver-specific leakage enzymes in large animals.",
+        "topicId": "p3-t02",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "In cattle, a Plasma Protein : Fibrinogen (PP:F) ratio < 10:1 indicates active systemic inflammation rather than simple dehydration.",
+        "a": true,
+        "e": "True. Dehydration elevates both TP and fibrinogen proportionally (PP:F > 15:1), whereas inflammation selectively surges fibrinogen (PP:F < 10:1).",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 2
+      },
+      {
+        "q": "In dogs, cats, and horses, HDL is the predominant cholesterol-carrying lipoprotein, making them naturally resistant to atherosclerosis.",
+        "a": true,
+        "e": "True. Domestic mammals are 'HDL mammals' (unlike humans/rabbits where LDL predominates), unless severe hypothyroidism or familial hyperlipidemia occurs.",
+        "topicId": "p3-t04",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "Ammonium heparin is an acceptable anticoagulant for enzymatic Urease-GLDH Blood Urea Nitrogen (BUN) estimation.",
+        "a": false,
+        "e": "False. Ammonium heparin introduces exogenous NH₄⁺ ions that directly enter the GLDH reaction, causing catastrophic false elevation of BUN.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In ruminants, up to 50–70% of blood urea is recycled into the rumen for microbial protein synthesis, making serum creatinine a more reliable renal indicator than BUN.",
+        "a": true,
+        "e": "True. Ruminal urea recycling blunts BUN rises in early cattle/sheep renal disease, making creatinine (and SDMA) far superior.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "In the Malloy-Evelyn bilirubin assay, Direct Bilirubin represents the water-soluble unconjugated fraction bound to albumin.",
+        "a": false,
+        "e": "False. Direct bilirubin is water-soluble glucuronide-conjugated bilirubin; unconjugated albumin-bound bilirubin is the Indirect fraction.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "Healthy horses fasted for 24–48 hours normally develop mild unconjugated hyperbilirubinemia (up to 4–8 mg/dL) without hemolytic or liver disease.",
+        "a": true,
+        "e": "True. Fasting free fatty acids compete with unconjugated bilirubin for hepatic ligandin uptake and UDP-glucuronosyltransferase conjugation in equids.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "More than 65% of all diagnostic veterinary laboratory errors occur during the pre-analytical phase (patient preparation, tube choice, hemolysis, handling).",
+        "a": true,
+        "e": "True. Pre-analytical errors account for roughly 65–70% of laboratory inaccuracies.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "The Rivalta test differentiates feline exudative effusions (e.g., wet FIP, drop retains shape and sinks) from pure transudates (drop dissolves cleanly).",
+        "a": true,
+        "e": "True. High protein and acute-phase glycoproteins in FIP effusions coagulate in dilute acetic acid.",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 2
+      }
+    ],
+    "fib": [
+      {
+        "q": "The urinary test that detects ketone bodies (acetoacetate and acetone) via a purple permanganate ring with sodium nitroprusside and ammonium sulfate is _____ test.",
+        "a": ["rothera's", "rotheras", "rothera"],
+        "a_display": "Rothera's",
+        "e": "Rothera's nitroprusside test is the classic screening test for bovine ketosis and diabetic ketoacidosis.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "Bile salts in urine are detected using _____ sulfur test, in which dry sulfur powder sinks due to lowered surface tension.",
+        "a": ["hay's", "hays", "hay"],
+        "a_display": "Hay's",
+        "e": "Hay's sulfur test detects urinary bile salts via surface-tension reduction.",
+        "topicId": "p3-t01",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the Reitman-Frankel colorimetric assay for ALT and AST, the carbonyl reagent forming a brown-red hydrazone at 505 nm is 2,4-_____ (abbreviation).",
+        "a": ["dnph", "dinitrophenylhydrazine", "2,4-dnph"],
+        "a_display": "DNPH (2,4-Dinitrophenylhydrazine)",
+        "e": "2,4-Dinitrophenylhydrazine (DNPH) couples with ketoacids (pyruvate/OAA) to produce brown-red hydrazones in NaOH.",
+        "topicId": "p3-t02",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "The principal positive acute-phase protein measured routinely in dogs (and pigs) during acute inflammation or sepsis is _____ protein (CRP).",
+        "a": ["c-reactive", "c reactive"],
+        "a_display": "C-Reactive",
+        "e": "C-Reactive Protein (CRP) is the premier canine acute-phase biomarker, while Haptoglobin/Fibrinogen lead in cattle and SAA leads in horses/cats.",
+        "topicId": "p3-t03",
+        "subSection": "p3-s1",
+        "diff": 1
+      },
+      {
+        "q": "In the CHOD-PAP cholesterol assay, hydrogen peroxide reacts via peroxidase with 4-aminophenazone and phenol (Trinder's reaction) to form a red _____ dye at 500 nm.",
+        "a": ["quinoneimine"],
+        "a_display": "Quinoneimine",
+        "e": "Trinder's peroxidase coupling produces a red quinoneimine chromogen measured at 500 nm.",
+        "topicId": "p3-t04",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "To convert Blood Urea Nitrogen (BUN, mg/dL) to total Serum Urea (mg/dL), multiply BUN by the factor _____.",
+        "a": ["2.14"],
+        "a_display": "2.14",
+        "e": "Urea MW = 60 and two nitrogen atoms = 28; 60 / 28 = 2.14.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 2
+      },
+      {
+        "q": "Serum creatinine is estimated colorimetrically at 505 nm by the _____ reaction using alkaline picric acid.",
+        "a": ["jaffe", "jaffé", "jaffe's", "jaffé's"],
+        "a_display": "Jaffé",
+        "e": "Jaffé's reaction forms an orange-red creatinine-picrate Janovsky complex.",
+        "topicId": "p3-t05",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In serum bilirubin fractionation, _____ Bilirubin equals Total Bilirubin minus Direct Bilirubin.",
+        "a": ["indirect", "unconjugated"],
+        "a_display": "Indirect (Unconjugated)",
+        "e": "Indirect (unconjugated) bilirubin is calculated by subtracting Direct (conjugated) bilirubin from Total bilirubin.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "In avian species lacking biliverdin reductase, the major green bile pigment excreted in hepatic disease is _____.",
+        "a": ["biliverdin"],
+        "a_display": "Biliverdin",
+        "e": "Birds excrete green biliverdin in urine/urates (biliverdinuria) rather than forming bilirubin.",
+        "topicId": "p3-t06",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "Daily laboratory quality control results are plotted against ±1 SD, ±2 SD, and ±3 SD control limits on a _____-Jennings chart.",
+        "a": ["levey", "levey-jennings"],
+        "a_display": "Levey",
+        "e": "Levey-Jennings charts visualize daily QC stability and Westgard multi-rule violations.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 1
+      },
+      {
+        "q": "The precision (repeatability) of a laboratory assay is quantified statistically as the Coefficient of _____ (% CV = SD / Mean × 100).",
+        "a": ["variation"],
+        "a_display": "Variation",
+        "e": "% CV (Coefficient of Variation) measures analytical precision.",
+        "topicId": "p3-t07",
+        "subSection": "p3-s2",
+        "diff": 2
       }
     ]
   }

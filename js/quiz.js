@@ -2,9 +2,9 @@
    quiz.js  —  The Veterinary Biochemistry Interactive Quiz Engine
    ============================================================
    Features:
-     - 680 curriculum-standard questions across Theory Units 1 to 3
-     - 2 : 1 : 1 ratio of MCQ : TF : FIB (Units 1-2: 250 each, Unit 3: 180)
-     - 15 thematic sub-sections with dedicated module testing
+     - 812 curriculum-standard questions across Theory Units 1–3 (680) and Practical Units 1–3 (132)
+     - 2 : 1 : 1 ratio of MCQ : TF : FIB across all theory and practical units
+     - 21 thematic sub-sections with dedicated module testing
      - Playful, colorful, gamified UI with sound FX, combo streaks, confetti
      - Streamlined HUD: sleek Question Map popover instead of a cluttered 90-button grid
      - Docked bottom controls: Previous, Flag, Skip/Next, Finish (never trapped on FIB!)
@@ -125,6 +125,18 @@ var quizApp = (function () {
       { id: "u3-s2", icon: "🧪", title: "Clinical Enzymology & Organ Function Tests", desc: "Diagnostic isoenzymes, liver function tests, kidney function tests, BUN & creatinine" },
       { id: "u3-s3", icon: "🩺", title: "Acid-Base, Digestive & Fluid Balance", desc: "Acid-base disorders, anion gap, ruminal/digestive disorders, oxidative stress & fluid therapy" },
       { id: "u3-s4", icon: "💊", title: "Detoxification & Cytochrome P450", desc: "Xenobiotic biotransformation, Phase I (CYP450) and Phase II conjugation pathways" }
+    ],
+    "prac-unit-1": [
+      { id: "p1-s1", icon: "⚗️", title: "Solutions, SI Units & Buffers", desc: "Molarity, normality, SI conversions, acid-alkali standardization, buffers & titration curves" },
+      { id: "p1-s2", icon: "🧫", title: "Qualitative Biomolecules & Titrimetry", desc: "Carbohydrate identification scheme, acid number of oil, protein color/precipitation & Sørensen titration" }
+    ],
+    "prac-unit-2": [
+      { id: "p2-s1", icon: "🧬", title: "Enzymes, Glucose, Protein & Minerals", desc: "Amylase kinetics, GOD-POD glucose, Biuret/BCG protein, Fiske-Subbarow P, OCPC Ca & Xylidyl Blue Mg" },
+      { id: "p2-s2", icon: "🌈", title: "Vitamins, Lactose, Flame Photometry & TLC", desc: "DCPIP Vitamin C, Benedict quantitative milk lactose, Na/K flame photometry, chromatography & Carr-Price Vitamin A" }
+    ],
+    "prac-unit-3": [
+      { id: "p3-s1", icon: "🩺", title: "Urinalysis, Transaminases & APPs", desc: "Pathological urine screening, ALT/AST assays, 56°C fibrinogen, A:G ratio & acute-phase proteins" },
+      { id: "p3-s2", icon: "📊", title: "Cholesterol, Renal, Bilirubin & Lab QC", desc: "CHOD-PAP cholesterol, BUN/creatinine, Malloy-Evelyn bilirubin, Westgard QC & species reference intervals" }
     ]
   };
 
@@ -465,6 +477,8 @@ var quizApp = (function () {
           quickModeCard("Smart SRS Review", due + " flashcard" + (due === 1 ? "" : "s") + " due today based on your memory forgetting curve.", due, "#/quiz/review", "🧠", "is-purple", due === 0) +
           quickModeCard(paperName("annual"), "Full mock simulation with real university timing and scoring.", countAvailable(scopeUnits("paper", "annual")), "#/quiz/paper/annual", "⏱️", "is-blue") +
           quickModeCard("Grand Theory Arena", "Comprehensive 3-unit challenge covering all 55 theory topics.", countAvailable(theoryIds), "#/quiz/grand", "🏆", "is-green") +
+          quickModeCard(paperName("paper-1"), "VCI Paper-I mock covering Theory Unit 1 (General) & Unit 3 (Analytical).", countAvailable(scopeUnits("paper", "paper-1")), "#/quiz/paper/paper-1", "📘", "is-blue") +
+          quickModeCard(paperName("paper-2"), "VCI Paper-II mock covering Theory Unit 2 (Intermediary Metabolism).", countAvailable(scopeUnits("paper", "paper-2")), "#/quiz/paper/paper-2", "📗", "is-green") +
         '</div>' +
 
         /* Theory Unit Quest Stages */
@@ -483,6 +497,7 @@ var quizApp = (function () {
             '<h2 class="quiz-section-title">🔬 Practical Diagnostic Lab</h2>' +
             '<p class="quiz-section-sub">Test laboratory biochemistry procedures, qualitative tests, and clinical chemistry protocols.</p>' +
           '</div>' +
+          '<a class="btn btn--primary btn--sm" href="#/quiz/practical">Combined Practical Quiz (' + countAvailable(pracIds) + ' Qs) ➔</a>' +
         '</div>' +
         '<div class="quiz-prac-grid mt-4">' + pracRow + '</div>' +
 
@@ -544,8 +559,9 @@ var quizApp = (function () {
     var unitIds = scopeUnits(kind, id);
     var subSections = (kind === "unit" && subSectionsByUnit[id]) ? subSectionsByUnit[id] : [];
 
+    var uObj = syllabus.unitById[id] || {};
     var label = kind === "unit"
-      ? "Unit " + (syllabus.unitById[id] || {}).no + " — " + (syllabus.unitById[id] || {}).short
+      ? (uObj.stream === "practical" ? "Practical Unit " : "Unit ") + uObj.no + " — " + uObj.short
       : kind === "paper"
         ? paperName(id)
         : kind === "grand" ? "Grand Test — All Theory Units" : "Practical Units";
